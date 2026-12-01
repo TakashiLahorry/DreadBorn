@@ -3,7 +3,7 @@
 > Dez arquétipos, atributos, habilidade inata, afinidades e cinco estágios de maestria.
 
 **Projeto:** DreadBorn  
-**Estado:** compilação editorial inicial.
+**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
@@ -17,9 +17,26 @@
 - O elenco permanece em **10 arquétipos**. **Magistrado Balístico** é o novo nome do antigo Atirador Rúnico; não é um 11º arquétipo.
 - Cada personagem pode equipar uma Carta Passiva em seu único slot passivo já previsto; não se cria slot adicional. Enquanto equipada, a carta impede o uso da Habilidade Inata do arquétipo; a habilidade não é apagada e volta a poder ser usada quando a carta é removida. Atributos, afinidades, maestrias e slots do arquétipo permanecem.
 - Cada arquétipo tem cinco estágios de maestria. Isso não substitui Pontos de Atributo nem Pontos de Habilidade.
+- A maestria avança ao investir PH pela primeira vez em nós do ramo principal do arquétipo. Os marcos são 5, 10, 15, 20 e 25 PH; cada marco desbloqueia o estágio correspondente, em ordem. A maestria conquistada é permanente: redefinir nós ou mudar a build não remove estágios, e PH devolvidos não contam uma segunda vez.
+- Como a árvore tem seis ramos de disciplina, e não dez árvores individuais, cada arquétipo usa o ramo principal indicado abaixo para contar esse progresso. Investimentos em outros ramos continuam permitidos, mas não avançam a maestria.
 - A estrutura final da ficha será decidida separadamente.
 
+| Arquétipo | Ramo principal para maestria |
+|---|---|
+| Cruzador | Marcial |
+| Magistrado Balístico | Balístico |
+| Duelista | Técnico |
+| Feiticeiro Rúnico | Arcano |
+| Inquisidor Sacro | Híbrido |
+| Algoz da Sombra | Sutil |
+| Lorde da Guerra | Marcial |
+| Artífice de Ferro | Técnico |
+| Arauto do Vazio | Híbrido |
+| Baluarte de Sangue | Marcial |
+
 ## Material consolidado
+
+> As decisões consolidadas dos livros de regras prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
 
 <a id="fonte-1"></a>
 

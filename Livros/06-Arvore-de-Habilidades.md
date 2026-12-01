@@ -30,6 +30,10 @@ Cada ramo tem nove Keystones, uma para cada **outro** arquétipo. A Keystone do 
 
 Os títulos das variações seguem **Arquétipo + ramo**. Por exemplo, a Keystone de Cruzador no ramo Arcano concede o título **Cruzador Arcano**. O título identifica uma especialização; não substitui nem cria um arquétipo-base. A Keystone também concede o efeito listado abaixo.
 
+### Progresso de maestria do arquétipo
+
+Os PH investidos pela primeira vez em nós do ramo principal do arquétipo também contam para sua maestria, nos marcos de 5, 10, 15, 20 e 25 PH. A associação de cada arquétipo a um ramo e as regras para redefinir nós estão em [Livro de Arquétipos](05-Livro-de-Arquetipos.md). A árvore continua permitindo que o personagem invista nos demais ramos para criar builds híbridas; esses investimentos não avançam a maestria do arquétipo.
+
 ### Distribuição comum de nós
 
 Em todos os ramos, os nós de Desbloqueio têm a mesma distribuição: quatro expansões de slot ativo (cada uma concede +1 slot daquele ramo, até o limite 6), três expansões de slot passivo (+1 cada) e três expansões de capacidade (+3 pontos de Teto de Capacidade cada).
@@ -191,5 +195,7 @@ O diagrama representa conexões possíveis por nós de Conexão; não concede n�
 | **Total** | **120** | **60** | **60** | **54** | **294** |
 
 ## Referência de origem
+
+> As regras gerais de combate, recursos e progressão do [Livro do Jogador](01-Livro-do-Jogador.md) prevalecem sobre eventuais instruções divergentes nas referências de origem.
 
 Estrutura e efeitos adaptados de [Árvore de Habilidades.pdf](<../Rascunhos/Árvore de Habilidades.pdf>). A primeira versão do PDF não é normativa; esta edição incorpora as decisões de contagem, nomenclatura, disciplina Balística e ausência de auto-transições.

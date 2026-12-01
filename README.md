@@ -12,7 +12,7 @@
 
 DreadBorn é um RPG de fantasia sombria sobre sobreviventes que exploram um mundo fraturado, enfrentam ameaças monstruosas e moldam seus personagens por meio de atributos, habilidades, equipamentos e **Estelas de Runa**. Este repositório reúne a edição **2026**, identificada como **DB26**, e serve de ponto de partida para jogar, consultar as regras e desenvolver versões futuras.
 
-> **Estado do material:** DB26 é uma compilação de trabalho em Markdown criada a partir dos rascunhos do projeto. Algumas regras ainda estão abertas para decisão ou playtest; consulte os livros antes de assumir que toda lacuna já tem uma regra oficial.
+> **Estado do material:** DB26 está consolidado como **versão de playtest 0.1**. Algumas regras ainda precisam de validação; lacunas identificadas nos livros devem ser registradas durante o teste, sem serem tratadas como regras oficiais.
 
 ## Navegação
 
@@ -35,12 +35,13 @@ Os personagens são Tecelões de Runa capazes de usar as **Estelas de Runa** —
 ## Resumo de DB26
 
 - **Seis atributos base:** FOR, DES, VIG, INT, FÉ e SOR. PER não é atributo: designa as manobras de Parry, Esquiva e Rolamento.
-- **Dez arquétipos:** oferecem identidade inicial, habilidade inata, afinidades e estágios de maestria sem impedir a personalização da build.
+- **Dez arquétipos:** oferecem identidade inicial, habilidade inata, afinidades e cinco estágios de maestria. A maestria avança com investimento no ramo principal e os estágios conquistados permanecem após uma redefinição de build.
 - **Árvore de habilidades:** seis ramos — Marcial, Técnico, Balístico, Arcano, Sutil e Híbrido — organizados como grafo circular. Keystones representam transições entre arquétipos, sem transição para o próprio arquétipo.
 - **Cartas e Estelas:** seis disciplinas ativas com 30 cartas cada, além de 30 Cartas Passivas. Uma Carta Passiva equipada impede o uso da Habilidade Inata enquanto estiver no slot passivo; não apaga a habilidade nem remove slots do arquétipo.
+- **Aprimoramento:** cartas usam um índice numérico de raridade e nível com escalonamento declarado; equipamentos usam raridade como orçamento de passivos e aprimoram um foco por vez. Consulte o [Guia de Progressão e Consumíveis](Livros/09-Progressao-e-Consumiveis.md).
 - **Polarização:** um slot compatível reduz o Custo de Capacidade da carta à metade, arredondada para cima; um slot incompatível dobra esse custo. O custo de ativação não muda por incompatibilidade.
-- **Equipamentos:** catálogo modular de armas, armaduras, acessórios e melhorias, incluindo equipamentos para arcos e bestas.
-- **Combate:** gestão de Vigor, Mana e Postura, com defesa ativa e risco de Ruptura de Postura.
+- **Equipamentos:** catálogo modular de armas, armaduras, acessórios e melhorias. Raridade define o orçamento de passivos; níveis aprimoram um foco declarado, sem bônus numérico automático por raridade.
+- **Combate:** 2 PVig fixos recuperados no início de cada turno, sem recuperação automática de PM em combate. Ataques físicos básicos não custam PVig; ataques mágicos básicos custam 1 PM. O dano da carta substitui, e não soma, o dano-base da arma.
 - **Mundo e ameaças:** cinco reinos, 20 cidades/entrepostos — 11 sob controle de Yharnam — e um bestiário organizado em categorias.
 - **Risco:** a morte do personagem é definitiva; não há retorno por fogueiras ou checkpoints.
 
@@ -69,6 +70,14 @@ DreadBorn foi concebido com ênfase em escolhas táticas e construção modular.
 6. [Árvore de Habilidades](Livros/06-Arvore-de-Habilidades.md) — regras, grafo circular, ramos e Keystones.
 7. [Compêndio de Cartas e Disciplinas](Livros/07-Compendio-de-Cartas-e-Disciplinas.md) — disciplinas ativas, Cartas Passivas, polarização e catálogo.
 8. [Bestiário](Livros/08-Bestiario.md) — criaturas, inimigos e ameaças do cenário.
+9. [Guia de Progressão e Consumíveis](Livros/09-Progressao-e-Consumiveis.md) — referências de raridade e aprimoramento para cartas e equipamentos, efeitos limitados e poções para playtest.
+
+### Material de apoio
+
+- [Conheça DreadBorn](Livros/Conheca-DreadBorn.md) — apresentação do cenário e do sistema para novos jogadores e quem já joga D&D.
+- [Abertura Narrativa de Dornália](Livros/Abertura-Narrativa-Dornalia.md) — texto opcional para o mestre ler ao grupo no início de uma campanha.
+- [Prompt para o Mapa de Dornália](Livros/Mapa-de-Dornalia-Prompt.md) — briefing de geração em alta resolução, com elementos canônicos e nota sobre geografia ainda não definida.
+- [Prompts de arte das cidades](Prompts/Cidades/README.md) — descrições, dados sugeridos e prompts visuais para as cinco capitais.
 
 Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os livros em Markdown para a compilação organizada de DB26.
 
@@ -79,7 +88,7 @@ Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os li
 | [`Livros/`](Livros/) | Livros de regras e cenário em Markdown; fonte principal para consulta da edição compilada. |
 | [`Rascunhos/`](Rascunhos/) | PDFs originais usados como materiais de referência. |
 | [`Images/`](Images/) | Logotipos e emblemas do projeto. |
-| [`Cartas/`](Cartas/) | Imagens de cartas disponíveis no repositório. |
+| [`Cartas/`](Cartas/) | Arquivo RAR de backup das artes anteriores. As cartas vigentes estão centralizadas no [Compêndio de Cartas e Disciplinas](Livros/07-Compendio-de-Cartas-e-Disciplinas.md). |
 
 ## Licença e direitos
 

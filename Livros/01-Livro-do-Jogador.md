@@ -3,7 +3,7 @@
 > Regras centrais, combate, personagem, cartas, recursos, economia e progressão.
 
 **Projeto:** DreadBorn  
-**Estado:** compilação editorial inicial.
+**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
@@ -19,17 +19,67 @@
 - Carta em slot polarizado compatível: Custo de Capacidade reduzido à metade, arredondada para cima. Incompatível: **Custo de Capacidade dobrado** (2 vira 4); custo de ativação em PVig/PM não muda.
 - A cada **5 Pontos de Atributo investidos**, o personagem avança 1 nível. O nível não concede pontos automaticamente.
 - O personagem possui **1 slot passivo** no Arnês Rúnico; não se cria um slot adicional. Equipar uma Carta Passiva não apaga habilidades nem remove slots do arquétipo, mas impede o uso da **Habilidade Inata** enquanto a carta estiver equipada. Ao remover a carta, a Habilidade Inata volta a poder ser usada. A carta ocupa apenas o slot passivo, não um slot de disciplina ativa.
-- Pontos de Atributo elevam atributos; Pontos de Habilidade compram nós. Runas aprimoram itens N1–N4; Platina permite N5, N6/N6+ e raridades Lendária/Divina; Essências de Disciplina sintetizam/aprimoram Estelas; Catalisadores de Ruptura polarizam slots e permitem redefinir nós. Moedas de Ferro/Prata/Ouro pagam bens e serviços.
+- A maestria do arquétipo avança ao investir pela primeira vez 5, 10, 15, 20 e 25 PH em seu ramo principal. Estágios conquistados não são perdidos ao redefinir nós ou mudar a build; PH devolvidos não contam novamente. Consulte o [Livro de Arquétipos](05-Livro-de-Arquetipos.md) para a associação entre arquétipos e ramos.
+- Pontos de Atributo elevam atributos; Pontos de Habilidade compram nós. Runas aprimoram equipamentos N1–N4; Platina permite N5 e N6. Essências de Disciplina sintetizam e aprimoram Estelas conforme as regras do [Compêndio de Cartas e Disciplinas](07-Compendio-de-Cartas-e-Disciplinas.md); Catalisadores de Ruptura polarizam slots e permitem redefinir nós. Moedas de Ferro/Prata/Ouro pagam bens e serviços.
+- No início de cada turno do personagem, recupere **2 PVig**, sem rolagem, até o máximo. PVig é gasto em cartas e manobras defensivas; o ataque físico básico não custa PVig. PM não se recupera automaticamente durante o combate; use efeitos, habilidades ou consumíveis que concedam PM.
+- Cartas não são obrigatórias para atacar. Um ataque físico básico com arma equipada é gratuito; sem arma, o ataque desarmado causa **1d4 + modificador de FOR**. Um ataque mágico básico custa **1 PM**, tem alcance de **9 m** e causa **1d6 + modificador de INT ou FÉ**. Cada ataque básico consome uma Ação.
+- Em um descanso curto de 10 minutos em local seguro, recupere PVig e PP até o máximo; não recupere PV nem PM. Só é possível obter os benefícios de um descanso curto uma vez entre descansos longos. Um descanso longo de 8 horas recupera PV, PVig, PM e PP até o máximo.
+- Para testes de atributo e perícia, role **d20 + modificador do atributo pertinente** e compare com a CD: **10 fácil, 15 moderada, 20 difícil, 25 extrema**. Salvaguardas e ataques seguem suas regras específicas.
+- A conversão é **10 Peças de Ferro = 1 Peça de Prata** e **10 Peças de Prata = 1 Peça de Ouro**. Preços podem ser registrados na unidade mais conveniente.
+- Cartas usam o índice de raridade e nível definido no [Compêndio de Cartas](07-Compendio-de-Cartas-e-Disciplinas.md); equipamentos usam uma progressão própria descrita no [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md). A raridade não concede bônus numérico automático aos equipamentos.
+- Em um ataque com carta, o dano impresso na carta substitui o dado-base e o modificador de atributo da arma: não acrescente nenhum dos dois ao dano da carta. Características e passivos da arma só se aplicam se forem compatíveis e explicitamente acionados; se a carta definir alcance ou tipo de dano, vale o da carta. A mão secundária só participa do ataque se a ação ou carta disser que usa as duas mãos ou ambas as armas.
 - Pontos são concedidos por conquistas, exploração e marcos narrativos; não existe tabela de XP ou quantidade fechada nos rascunhos. O Mestre deve registrar e comunicar recompensas.
 - A morte definitiva encerra o personagem; não há retorno por fogueiras ou checkpoints. A entrada de personagem novo depende da campanha.
 - O modelo definitivo de ficha será decidido depois.
 - O catálogo tem **180 cartas ativas** e **30 Cartas Passivas**. A Carta Passiva equipada e a Habilidade Inata do arquétipo não podem ser usadas ao mesmo tempo; atributos, afinidades, maestrias e slots do arquétipo permanecem.
 
-### Recuperação e pendências
+### Queda a 0 PV e salvaguardas contra a morte
 
-PVig regenera a cada turno conforme a fonte. Recuperação de PV/PM/PP em descanso, regra de 0 PV, tabela de dificuldade e conversão de moedas ainda não foram fixadas; não inventei valores.
+Quando um personagem chega a **0 PV**, fica inconsciente e começa a fazer salvaguardas contra a morte no início de cada um de seus turnos. Role 1d20, sem modificador: **10 ou mais** conta como sucesso; **9 ou menos**, como falha. Um resultado natural 1 conta como duas falhas; um resultado natural 20 recupera **2 PV** e o personagem desperta, mas permanece **incapacitado**.
+
+- Ao acumular **três sucessos**, o personagem fica estável, mas continua inconsciente com 0 PV. Ele só desperta ao receber cura.
+- Ao acumular **três falhas**, o personagem morre definitivamente.
+- Sucessos e falhas são acompanhados separadamente. Receber cura encerra as salvaguardas e remove os resultados acumulados. Sofrer dano enquanto está a 0 PV conta como uma falha; um acerto crítico conta como duas. Se um personagem estável sofrer dano, deixa de estar estável, registra as falhas correspondentes e volta a fazer salvaguardas.
+- Enquanto incapacitado após despertar com 2 PV, o personagem pode se mover, mas não pode realizar ações, reações ou ativar cartas. A condição termina quando receber cura adicional.
+- Um aliado pode curar o personagem, estabilizá-lo com um teste de Medicina CD 10 ou carregá-lo para fora de perigo, desde que consiga alcançá-lo e agir.
+
+### Pendências editoriais
+
+O modelo definitivo da ficha continua adiado. Para o playtest, registre atributos, PV, PP, PVig, PM, slots, cartas, equipamentos, inventário e salvaguardas contra a morte. Preços, disponibilidade e custos de aprimoramento do catálogo ainda precisam de uma tabela própria.
+
+### Descanso, testes e moedas
+
+**Descanso curto:** após 10 minutos em local seguro, recupere PVig e PP até o máximo. Não recupera PV nem PM. O personagem só recebe os benefícios de um descanso curto uma vez entre descansos longos.
+
+**Descanso longo:** após 8 horas de repouso, recupere PV, PVig, PM e PP até o máximo.
+
+**Testes:** role d20 + modificador do atributo pertinente e compare com a Classe de Dificuldade (CD).
+
+| CD | Dificuldade |
+|---:|---|
+| 10 | Fácil |
+| 15 | Moderada |
+| 20 | Difícil |
+| 25 | Extrema |
+
+Ataques, salvaguardas e manobras defensivas usam suas próprias regras e não são substituídos por esta tabela.
+
+**Conversão monetária:** 10 Peças de Ferro equivalem a 1 Peça de Prata; 10 Peças de Prata equivalem a 1 Peça de Ouro. Preços podem ser expressos em qualquer uma dessas unidades.
+
+### Ataques básicos e recuperação de recursos
+
+No início do turno de cada personagem, recupere **2 PVig**, até o limite máximo. Essa recuperação é fixa, não exige rolagem e independe do arquétipo. Efeitos de cartas, habilidades, equipamentos ou consumíveis que restauram PVig continuam funcionando além dessa recuperação, sem ultrapassar o máximo. Cada efeito de equipamento informa seu próprio gatilho e limite de uso; não há um limite global de ativações por personagem. PM não se recupera automaticamente durante o combate; sua recuperação exige um efeito, habilidade, item ou consumível.
+
+Qualquer personagem pode escolher um ataque básico em vez de ativar uma carta:
+
+- **Ataque físico:** use uma Ação, sem custo de PVig, e faça uma jogada de ataque (d20 + atributo indicado) contra a CA do alvo. Em um acerto, cause o dano-base da arma escolhida, incluindo o modificador de atributo indicado no perfil dela. Normalmente se usa a arma principal; uma arma na mão secundária pode ser escolhida como a única arma desse ataque. Sem arma, um ataque desarmado causa 1d4 + modificador de FOR.
+- **Ataque mágico:** use uma Ação, pague 1 PM e faça uma jogada de ataque (d20 + INT ou FÉ, à sua escolha) contra a CA de um alvo a até 9 m. Em um acerto, cause 1d6 + o modificador escolhido. O dano do ataque mágico básico não se soma ao dado de dano de cajado ou catalisador.
+
+O perfil de dano de uma carta de ataque substitui os dados-base e o modificador de atributo da arma naquele ataque; não some os dois. Características e passivos da arma só se aplicam se forem compatíveis e explicitamente acionados. Se a carta definir alcance ou tipo de dano, vale o da carta. A mão secundária não concede um ataque ou dado adicional automaticamente: a ação ou carta precisa indicar que usa ambas as armas.
 
 ## Material consolidado
+
+> As decisões consolidadas e regras de playtest acima prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
 
 <a id="fonte-1"></a>
 
@@ -79,8 +129,8 @@ Manobras de PER e Custos:
 
 4. Mecânica de Postura e Ruptura
 - Barra de Postura (PP) : 15 + Modificador de VIG + Modificador de FOR.
-- Ruptura de Postura : Falhar repetidamente em testes de PER, sofrer golpes pesados ou esgotar a reserva de Vigor (ficar com 0 PVig) zera a barra de Postura 3.
-- Consequência : O personagem ou inimigo entra em Ruptura de Postura , ficando incapacitado por 1 turno completo e exposto a ataques diretos com acertos críticos automáticos sem direito a ações de PER 3.
+- Ruptura de Postura : Falhar repetidamente em testes de PER, sofrer golpes pesados ou esgotar a reserva de Vigor (ficar com 0 PVig) pode zerar a barra de Postura.
+- Consequência : Ao chegar a 0 PP, o personagem ou inimigo fica incapacitado por 1 turno completo e não pode usar PER. Ataques diretos contra o alvo durante a Ruptura acertam como críticos automáticos. Uma ficha de inimigo pode indicar uma exceção específica.
 - Interação com Cenário : Os jogadores podem interagir ativamente com o mapa (derrubar estruturas, ativar armadilhas ambientais) para causar dreno massivo na Postura de chefes 3.
 
 5. Progressão de Atributos e Nível Invertido O sistema inverte a lógica engessada do D&D tradicional:
@@ -140,9 +190,9 @@ Fonte: [Manual de RPG.pdf](<../Rascunhos/Manual de RPG.pdf>)
 - O Arnês Rúnico (Seu Deck) : Você carrega suas Estelas no cinto. Sacar uma carta significa canalizar instantaneamente a memória de uma técnica marcial, feitiço ou manobra tática.
 
 2. A Gestão dos 4 Recursos Fundamentais Você deve monitorar atentamente quatro barras em sua ficha:
-- 🟢 PV (Pontos de Vida) : Sua integridade física. Zerar esta barra leva à morte ou inconsciência.
-- 🛡 PP (Pontos de Postura) : Sua estabilidade de guarda. Se sua postura chegar a 0, você entra em Ruptura de Postura , ficando atordoado e sofrendo Dano Crítico Automático de todos os ataques daquela rodada.
-- ⚡ PVig (Pontos de Vigor / Stamina) : O recurso gasto para ativar Cartas Marciais , Técnicas e realizar Rolamentos , Parry (Aparar) e Esquivas . Recarrega a cada turno.
+- 🟢 PV (Pontos de Vida) : Sua integridade física. Ao chegar a 0, você fica inconsciente e faz salvaguardas contra a morte; veja a regra acima.
+- 🛡 PP (Pontos de Postura) : Sua estabilidade de guarda. Se sua postura chegar a 0, você entra em Ruptura de Postura por 1 turno; ataques diretos contra você nesse período acertam como críticos automáticos.
+- ⚡ PVig (Pontos de Vigor / Stamina) : O recurso gasto para cartas e manobras defensivas. Ataques físicos básicos não custam PVig. Recupera 2 PVig no início do turno de cada personagem, até o máximo.
 - 🔮 PM (Pontos de Mana) : O recurso gasto para conjurar Cartas Arcanas , Milagres e feitiços de sustentação.
 
 3. Regras de Conduta no Combate: O Que Você PODE e NÃO PODE Fazer ✅ O que o Jogador PODE fazer:

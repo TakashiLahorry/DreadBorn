@@ -3,7 +3,7 @@
 > História, reinos, cidades, facções e verdade oculta.
 
 **Projeto:** DreadBorn  
-**Estado:** compilação editorial inicial.
+**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
@@ -16,6 +16,7 @@
 
 - **Dornália** é o nome canônico do continente e substitui a denominação anterior, Aethoria.
 - O cenário reúne cinco reinos soberanos: Caelum-Vael, Kael-Ghar, Bastião de Sant-Lumina, Porto da Névoa Escarlate e Yharnam.
+- Os cinco reinos são também bastiões fortificados que resistiram à Fratura; Yharnam é o quinto bastião, além de ser o reino mais poderoso.
 - A lista de cidades menores e entrepostos passa de 15 para **20**. Yharnam controla **11 das 20** localidades, diretamente ou por meio da Igreja da Cura, dívidas e pactos políticos.
 - Kael-Morathan é uma zona de ruína cósmica, não um reino.
 
@@ -35,7 +36,7 @@ Yharnam projeta sua influência sobre a maioria das cidades menores. Algumas sã
 | Kael-Ghar | Reino vulcânico de mineração, fundição e produção de armas. |
 | Bastião de Sant-Lumina | Fortaleza protegida por monólitos e por uma ordem militar local. |
 | Porto da Névoa Escarlate | Refúgio costeiro que depende do Sal Negro e enfrenta ameaças marítimas. |
-| Yharnam | Reino mais poderoso; capital religiosa e médica, sede da Igreja da Cura e da Falsa Fé. |
+| Yharnam | Reino mais poderoso e bastião fortificado; capital religiosa e médica, sede da Igreja da Cura e da Falsa Fé. |
 
 ### Cidades menores e entrepostos
 
@@ -92,7 +93,7 @@ O UNIVERSO DE Dornália: A TERRA FENDIDA 📜
 
 -  Apenas poucos enclaves e reinos fortificados ainda resistem. Os jogadores entram no jogo como os Tecelões de Runa (ou Deserdados) : indivíduos raros que conseguem empunhar as Estelas de Runa (fragmentos do Tear destruído) sem enlouquecer imediatamente, buscando respostas, sobrevivência ou poder entre os cacos do continente. 🏰
 
-2. QUATRO BASTIÕES HISTÓRICOS E SUAS JUSTIFICATIVAS O mundo ao redor ruiu, mas estes quatro bastiões ainda permanecem de pé devido a recursos ou sacrifícios únicos e sombrios. Yharnam é o quinto reino, descrito na seção de decisões consolidadas.
+2. CINCO BASTIÕES HISTÓRICOS E SUAS JUSTIFICATIVAS O mundo ao redor ruiu, mas estes cinco bastiões ainda permanecem de pé devido a recursos ou sacrifícios únicos e sombrios. Yharnam é o quinto reino e bastião; sua capital fortificada é descrita abaixo.
 
 1. Caelum-Vael (A Cidadela do Coração Cristalino)
 - Como Sobrevive : Protegida pelo Coração do Tear , uma colossal rúnica flutuante que projeta uma barreira reluzente, impedindo a entrada de abominações e da névoa tóxica.
@@ -110,7 +111,9 @@ O UNIVERSO DE Dornália: A TERRA FENDIDA 📜
 - Como Sobrevive : Erguida sobre penhascos marítimos banhados pelo Mar Vermelho . A água do mar é saturada por um sal alquímico ancestral que paralisa os músculos das abominações terrestres que tentam nadar até lá.
 - O Custo Sombrio : A cidade é um antro de leilões clandestinos, pirataria e contrabando de Estelas Proibidas. Embora a salvo das abominações da terra, a cidade constantemente perde navios e bairros inteiros para leviatãs do fundo do oceano.
 
-⚔
+5. Yharnam (O Bastião da Igreja da Cura)
+- Como Sobrevive : A capital do reino é protegida por muralhas em camadas, postos de controle e patrulhas que isolam focos de infecção. A estrutura da Igreja da Cura coordena hospitais, abastecimento de remédios e rotas de peregrinação, sustentando a defesa e a sobrevivência da população.
+- O Custo Sombrio : O acesso a tratamentos e suprimentos depende da Igreja da Cura, que transforma a necessidade em instrumento de obediência e vigilância. A Inquisição reprime quem questiona a Doutrina da Punição Divina, enquanto a liderança oculta a verdade sobre a Fratura.
 
 3. AS 5 FACÇÕES DE Dornália As facções disputam o controle dos recursos restantes, manipulando os jogadores ou contratando-os como mercenários: ┌──────────────────────────────────────────────────────────────────── ────┐ │ FACÇÃO │ FOCO DE ATUAÇÃO E MOTIVAÇÃO │ ├──────────────────────────────────────────────────────────────────── ────┤ │ ☀
 

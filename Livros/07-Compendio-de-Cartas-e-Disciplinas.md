@@ -3,7 +3,7 @@
 > Disciplinas, Estelas, polarização, slots e catálogo de cartas.
 
 **Projeto:** DreadBorn  
-**Estado:** compilação editorial inicial.
+**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
@@ -24,16 +24,28 @@
 - Há **30 Cartas Passivas**. Cada personagem pode equipar uma por vez em seu único slot passivo já previsto; não se cria slot adicional. Enquanto equipada, a carta impede o uso da Habilidade Inata do arquétipo; a habilidade não é apagada e volta a poder ser usada quando a carta é removida.
 - O slot passivo é separado dos slots de disciplinas ativas. Cartas Passivas não têm custo de ativação nem consomem Custo de Capacidade dos slots ativos.
 - Polarização compatível: metade do Custo de Capacidade, arredondada para cima. Incompatível: Custo de Capacidade **dobrado** (2 vira 4); custo de ativação PVig/PM não se altera.
+- Raridade e nível de aprimoramento são separados. A tabela de raridades, níveis e índice está no [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md).
+- O escalonamento padrão aplica `+I` ao efeito numérico principal: dano e impacto de postura em ataques; cura ou recursos restaurados em cartas de recuperação; bônus, penalidades, alcance, duração ou usos em cartas utilitárias. Em cartas ofensivas, Custo de Capacidade, custo de ativação e requisito principal também recebem `+I`, como no exemplo abaixo. Cartas utilitárias não aumentam custos se o benefício escalonado não justificar esse aumento. Um escalonamento explícito na ficha prevalece sobre esta regra geral; cartas sem resultado numérico escalável permanecem em Comum N1.
+- Todas as cartas deste catálogo começam em **Comum N1**; a linha de raridade/nível de cada entrada é o estado-base, não uma melhoria já aplicada.
+- Cartas Passivas podem escalar somente o efeito indicado; não recebem custo de ativação nem Custo de Capacidade.
+- Um ataque com carta não soma seu dano aos dados-base nem ao modificador de atributo da arma: o dano da carta os substitui. Características e passivos da arma só se aplicam se forem compatíveis e explicitamente acionados; se a carta definir alcance ou tipo de dano, vale o da carta. A mão secundária só participa se a carta ou ação disser isso expressamente.
+- Cartas não são necessárias para realizar ataques básicos. As regras de ataque físico e mágico básico, custos e recuperação de recursos estão no [Livro do Jogador](01-Livro-do-Jogador.md).
 - Forma, Fluxo, Nexo e Vórtice são os quatro símbolos de polarização. Balística possui cartas e ramo próprios.
 - As cartas são **Estelas de Runa**, fragmentos do Tear; o **Arnês Rúnico**, equipamento de todo jogador, permite guardá-las e canalizá-las.
 
-### Campos obrigatórios de cada Estela
+### Campos do layout de cada Estela
 
-Nome; disciplina; polarização; Custo de Capacidade; custo de ativação (PVig/PM); requisito de atributo; tipo de ação (Ação, Ação Bônus ou Ação Extra/PER); alcance; efeito; impacto de postura (PP).
+Nome; disciplina; polarização; raridade `[R]`; nível `[N]`; Custo de Capacidade; custo de ativação (PVig/PM); requisito de atributo; tipo de ação (Ação, Ação Bônus ou Ação Extra/PER); alcance; efeito; impacto de postura (PP); escalonamento específico, quando houver exceção à regra padrão.
 
-Cartas Passivas também registram polarização, requisito, alcance e efeito; usam Custo de Capacidade 0 no slot passivo, ativação contínua ou por gatilho, não consomem ação e não causam impacto de postura, salvo quando o efeito indicar o contrário.
+Cartas Passivas também registram raridade, nível, polarização, requisito, alcance e efeito; usam Custo de Capacidade 0 no slot passivo, ativação contínua ou por gatilho, não consomem ação e não causam impacto de postura, salvo quando o efeito indicar o contrário. Indique escalonamento específico quando a regra padrão não descrever corretamente a progressão do efeito.
+
+### Raridade e nível de aprimoramento de cartas
+
+Consulte o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md) para os valores de raridade, níveis e índice. A fórmula de cartas é `I_carta = [R] + piso(N/2)`; o campo **Escalonamento** nomeia cada valor que recebe `+I_carta`. Não aplique o índice a todo número da ficha automaticamente. Equipamentos usam uma progressão diferente.
 
 ## Material consolidado
+
+> As decisões consolidadas e regras de playtest acima prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
 
 <a id="fonte-1"></a>
 
@@ -98,19 +110,22 @@ A. Os 4 Símbolos de Polarização Existem 4 marcas/marcações universais de Po
 
 │ Impacto de Postura (PP): [-X PP no Alvo] │ └────────────────────────────────────────────────────────┘ 🎴
 
-4. Exemplo Prático de Cartas Rótulo (1 de cada Categoria)
+4. Exemplos de Cartas
 
 #### 1. Exemplo Marcial — Golpe Sísmico
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
-- Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
-- Custo de Ativação : 4 Pontos de Vigor (PVig)
-- Requisito Mínimo : FOR 14
+- Custo de Capacidade : 4 + I Pontos (se compatível, metade do total, arredondada para cima)
+- Custo de Ativação : 4 + I Pontos de Vigor (PVig)
+- Requisito Mínimo : FOR 14 + I
 - Tipo de Ação : Ação
 - Alcance : Corporal (1,5m)
-- Efeito Ativo : Desfere uma pancada descendente com arma pesada. Causa 2d8 + Modificador de FOR de dano físico. Se o alvo estiver bloqueando, quebra a guarda imediatamente.
-- Impacto de Postura : -6 PP no alvo.
+- Efeito Ativo : Desfere uma pancada descendente com arma pesada. Causa 2d8 + I + Modificador de FOR de dano físico. Se o alvo estiver bloqueando ou em postura defensiva, quebra a guarda imediatamente.
+- Impacto de Postura : -(6 + I) PP no alvo.
+- Escalonamento: requisito de FOR, Custo de Capacidade, custo de ativação, dano e impacto de postura recebem +I.
 
 #### 2. Exemplo Técnico — Aparada Fluida
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -121,6 +136,7 @@ A. Os 4 Símbolos de Polarização Existem 4 marcas/marcações universais de Po
 - Impacto de Postura : -4 PP diretamente no atacante ao realizar o Parry.
 
 #### 3. Exemplo Arcano — Lança de Arcana Elemental
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Mana (PM)
@@ -131,6 +147,7 @@ A. Os 4 Símbolos de Polarização Existem 4 marcas/marcações universais de Po
 - Impacto de Postura : -3 PP no alvo.
 
 #### 4. Exemplo Sutil — Corte na Jugular
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -142,6 +159,7 @@ A. Os 4 Símbolos de Polarização Existem 4 marcas/marcações universais de Po
 - Impacto de Postura : -2 PP no alvo.
 
 #### 5. Exemplo Híbrido — Lâmina Trovão (Marcial + Arcana)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida | Polarização : 🟣 Nexo / 🟨 Forma
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 3 PVig + 3 PM
@@ -152,6 +170,7 @@ A. Os 4 Símbolos de Polarização Existem 4 marcas/marcações universais de Po
 - Impacto de Postura : -5 PP no alvo principal e -2 PP nos inimigos atingidos pelo cone.
 
 #### 6. Exemplo Passivo — Postura de Baluarte
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização : 🟨 Forma
 - Custo de Capacidade : 0 Pontos (Equipada na Linha Passiva)
 - Custo de Ativação : Passivo (Contínuo)
@@ -171,6 +190,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 🎴 FASE 4: CATÁLOGO DAS 180 CARTAS DE DISCIPLINAS PARTE 1: AS 30 CARTAS MARCIAIS As Cartas Marciais são focadas em combate corpo a corpo, brutalidade física, quebra direta de guarda, varreduras e retenção de dano. Elas utilizam predominantemente Vigor (PVig) como recurso de ativação e exigem o atributo Força (FOR) como requisito central. 🔨 BLOCO 1: Quebra de Guarda e Impacto de Postura
 
 #### 1. Golpe Sísmico
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -181,6 +201,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 2. Esmagar Escudo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -191,6 +212,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 3. Investida Rompe-Linhas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -203,6 +225,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 4. Quebra-Crânio
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -213,6 +236,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 5. Golpe Estilhaçador
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -223,6 +247,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -7 PP no alvo.
 
 #### 6. Pancada Desorientadora
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -233,6 +258,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -3 PP no alvo. 🪓 BLOCO 2: Controle de Área e Varreduras Marciais
 
 #### 7. Varredura Circular
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 
@@ -244,6 +270,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP em cada alvo atingido.
 
 #### 8. Pisotão de Impacto
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -254,6 +281,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP na área.
 
 #### 9. Onda de Pressão
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟣 Nexo
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -264,6 +292,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -5 PP nos alvos em linha.
 
 #### 10. Frenesi de Golpes Duplos
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -276,6 +305,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 🛡 BLOCO 3: Preservação Física e Retenção Corporal
 
 #### 11. Baluarte Inabalável
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -286,6 +316,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : Regenera +3 PP próprios.
 
 #### 12. Bloqueio de Impacto Corporal
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -296,6 +327,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : Absorve o dano de postura que seria infligido pelo ataque.
 
 #### 13. Grito de Provocação
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -306,6 +338,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : Concede +2 PP temporários ao personagem.
 
 #### 14. Retaliação de Impacto
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -318,6 +351,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 🤼 BLOCO 4: Agarramentos, Arremessos e Brutalidade
 
 #### 15. Agarre Brutal
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -328,6 +362,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 16. Arremesso de Inimigo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -338,6 +373,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -5 PP em ambos os alvos.
 
 #### 17. Estrangulamento de Contenção
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -348,6 +384,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 18. Cravejar no Chão (Suplex)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -360,6 +397,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 💀 BLOCO 5: Execução e Finalizações Marciais
 
 #### 19. Execução Berserker
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -370,6 +408,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 20. Empalamento Físico
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -380,6 +419,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 21. Martelada Esmagadora
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -390,6 +430,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 22. Corte de Ruptura Total
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 6 Pontos de Vigor (PVig)
@@ -401,6 +442,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 -  Impacto de Postura : -10 PP no alvo. 🧠 BLOCO 6: Manobras Táticas e Recondicionamento
 
 #### 23. Arrancada Inesperada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -411,6 +453,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : N/A.
 
 #### 24. Segunda Respiração
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 0 PVig (Consome Ação Bônus)
@@ -421,6 +464,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : Restaura +4 PP próprios.
 
 #### 25. Postura do Urso
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -431,6 +475,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : Concede +3 PP temporários.
 
 #### 26. Desarme Violento
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -442,6 +487,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 27. Quebra-Pernas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -452,6 +498,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 28. Arremesso de Detrito / Escudo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -462,6 +509,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 29. Estocada de Empurrão
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -472,6 +520,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 30. Carga Imparável
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Marcial | Polarização : 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -480,7 +529,7 @@ Fonte: [Cartas Marciais.pdf](<../Rascunhos/Cartas Marciais.pdf>)
 - Alcance : Disparada em Linha (12m)
 
 -  Efeito Ativo : Corre em velocidade total atravessando a linha de batalha. Atropela todos os inimigos de tamanho Médio ou menor no caminho, causando 2d6 + FOR de dano em cada um e derrubando-os.
-- Impacto de Postura : -5 PP por alvo atingido. ⚔ O bloco de 30 Cartas Marciais está concluído.
+- Impacto de Postura : -5 PP por alvo atingido.
 
 <a id="fonte-3"></a>
 
@@ -492,6 +541,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 🎴 FASE 4: CATÁLOGO DAS 180 CARTAS DE DISCIPLINAS PARTE 2: AS 30 CARTAS TÉCNICAS As Cartas Técnicas representam a maestria da esgrima, a precisão tática, o controle de fluxo de combate e o aprimoramento de manobras defensivas de Parry (Aparar), Esquiva e Contra-Ataque . Elas exigem predominantemente o atributo Destreza (DES) e consomem Vigor (PVig) como recurso principal de ativação. 🗡 BLOCO 1: Manobras de Parry e Contra-Ataque
 
 #### 1. Aparada Fluida
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -502,6 +552,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP no atacante ao concluir a aparada.
 
 #### 2. Contra-Golpe Fulgurante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -512,6 +563,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 3. Deflexão Espelhada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -524,6 +576,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP no novo alvo atingido.
 
 #### 4. Parry Cruzado (Guarda Dupla)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -534,6 +587,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP no atacante se o Parry for bem-sucedido.
 
 #### 5. Riposta Devastadora
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -544,6 +598,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -7 PP no alvo. 🤸 BLOCO 2: Esquiva Fluida e Reposicionamento
 
 #### 6. Passo Sombra (Passo Lateral)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -554,6 +609,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : Regenera +2 PP próprios devido à preservação de equilíbrio.
 
 #### 7. Rolamento Acrobático
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 
@@ -565,6 +621,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : N/A.
 
 #### 8. Pivô Evasivo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -575,6 +632,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -2 PP no alvo por desorientação.
 
 #### 9. Salto Evasivo com Recuo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -585,6 +643,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : N/A.
 
 #### 10. Esquiva Cadenciada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -597,6 +656,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 🎯 BLOCO 3: Estocadas de Precisão e Pontos Fracos
 
 #### 11. Estocada Cirúrgica
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -607,6 +667,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 12. Perfuração de Articulação
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -617,6 +678,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 13. Flecha do Olho (Tiro de Precisão)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -627,6 +689,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 14. Tripla Estocada Rapidíssima
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -638,6 +701,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 -  Impacto de Postura : -2 PP por acerto (Total máximo: -6 PP) .
 
 #### 15. Golpe do Tendão
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -648,6 +712,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP no alvo. 🤺 BLOCO 4: Desarme, Fintas e Manipulação de Lâminas
 
 #### 16. Finta Enganadora
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -658,6 +723,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP no alvo por quebra de ritmo.
 
 #### 17. Desarme Elegante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -668,6 +734,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 18. Travar Lâmina (Bind)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -679,6 +746,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP em ambos os combatentes.
 
 #### 19. Corte de Varredura Báscula
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -689,6 +757,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 20. Desvio Mantida (Parry com Capa/Adaga)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -699,6 +768,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP no atacante. ⚔ BLOCO 5: Dança de Lâminas e Combinação Ágil
 
 #### 21. Dança do Duelista
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -709,6 +779,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP em cada um dos alvos.
 
 #### 22. Passo Fluído do Vento
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 1 Ponto de Vigor (PVig)
@@ -720,6 +791,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : N/A.
 
 #### 23. Sequência Flecha-e-Lâmina
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -730,6 +802,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 24. Guarda da Serpente
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -740,6 +813,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP se o ataque de oportunidade acertar.
 
 #### 25. Tormenta de Lâminas Duplas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -750,6 +824,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -2 PP por acerto (Total máximo: -8 PP) . 🛡 BLOCO 6: Táticas de Campo e Reação Defensiva
 
 #### 26. Postura do Cisne (Recomposição)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 
@@ -761,6 +836,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : Restaura +5 PP próprios.
 
 #### 27. Reflexo de Gato
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -771,6 +847,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : N/A.
 
 #### 28. Corte de Recuo de Lâmina
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -781,6 +858,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 29. Olho Tático (Análise de Guarda)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🟨 Forma
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 1 Ponto de Vigor (PVig)
@@ -791,6 +869,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Impacto de Postura : N/A.
 
 #### 30. Mestre da Esgrima Supremacia
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Técnica | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 
@@ -799,7 +878,7 @@ Fonte: [Cartas Técnicas.pdf](<../Rascunhos/Cartas Técnicas.pdf>)
 - Tipo de Ação : Ação
 - Alcance : Corporal (1,5m)
 - Efeito Ativo : A técnica máxima da disciplina Técnica. Executa uma sequência perfeita de ataque e contra-ataque. Causa 3d8 + DES de dano perfurante/cortante e zera o custo de Vigor do próximo Parry realizado na mesma rodada.
-- Impacto de Postura : -9 PP no alvo. ⚔ O bloco de 30 Cartas Técnicas está concluído. 📜
+- Impacto de Postura : -9 PP no alvo.
 
 <a id="fonte-4"></a>
 
@@ -811,6 +890,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 🎴 FASE 4: CATÁLOGO DAS 180 CARTAS DE DISCIPLINAS PARTE 3: AS 30 CARTAS ARCANAS As Cartas Arcanas representam a manipulação de energias elementais, feitiços de destruição, rituais sagrados/profanos, barreiras protetoras e controle de terreno. Elas exigem predominantemente os atributos Inteligência (INT) ou Fé (FÉ) e consomem Pontos de Mana (PM) como recurso primário de ativação. 🔥 BLOCO 1: Dano Elemental Direto (Fogo, Gelo e Trovão)
 
 #### 1. Lança de Arcana Elemental
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -821,6 +901,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 2. Orbe de Chama Purificadora
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -831,6 +912,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 3. Estilhaço de Gelo Profundo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -843,6 +925,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP no alvo por enrijecimento articular.
 
 #### 4. Descarga Eletrostática
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -853,6 +936,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -3 PP em cada alvo atingido.
 
 #### 5. Meteoro Concentrado
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 6 Pontos de Mana (PM)
@@ -863,6 +947,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -6 PP em todos na área de impacto. ✝ BLOCO 2: Rituais Sacros, Milagres e Cura de Fé
 
 #### 6. Luz da Redenção (Cura Primária)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -873,6 +958,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : Restaura +3 PP no alvo curado.
 
 #### 7. Aura de Purificação Doutrinária
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -884,6 +970,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : Restaura +2 PP no conjurador e aliados.
 
 #### 8. Julgamento Radiante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -894,16 +981,18 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 9. Bênção de Vigor Espiritual
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
 - Requisito Mínimo : FÉ 13, VIG 12
 - Tipo de Ação : Ação Bônus
 - Alcance : Pessoal ou Toque
-- Efeito Ativo : Abençoa o corpo com resiliência divina durante 2 turnos. O alvo recebe regeneração temporária de 2 Pontos de Vigor (PVig) por turno.
+- Efeito Ativo : Abençoa o corpo com resiliência divina durante 2 turnos. O alvo recupera 2 Pontos de Vigor (PVig) adicionais no início de cada um de seus turnos enquanto o efeito durar.
 - Impacto de Postura : Restaura +4 PP temporários.
 
 #### 10. Santuário Doutrinário Impenetrável
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Mana (PM)
@@ -914,6 +1003,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP nos inimigos repelidos. 🛡 BLOCO 3: Barreiras Arcanas e Proteção Eterizada
 
 #### 11. Escudo Arcano de Reação
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Mana (PM)
@@ -925,6 +1015,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : Previne até -3 PP de dano de postura.
 
 #### 12. Aegis Cristalina
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -935,6 +1026,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : Concede imunidade a dano de postura enquanto o escudo cristalino estiver ativo.
 
 #### 13. Reflexão de Projéteis Eterizados
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -945,6 +1037,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP no atacante original se o projétil refletido acertar.
 
 #### 14. Armadura Elemental de Vingança
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -955,6 +1048,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -2 PP no atacante.
 
 #### 15. Muro de Força Cristalina
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 
 -  Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
@@ -966,6 +1060,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : N/A. 🕸 BLOCO 4: Controle de Terreno e Imobilização Arcana
 
 #### 16. Teia de Gravidade Arcana
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -976,6 +1071,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -2 PP por turno na área.
 
 #### 17. Raízes de Gelo Aprisionadoras
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -986,6 +1082,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 18. Vórtice de Atração Arcana
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -996,6 +1093,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP em todos os alvos puxados.
 
 #### 19. Névoa de Desorientação Etérea
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -1006,6 +1104,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : N/A.
 
 #### 20. Explosão Repulsiva de Mana
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -1016,6 +1115,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP nos inimigos atingidos. 👁 BLOCO 5: Dreno Eterizado, Manipulação e Ruptura Mental
 
 #### 21. Dreno Eterizado de Mana
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Mana (PM)
@@ -1026,6 +1126,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 22. Sobrecarga Mental de Ruptura
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -1037,6 +1138,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 -  Impacto de Postura : -6 PP no alvo (Dreno direto de postura psíquica).
 
 #### 23. Ilusão de Duplicata Espectral
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -1047,6 +1149,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : N/A.
 
 #### 24. Queima de Mana Hostil
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -1057,6 +1160,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 25. Presença Intimidadora Arcanista
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -1067,6 +1171,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -3 PP em alvos que falharem na salvaguarda. 🌟 BLOCO 6: Feitiços Supremos e Cataclismos Arcanos
 
 #### 26. Nova de Plasma Elemental
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 6 Pontos de Mana (PM)
@@ -1078,6 +1183,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -6 PP em todos os inimigos na área.
 
 #### 27. Tempestade de Raios Gravitacionais
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 7 Pontos de Mana (PM)
@@ -1088,6 +1194,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -5 PP por turno atingido.
 
 #### 28. Rúnico da Ruptura Absoluta
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Mana (PM)
@@ -1098,6 +1205,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -50% da Postura Atual do alvo.
 
 #### 29. Cometa Arcano de Caos
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟣 Nexo
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 8 Pontos de Mana (PM)
@@ -1108,6 +1216,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Impacto de Postura : -10 PP em todos na área de impacto.
 
 #### 30. Ressonância Eterizada (Revisão Mágica)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Arcana | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Mana (PM)
@@ -1116,7 +1225,7 @@ Fonte: [Magia Arcana.pdf](<../Rascunhos/Magia Arcana.pdf>)
 - Tipo de Ação : Ação Bônus
 - Alcance : Pessoal
 - Efeito Ativo : Entra em sincronia com as correntes de mana do ambiente. Concede desconto de -2 PM no custo de ativação da próxima carta Arcana conjurada até o final do próximo turno.
-- Impacto de Postura : Restaura +4 PP próprios. 🔮 O bloco das 30 Cartas Arcanas está concluído.
+- Impacto de Postura : Restaura +4 PP próprios.
 
 <a id="fonte-5"></a>
 
@@ -1128,6 +1237,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 🎴 FASE 4: CATÁLOGO DAS 180 CARTAS DE DISCIPLINAS PARTE 4: AS 30 CARTAS SUTIS As Cartas Sutis representam a arte da furtividade, emboscadas letais, envenenamento, sangramentos hemorrágicos e a exploração impiedosa de Rupturas de Postura . Elas exigem predominantemente os atributos Destreza (DES) e Sorte (SOR) , consumindo Vigor (PVig) ou Mana (PM) como recurso de ativação. 🗡 BLOCO 1: Furtividade, Emboscada e Ataques Surpresa
 
 #### 1. Golpe das Sombras
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1138,6 +1248,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 2. Véu de Ocultação
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM) / Vigor (PVig)
@@ -1148,6 +1259,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : N/A.
 
 #### 3. Estocada nas Costas (Backstab)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1160,6 +1272,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 4. Passo Silencioso do Caçador
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 1 Ponto de Vigor (PVig)
@@ -1170,6 +1283,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : N/A.
 
 #### 5. Emboscada Fulminante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1180,6 +1294,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -7 PP no alvo surpreso. 💀 BLOCO 2: Exploração de Ruptura e Finalizações Vulneráveis
 
 #### 6. Punhalada na Jugular
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1190,6 +1305,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 7. Execução Sombria
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -1201,6 +1317,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 8. Sangria de Ruptura
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1211,6 +1328,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 9. Golpe de Misericórdia Oportunista
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -1221,6 +1339,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 10. Colapso de Ruptura (Explosão de Vulnerabilidade)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -1233,6 +1352,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 🧪 BLOCO 3: Venenos, Toxinas e Debuffs Insidiosos
 
 #### 11. Lâmina de Toxina Necrótica
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor / Mana
@@ -1243,6 +1363,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -2 PP por ataque envenenado.
 
 #### 12. Toxina Paralisante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1253,6 +1374,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 13. Dardo de Névoa Miasmática
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟣 Nexo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana (PM)
@@ -1263,6 +1385,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP no alvo na nuvem.
 
 #### 14. Soro Desorientador
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1274,6 +1397,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 15. Colapso Necrótico (Estouro de Toxina)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor / Mana
@@ -1284,6 +1408,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -5 PP no alvo. 🩸 BLOCO 4: Sangramento, Cortes Vitais e Hemorragia
 
 #### 16. Corte de Sangria Arterial
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1294,6 +1419,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 17. Laceração de Movimento
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1304,6 +1430,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 18. Hemorragia Acumulativa
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1315,6 +1442,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 19. Dreno Hemorrágico de Postura
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -1325,6 +1453,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -1 PP extra para cada 2 de dano de sangramento sofrido .
 
 #### 20. Exsangriação Total
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -1335,6 +1464,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -8 PP no alvo. 🃏 BLOCO 5: Truques de Ladino, Distração e Mobilidade Sombria
 
 #### 21. Bomba de Fumaça Evasiva
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -1345,6 +1475,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : N/A.
 
 #### 22. Leque de Adagas de Arremesso
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1355,6 +1486,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -2 PP por alvo atingido.
 
 #### 23. Truque de Distração (Giratória)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 1 Ponto de Vigor (PVig)
@@ -1365,6 +1497,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP no alvo por perda de guarda.
 
 #### 24. Gancho de Escalonamento Sombrio
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -1375,6 +1508,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -3 PP se puxar um inimigo.
 
 #### 25. Troca de Sombra (Substituição)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Mana / Vigor
@@ -1387,6 +1521,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 👑 BLOCO 6: Habilidades Sutis Supremas e Mestria Sombria
 
 #### 26. Dança das Mil Lâminas Venenosas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 6 Pontos de Vigor (PVig)
@@ -1397,6 +1532,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -2 PP por acerto (Total máximo: -10 PP) .
 
 #### 27. Marca da Morte Inevitável
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana / Vigor
@@ -1407,6 +1543,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -4 PP imediatos ao aplicar a marca.
 
 #### 28. Lâmina Fantasma (Ignorar Guarda)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Mana (PM)
@@ -1417,6 +1554,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 29. Execução da Sombra Suprema
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 6 Pontos de Vigor (PVig)
@@ -1428,6 +1566,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Impacto de Postura : -10 PP no alvo.
 
 #### 30. Saque do Escorpião (Recondicionamento Sombra)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Sutil | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 0 PVig (Consome Ação Bônus)
@@ -1435,7 +1574,7 @@ Fonte: [Cartas Sutis.pdf](<../Rascunhos/Cartas Sutis.pdf>)
 - Tipo de Ação : Ação Bônus
 - Alcance : Pessoal
 - Efeito Ativo : Ativada imediatamente após derrotar um oponente ou causar Ruptura de Postura. Restaura 4 Pontos de Vigor (PVig) e 2 Pontos de Mana (PM) instantaneamente.
-- Impacto de Postura : Restaura +4 PP próprios. ⚔ O bloco das 30 Cartas Sutis está concluído! 📜 Já temos as categorias Marciais (30) , Técnicas (30) , Arcanas (30) e Sutis (30) prontas.
+- Impacto de Postura : Restaura +4 PP próprios.
 
 <a id="fonte-6"></a>
 
@@ -1447,6 +1586,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 🎴 FASE 4: CATÁLOGO DAS 180 CARTAS DE DISCIPLINAS PARTE 5: AS 30 CARTAS HÍBRIDAS As Cartas Híbridas representam a síntese entre duas ou mais disciplinas. Elas combinam a força bruta, a esgrima tática, a feitiçaria arcana e as artes sombrias para criar efeitos sinérgicos devastadores. Por juntarem múltiplos caminhos, exigem requisitos duplos de atributos e consomem recursos mistos ( Vigor + Mana ). ⚡ BLOCO 1: Marcial + Arcana (Lâmina Elemental & Combate Titânico)
 
 #### 1. Lâmina Trovão
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Arcana) | Polarização : 🟣 Nexo / 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 3 PVig + 3 PM
@@ -1457,6 +1597,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -5 PP no alvo principal e -2 PP nos alvos secundários.
 
 #### 2. Escudo de Chamas Rúnicas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Arcana) | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig + 2 PM
@@ -1467,6 +1608,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -3 PP no atacante.
 
 #### 3. Martelo do Cataclismo Arcano
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Arcana) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 PVig + 4 PM
@@ -1479,6 +1621,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -7 PP em todos os alvos atingidos.
 
 #### 4. Impacto Glacial Esmagador
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Arcana) | Polarização : 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 3 PVig + 3 PM
@@ -1489,6 +1632,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 5. Investida Eterizada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Arcana) | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig + 2 PM
@@ -1499,6 +1643,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no alvo final. 🤺 BLOCO 2: Técnica + Arcana (Esgrima Rúnica & Deflexão Mágica)
 
 #### 6. Parry Eterizado
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Arcana) | Polarização : 🟦 Fluxo / 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig + 2 PM
@@ -1509,6 +1654,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no atacante.
 
 #### 7. Estocada de Cristal Arcano
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Arcana) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig + 2 PM
@@ -1519,6 +1665,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 8. Dança de Lâminas Rúnicas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Arcana) | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 3 PVig + 3 PM
@@ -1529,6 +1676,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -2 PP por réplica conectada (Total extra: -6 PP) .
 
 #### 9. Desvio de Projétil Sacro
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Arcana) | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 1 PVig + 2 PM
@@ -1539,6 +1687,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : N/A.
 
 #### 10. Lâmina de Vento Cortante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Arcana) | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig + 2 PM
@@ -1551,6 +1700,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 🗡 BLOCO 3: Marcial + Sutil (Execução Bruta & Furtividade Pesada)
 
 #### 11. Guerreiro das Sombras
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 PVig
@@ -1561,6 +1711,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 12. Baluarte Furtivo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Sutil) | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig
@@ -1571,6 +1722,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : Restaura +3 PP próprios.
 
 #### 13. Esmagar Sangrento
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 PVig
@@ -1581,6 +1733,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 14. Agarre Sombrio com Asfixia
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Sutil) | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 PVig
@@ -1592,6 +1745,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 15. Execução em Ruptura Massiva
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Marcial + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 PVig
@@ -1602,6 +1756,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -8 PP (Zera qualquer tentativa de recuperação do alvo). 🐍 BLOCO 4: Técnica + Sutil (Dança Venenosa & Precisão Sombria)
 
 #### 16. Lâmina do Escorpião Ágil
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 PVig
@@ -1612,6 +1767,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 17. Finta Sombria com Sangria
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Sutil) | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 PVig
@@ -1622,6 +1778,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -3 PP no alvo por quebra de guarda.
 
 #### 18. Passo Fantasma do Duelista
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Sutil) | Polarização : 🟦 Fluxo
 
 -  Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
@@ -1633,6 +1790,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no atacante.
 
 #### 19. Desarme com Injeção de Toxina
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Sutil) | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 PVig
@@ -1643,6 +1801,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 20. Estocada Hemorrágica de Precisão
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Técnica + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 PVig
@@ -1653,6 +1812,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -6 PP no alvo. 🔮 BLOCO 5: Arcana + Sutil (Feitiçaria Sombria & Rituais Insidiosos)
 
 #### 21. Explosão de Toxina Arcana
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Arcana + Sutil) | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 1 PVig + 3 PM
@@ -1663,6 +1823,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -4 PP no alvo.
 
 #### 22. Lança de Névoa Necrótica
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Arcana + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 PM
@@ -1673,6 +1834,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 23. Sombra Aprisionadora
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Arcana + Sutil) | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 PM
@@ -1683,6 +1845,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -3 PP no alvo.
 
 #### 24. Teleporte de Sombra com Estocada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Arcana + Sutil) | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 2 PVig + 3 PM
@@ -1693,6 +1856,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -5 PP no alvo.
 
 #### 25. Dreno Espiritual em Ruptura
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida (Arcana + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 PM
@@ -1705,6 +1869,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 👑 BLOCO 6: Tri-Sinergias & Mestrias Híbridas Supremas
 
 #### 26. Avatar da Tempestade (Guerra & Feitiço)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida Suprema (Marcial + Arcana + Técnica) | Polarização : 🟣 Nexo
 - Custo de Capacidade : 7 Pontos (Custa 4 se polarizado)
 - Custo de Ativação : 4 PVig + 4 PM
@@ -1715,6 +1880,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -8 PP em todos os inimigos atingidos.
 
 #### 27. Lâmina Devoradora de Almas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida Suprema (Arcana + Sutil + Técnica) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 3 PVig + 3 PM
@@ -1725,16 +1891,18 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -6 PP no alvo.
 
 #### 28. Santuário de Guerra Inabalável
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida Suprema (Marcial + Arcana + Sutil) | Polarização : 🟨 Forma
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 4 PVig + 3 PM
 - Requisito Mínimo : FOR 15, FÉ 15, VIG 14
 - Tipo de Ação : Ação Bônus
 - Alcance : Área (Cúpula de 4,5m)
-- Efeito Ativo : Finca a espada/arma no chão gerando um campo sagrado por 2 turnos. Aliados na área recebem +3 de CA , regeneração de 2 PVig por turno e ficam imunes a emboscadas.
+- Efeito Ativo : Finca a espada/arma no chão gerando um campo sagrado por 2 turnos. Aliados na área recebem +3 de CA, recuperam 2 PVig adicionais no início de cada um de seus turnos e ficam imunes a emboscadas.
 - Impacto de Postura : Restaura +4 PP em todos os aliados na área.
 
 #### 29. Corte Dimensional de Ruptura Total
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida Suprema (Técnica + Arcana + Sutil) | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 7 Pontos (Custa 4 se polarizado)
 - Custo de Ativação : 5 PVig + 4 PM
@@ -1746,6 +1914,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Impacto de Postura : -10 PP em todos os alvos na linha.
 
 #### 30. Sincronia Harmônica dos Elementos
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Híbrida Suprema (Mestria de Todas as Disciplinas) | Polarização : 🟣 Nexo
 - Custo de Capacidade : 8 Pontos (Custa 4 se polarizado)
 - Custo de Ativação : 5 PVig + 5 PM
@@ -1753,7 +1922,7 @@ Fonte: [Cartas Híbridas.pdf](<../Rascunhos/Cartas Híbridas.pdf>)
 - Tipo de Ação : Ação
 - Alcance : Pessoal (Área de 6m)
 - Efeito Ativo : A arte máxima do sistema de cartas. Libera uma onda de choque elemental, física e de energia sombria simultaneamente. Causa 5d10 de dano verdadeiro (não pode ser reduzido por defesas ou resistências) em área.
-- Impacto de Postura : -12 PP em todos os inimigos e causa Ruptura de Postura imediata em alvos normais. 🎉 CATÁLOGO DAS 180
+- Impacto de Postura : -12 PP em todos os inimigos e causa Ruptura de Postura imediata em alvos normais.
 
 <a id="fonte-7"></a>
 
@@ -1765,6 +1934,7 @@ Fonte: [Cartas Balísticas.pdf](<../Rascunhos/Cartas Balísticas.pdf>)
 Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálogo das 30 Cartas Balísticas para seguir rigorosamente a mesma estrutura, nomenclatura e padrão de formatação das Cartas Marciais do documento-fonte do seu sistema. Aqui está o modelo oficial padronizado: 🏹 CATÁLOGO DAS 30 CARTAS BALÍSTICAS As Cartas Balísticas são focadas no combate à distância (arcos, bestas, pistolas rúnicas e arremessos), especializadas em perfuração de guarda, precisão cirúrgica, áreas de supressão e controle de distância. Elas utilizam predominantemente Vigor (PVig) como recurso de ativação e exigem Destreza (DES) como requisito central. 🎯 BLOCO 1: Disparos de Precisão e Longo Alcance
 
 #### 1. Flecha do Franco-Atirador
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1775,6 +1945,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -6 PP no alvo.
 
 #### 2. Disparo Perfurante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1785,6 +1956,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -4 PP no alvo.
 
 #### 3. Disparo Desarmante de Precisão
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1797,6 +1969,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -5 PP no alvo.
 
 #### 4. Tiro no Olho da Agulha
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1807,6 +1980,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -4 PP no alvo.
 
 #### 5. Disparo Transpassador de Véu
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1817,6 +1991,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -4 PP no alvo. 🌧 BLOCO 2: Chuva de Projéteis e Salvas em Área
 
 #### 6. Chuva de Flechas Sacras
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -1827,6 +2002,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -5 PP em cada alvo na área.
 
 #### 7. Virote Fragmentado de Granada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1838,6 +2014,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -6 PP em cada alvo na área.
 
 #### 8. Varredura com Pistolas Duplas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1848,6 +2025,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -4 PP nos alvos do cone.
 
 #### 9. Barreira de Flechas Contensoras
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1858,6 +2036,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -4 PP ao cruzar.
 
 #### 10. Névoa de Virotes Tóxicos
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1870,6 +2049,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 ⚡ BLOCO 3: Manobras de Agilidade, Mobilidade e Reação
 
 #### 11. Disparo em Rolamento (Roll-Shot)
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1880,6 +2060,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -3 PP no alvo.
 
 #### 12. Tiro à Queima-Roupa de Afastamento
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1890,6 +2071,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -6 PP no alvo.
 
 #### 13. Flecha Evasiva de Sombra
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1900,6 +2082,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -3 PP no atacante.
 
 #### 14. Salva Retaliatória
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -1911,6 +2094,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -3 PP no agressor.
 
 #### 15. Recarga Tática e Recuo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 1 Ponto de Vigor (PVig)
@@ -1921,6 +2105,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : Restaura +3 PP próprios. 💀 BLOCO 4: Dano Bruto, Ruptura e Execução Balística
 
 #### 16. Disparo de Execução Distante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 5 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 5 Pontos de Vigor (PVig)
@@ -1931,6 +2116,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -10 PP no alvo.
 
 #### 17. Virote da Ruptura Sombria
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1941,6 +2127,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -8 PP no alvo.
 
 #### 18. Disparo Repetidor Frenético
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 
@@ -1952,6 +2139,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -2 PP por disparo atingido (Total: -8 PP) .
 
 #### 19. Flecha do Meteoro Rúnico
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 6 Pontos (Custa 3 se polarizado)
 - Custo de Ativação : 6 Pontos de Vigor (PVig)
@@ -1962,6 +2150,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -12 PP no alvo.
 
 #### 20. Virote da Peste Escarlate
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🔴 Vórtice
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -1972,6 +2161,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -6 PP no alvo. 🔮 BLOCO 5: Projéteis Especiais e Utilitários Arcanos
 
 #### 21. Projétil Encantado por Runa
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -1982,6 +2172,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -4 PP no alvo.
 
 #### 22. Seta Concussiva de Choque
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 
 -  Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
@@ -1993,6 +2184,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -7 PP no alvo.
 
 #### 23. Aspirador de Vigor Rúnico
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -2003,6 +2195,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -3 PP no alvo.
 
 #### 24. Virote da Luz Inquisitorial
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 4 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 4 Pontos de Vigor (PVig)
@@ -2013,6 +2206,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -8 PP contra alvos profanos.
 
 #### 25. Armadilha Balística de Virote Oculto
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -2025,6 +2219,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 🏹 BLOCO 6: Táticas de Caça e Artes Supremas Balísticas
 
 #### 26. Estocada de Virote Duplo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 3 Pontos (Custa 2 se polarizado)
 - Custo de Ativação : 3 Pontos de Vigor (PVig)
@@ -2035,6 +2230,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -3 PP por disparo atingido.
 
 #### 27. Tiro de Marcação de Caçador
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -2045,6 +2241,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -2 PP no alvo.
 
 #### 28. Postura Inabalável do Arqueiro
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟨 Forma
 - Custo de Capacidade : 2 Pontos (Custa 1 se polarizado)
 - Custo de Ativação : 2 Pontos de Vigor (PVig)
@@ -2055,6 +2252,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : Restaura +3 PP próprios por turno ativo.
 
 #### 29. Projétil da Aniquilação Cósmica
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟣 Nexo
 - Custo de Capacidade : 7 Pontos (Custa 4 se polarizado)
 - Custo de Ativação : 7 Pontos de Vigor (PVig)
@@ -2066,6 +2264,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Impacto de Postura : -15 PP no alvo.
 
 #### 30. Sinfonia das Mil Flechas
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Balística | Polarização : 🟦 Fluxo
 - Custo de Capacidade : 8 Pontos (Custa 4 se polarizado)
 - Custo de Ativação : 8 Pontos de Vigor (PVig)
@@ -2073,7 +2272,7 @@ Você tem toda razão! Peço desculpas pela divergência. Ajustei todo o catálo
 - Tipo de Ação : Ação
 - Alcance : Área Total Visível (30m)
 - Efeito Ativo : A arte suprema da balística. Desfere uma tempestade de disparos em cascata atacando todos os inimigos visíveis no campo de batalha. Cada alvo sofre 2d6 + 4 + DES de dano perfurante.
-- Impacto de Postura : -6 PP em cada inimigo atingido. 🎯 O catálogo das 30 Cartas Balísticas agora está 100% idêntico em estrutura e padrão às Cartas Marciais . Deseja avançar para o próximo bloco de disciplinas (como as Cartas Técnicas , Arcanas ou Sutais )?
+- Impacto de Postura : -6 PP em cada inimigo atingido.
 
 ## Cartas Passivas
 
@@ -2084,151 +2283,181 @@ Todas as cartas abaixo têm Custo de Capacidade 0 no slot passivo, não exigem a
 ### Catálogo de 30 Cartas Passivas
 
 #### 01. Coração Tenaz
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: VIG 10 | Ação: Passiva | Alcance: Pessoal
 - Efeito: PV máximos aumentam em 5. | Impacto de Postura: N/A.
 
 #### 02. Fôlego de Ferro
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: VIG 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: PVig máximos aumentam em 2. | Impacto de Postura: N/A.
 
 #### 03. Reserva Interior
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: INT 10 | Ação: Passiva | Alcance: Pessoal
 - Efeito: PM máximos aumentam em 2. | Impacto de Postura: N/A.
 
 #### 04. Guarda Enraizada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: FOR 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: PP máximos aumentam em 2. | Impacto de Postura: N/A.
 
 #### 05. Pele de Pedra
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao sofrer dano físico | Requisito: VIG 13 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Reduz em 1 o primeiro dano físico recebido na rodada, até o mínimo de 1. | Impacto de Postura: N/A.
 
 #### 06. Passo Leve
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: DES 10 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Deslocamento aumenta em 1 m. | Impacto de Postura: N/A.
 
 #### 07. Reflexos Afiados
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: DES 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recebe +1 em testes de iniciativa. | Impacto de Postura: N/A.
 
 #### 08. Mira Paciente
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao atacar à distância | Requisito: DES 13 | Ação: Passiva | Alcance: Arma de projétil
 - Efeito: Recebe +1 no teste de ataque se não tiver se deslocado neste turno. | Impacto de Postura: N/A.
 
 #### 09. Mão Firme
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: FOR 11 | Ação: Passiva | Alcance: Arma corpo a corpo
 - Efeito: Uma vez por rodada, recebe +1 no teste para resistir a ser desarmado. | Impacto de Postura: N/A.
 
 #### 10. Olho para a Abertura
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao atacar um alvo com postura rompida | Requisito: SOR 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Causa +2 de dano nesse ataque. | Impacto de Postura: N/A.
 
 #### 11. Quebra-Guarda
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao acertar ataque corpo a corpo | Requisito: FOR 13 | Ação: Passiva | Alcance: Arma corpo a corpo
 - Efeito: Causa +1 PP de impacto ao alvo. | Impacto de Postura: -1 PP adicional no alvo.
 
 #### 12. Concentração Serena
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: INT 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recebe +1 em testes para manter concentração durante uma interrupção. | Impacto de Postura: N/A.
 
 #### 13. Fé Inabalável
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: FÉ 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recebe +1 em testes para resistir a medo e efeitos de coerção sobrenatural. | Impacto de Postura: N/A.
 
 #### 14. Instinto de Sobrevivência
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Vórtice | Custo de Capacidade: 0
 - Ativação: Uma vez por combate, ao cair abaixo da metade dos PV | Requisito: SOR 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recupera 2 PVig. | Impacto de Postura: N/A.
 
 #### 15. Recuperação Gradual
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Após 10 minutos sem combate | Requisito: VIG 11 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recupera 2 PV. Não ultrapassa o máximo de PV. | Impacto de Postura: N/A.
 
 #### 16. Meditação Rúnica
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Após 10 minutos sem combate | Requisito: INT 11 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recupera 1 PM. Não ultrapassa o máximo de PM. | Impacto de Postura: N/A.
 
 #### 17. Pulso Revigorante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao receber cura de outra fonte | Requisito: FÉ 11 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recupera 1 PV adicional. | Impacto de Postura: N/A.
 
 #### 18. Esquiva Econômica
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Fluxo | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao realizar Esquiva | Requisito: DES 13 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Reduz em 1 PVig o custo da manobra, até o mínimo de 1. | Impacto de Postura: N/A.
 
 #### 19. Aparar e Revidar
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, após um Parry bem-sucedido | Requisito: FOR 11 | Ação: Passiva | Alcance: Pessoal
 - Efeito: O atacante sofre 1 PP adicional. | Impacto de Postura: -1 PP no atacante.
 
 #### 20. Mira Distante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: DES 12 | Ação: Passiva | Alcance: Arma de projétil
 - Efeito: A penalidade de alcance da arma começa 3 m além da distância normal. | Impacto de Postura: N/A.
 
 #### 21. Virote Penetrante
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Vórtice | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao acertar com besta | Requisito: DES 13 | Ação: Passiva | Alcance: Besta
 - Efeito: Ignora 1 ponto de redução de dano do alvo. | Impacto de Postura: N/A.
 
 #### 22. Corte Preciso
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao acertar com lâmina | Requisito: DES 13 | Ação: Passiva | Alcance: Arma de lâmina
 - Efeito: Causa +1 de dano. | Impacto de Postura: N/A.
 
 #### 23. Peso do Martelo
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao acertar com martelo ou maça | Requisito: FOR 13 | Ação: Passiva | Alcance: Martelo ou maça
 - Efeito: Causa +1 PP de impacto ao alvo. | Impacto de Postura: -1 PP adicional no alvo.
 
 #### 24. Proteção Compartilhada
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, quando aliado adjacente sofre dano | Requisito: VIG 12 | Ação: Passiva | Alcance: Aliado adjacente
 - Efeito: Reduz em 1 o dano sofrido pelo aliado, até o mínimo de 1. | Impacto de Postura: N/A.
 
 #### 25. Resistência ao Veneno
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Forma | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: VIG 12 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recebe +2 em testes para resistir a venenos e toxinas. | Impacto de Postura: N/A.
 
 #### 26. Âncora Mental
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: INT 13 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Recebe +2 em testes para resistir a ilusões e controle mental. | Impacto de Postura: N/A.
 
 #### 27. Caçador de Abominações
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Vórtice | Custo de Capacidade: 0
 - Ativação: Uma vez por rodada, ao atacar uma Abominação | Requisito: SOR 11 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Causa +2 de dano contra esse alvo. | Impacto de Postura: N/A.
 
 #### 28. Liderança Tranquila
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Nexo | Custo de Capacidade: 0
 - Ativação: Contínua | Requisito: FÉ 13 | Ação: Passiva | Alcance: Aliados a 3 m
 - Efeito: Aliados na área recebem +1 em testes para resistir a medo enquanto puderem ouvir você. | Impacto de Postura: N/A.
 
 #### 29. Sorte do Deserdado
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Vórtice | Custo de Capacidade: 0
 - Ativação: Uma vez por sessão, após falhar em um teste | Requisito: SOR 13 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Repita o teste e use o novo resultado. | Impacto de Postura: N/A.
 
 #### 30. Último Recurso
+- Raridade: Comum ([R]=0) | Nível: N1
 - Categoria: Passiva | Polarização: Vórtice | Custo de Capacidade: 0
 - Ativação: Uma vez por combate, quando seus PV chegarem a 0 | Requisito: VIG 14 | Ação: Passiva | Alcance: Pessoal
 - Efeito: Quando um dano o reduziria a 0 PV, permanece com 1 PV. Não evita efeitos de morte direta ou dano adicional no mesmo evento. | Impacto de Postura: N/A.

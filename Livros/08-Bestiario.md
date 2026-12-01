@@ -3,7 +3,7 @@
 > Criaturas, ameaças, chefes, intenções e mecânicas especiais.
 
 **Projeto:** DreadBorn  
-**Estado:** compilação editorial inicial.
+**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
@@ -24,6 +24,8 @@
 - As intenções são anunciadas antes de resolver a rodada. Adaptações narrativas não devem ocultar os efeitos mecânicos.
 
 ## Material consolidado
+
+> As regras gerais de combate, recursos e condições do [Livro do Jogador](01-Livro-do-Jogador.md) e do [Guia do Mestre](02-Guia-do-Mestre.md) prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
 
 <a id="fonte-1"></a>
 
@@ -278,7 +280,7 @@ Fonte: [Bestiário Souls-Like.pdf](<../Rascunhos/Bestiário Souls-Like.pdf>)
 - Deck de Intenção :
 - Intenção A (Estocada de Ruptura) : 2d6 + 4 de dano. Se o alvo estiver com menos de 50% de PP, inflige dreno de postura dobrado ( -8 PP ).
 - Intenção B (Salto Espiritual) : Teleporta-se diretamente para o lado do jogador com a menor porcentagem de barra de Postura (PP).
-- Mecânica Mortal : Prioriza implacavelmente o jogador mais próximo de sofrer Ruptura de Postura , ignorando provocalções e tanques. ⚔ Avançando no Catálogo do Bestiário: Já temos catalogados 30 Inimigos Finais com seus Decks de Intenção e Mecânicas Mortais (15 Espreitadores + 15 Perseguidores).
+- Mecânica Mortal : Prioriza implacavelmente o jogador mais próximo de sofrer Ruptura de Postura, ignorando provocações e tanques.
 
 <a id="fonte-2"></a>
 
@@ -408,7 +410,7 @@ Fonte: [Guardiões de Elite.pdf](<../Rascunhos/Guardiões de Elite.pdf>)
 - Deck de Intenção :
 - Intenção A (Marretada Destruidora de Armaduras) : 2d10 + 5 de dano contundente. Reduz a CA do alvo em -2 pontos durante 2 turnos. (-8 PP no alvo)
 - Intenção B (Guarda Titânica de Retenção) : Absorve o próximo ataque físico completamente e converte o dano em um bônus de +5 no seu próximo ataque.
-- Mecânica Mortal : O dano de postura da Marreta ignora defesas passivas; se a barra de PP do alvo estiver cheia, o primeiro golpe drena 50% da postura atual de uma só vez . 🛡 A Categoria 3: Campeões e Guardiões de Elite (15 Inimigos) está finalizada!
+- Mecânica Mortal : O dano de postura da Marreta ignora defesas passivas; se a barra de PP do alvo estiver cheia, o primeiro golpe drena 50% da postura atual de uma só vez.
 
 <a id="fonte-3"></a>
 
@@ -672,7 +674,7 @@ Fonte: [Abominações da Praga.pdf](<../Rascunhos/Abominações da Praga.pdf>)
 - Intenção A (Golpe de Braço-Machado Mutado) : 2d10 + 5 de dano cortante/contundente. (-7 PP)
 - Intenção B (Grito Mutacional) : Faz brotar espinhos musculares em seu corpo. Devolve 1d8 de dano físico para cada golpe corporal que receber durante 1 turno.
 
--  Mecânica Mortal : Quando sua barra de Postura entra em Ruptura, ele não fica atordoado — em vez disso, entra em Frenesi Mutacional , aumentando sua velocidade em +6m e seu dano em +4 durante 1 turno. 📜 Categoria 5: Abominações & Vetores de Praga (15 Inimigos) totalmente finalizada! Já temos 75 Inimigos Finais devidamente catalogados. Podermos prosseguir para a CATEGORIA 6: COLOSSOS & TITÃS DE GUERRA (15 INIMIGOS) para fechar o bloco das 6 categorias principais de 15 tipos?
+- Mecânica Mortal : Quando sua barra de Postura entra em Ruptura, ele não fica atordoado — em vez disso, entra em Frenesi Mutacional, aumentando sua velocidade em +6m e seu dano em +4 durante 1 turno.
 
 <a id="fonte-5"></a>
 
@@ -803,7 +805,7 @@ Fonte: [Colossos e Titãs.pdf](<../Rascunhos/Colossos e Titãs.pdf>)
 - Intenção A (Golpe do Julgamento de Ruína) : 4d8 + 6 de dano físico/sagrado massivo. (-10 PP)
 - Intenção B (Onda de Choque Sísmico) : Varre todo o mapa com uma onda de choque. Jogadores devem passar em salvaguarda de DES ou sofrem 2d8 de dano e ficam Caídos . (-6 PP em todos)
 
--  Mecânica Mortal : Possui duas barras de Postura (PP) integradas. Zerar a primeira apenas desativa sua Intenção B; é necessário zerar a segunda barra para causar a Ruptura Absoluta . 🎉
+- Mecânica Mortal : Possui duas barras de Postura (PP) integradas. Zerar a primeira apenas desativa sua Intenção B; é necessário zerar a segunda barra para causar a Ruptura Absoluta.
 
 <a id="fonte-6"></a>
 
@@ -994,13 +996,4 @@ A manifestação máxima da psique humana e do inconsciente coletivo. Esta entid
 - Intenção B: Desintegração de Ficha (Apaga 1 atributo do jogador│ │ temporariamente durante o combate). │ ├─────────────────────────────────────────────────────────────────┤ │ AÇÃO LENDÁRIA DE ARENA (Fim da Rodada): │ │
 - Efeito de Lacan/Žižek: Troca a ficha de combate de 2 jogadores│ │ entre si por 1 rodada inteira (um joga com o deck do outro). │ ├─────────────────────────────────────────────────────────────────┤ │ RUPTURA ABSOLUTA: │ │
 - O Espelho se quebra. A entidade fica indefesa por 1 rodada. │ │ Todos os ataques causam **Dano Crítico Máximo Automático**. │ └─────────────────────────────────────────────────────────────────┘
-- Mecânica Mortal : Atacar o Arquétipo Unificado enquanto ele estiver com a Inversão de Causalidade ativa cura a Entidade e inflige o dano diretamente na Vida do próprio atacante. 🎉 BESTIÁRIO COMPLETO E FINALIZADO (102 CRIATURAS)!
-- 90 Inimigos Finais distribuídos pelas 6 Categorias Principais (15 em cada).
-- 12 Chefes Ícones (6 Chefes de Domínio + 6 Entidades Primordiais Cósmicas). Agora que finalizamos o Bestiário, temos todas as fundações prontas:
-
-1. Sistema Core de Cartas, Vigor, Mana, CA, Postura, Parry e Ruptura.
-
-2. Catálogo de Cartas Marciais, Técnicas, Arcanas, Sutis e Híbridas. 3. 150 Equipamentos Base (15 por Slot com Sinergias e Preços).
-
-
-.
+- Mecânica Mortal : Atacar o Arquétipo Unificado enquanto ele estiver com a Inversão de Causalidade ativa cura a Entidade e inflige o dano diretamente na Vida do próprio atacante.

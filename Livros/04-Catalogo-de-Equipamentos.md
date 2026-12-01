@@ -3,7 +3,7 @@
 > Equipamentos, slots, sinergias e melhoria.
 
 **Projeto:** DreadBorn  
-**Estado:** compilação editorial inicial.
+**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
@@ -25,38 +25,197 @@
 - Dez slots: 1 Cabeça; 2 Torso; 3 Braços/Mãos; 4 Pernas/Pés; 5 Arma Primária; 6 Mão Secundária/Escudo; 7 Anel 1; 8 Anel 2; 9 Amuleto/Colar; 10 Cinto/Utilitário.
 - O slot 1 é **Cabeça/Elmo** e já possui 15 itens no catálogo de origem *Arsenal RPG.pdf*.
 - São compilados 15 itens base por slot nos dez slots (150 itens), mais 15 armas balísticas novas para arcos/bestas (165 itens no total).
-- Runas aprimoram equipamento N1–N4; Platina é necessária para N5, N6/N6+ e raridades Lendária/Divina. Custos/receitas de forja continuam pendentes de tabela.
+- Runas aprimoram equipamento N1–N4; Platina é necessária para N5 e N6. Custos e receitas de forja continuam pendentes de tabela.
+- Os itens deste catálogo são perfis-base; um item sem raridade ou nível indicados é tratado como Comum N1. Consulte o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md) para a progressão separada de raridade e nível e para os limites de efeitos.
 
 ### Arnês Rúnico
 
 Todo personagem possui um **Arnês Rúnico**, equipamento que guarda e permite canalizar as Estelas de Runa. Ele não substitui os dez slots de equipamento.
 
+### Armas e dano de cartas
+
+O slot de Arma Primária representa a mão principal; o slot de Mão Secundária pode conter escudo, arma, catalisador ou outro equipamento compatível. Um ataque físico básico usa uma Ação, não custa PVig e usa o dado de dano e o atributo indicados no perfil de uma arma equipada. Normalmente se usa a arma principal, mas uma arma secundária pode ser escolhida como a única arma do ataque. A mão secundária não acrescenta outro dado de dano nem concede um ataque automático; a ação ou carta precisa indicar expressamente que usa ambas as mãos ou armas.
+
+Quando uma carta de ataque usa uma arma, o dano indicado na carta substitui o dado-base e o modificador de atributo da arma naquele ataque. Não some os dados nem o atributo da arma ao dano da carta. Características e passivos da arma só se aplicam se forem compatíveis e explicitamente acionados; se a carta definir alcance ou tipo de dano, vale o da carta. Ataques mágicos básicos não somam o dado-base de cajados ou catalisadores.
+
+O campo **Efeito Passivo Livre** é espaço opcional para o Mestre adaptar o item à campanha; não exige conceder um bônus mecânico a todo equipamento. Efeitos especiais já escritos na ficha são parte do perfil do item e podem ter seus próprios limites — por exemplo, a Besta Rúnica de Cristal permite canalizar uma Estela Arcana pelo virote uma vez por combate. Para passivos mecânicos, registre gatilho, quantidade, duração, limite de uso e foco de aprimoramento. Efeitos de recuperação seguem limite individual e não há limite global de ativações por personagem. Efeitos diferentes podem ser usados no mesmo combate, respeitando cada limite; efeitos idênticos não se acumulam, a menos que a ficha autorize expressamente. Consulte o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md) para a referência de potência por raridade.
+
 ### Armas para arcos e bestas
 
-Estas 15 armas completam a oferta do Slot 5. Valores, preços e requisitos são propostas iniciais para playtest. Arcos e bestas usam munição apropriada; ação e custo de recarga devem seguir a regra geral de equipamento da campanha.
+Estas 15 armas completam a oferta do Slot 5. Valores, preços e requisitos são propostas iniciais para playtest. Para manter o padrão do restante do catálogo, cada ficha informa slot, preço, requisito, conjunto, foco, atributo base e efeitos. Todas são itens individuais, sem sinergia de conjunto. Arcos usam flechas e bestas usam virotes; a ação e o custo de recarga seguem a regra geral de equipamento da campanha.
 
 ### Arcos
 
-#### 1. Arco Curto de Caça — 65 pratas; DES 12; 1d6 + DES perfurante; alcance 18 m; leve e fácil de usar em movimento.
-#### 2. Arco Recurvo de Guerra — 100 pratas; DES 13; 1d8 + DES perfurante; alcance 24 m; estável em disparos consecutivos.
-#### 3. Arco Longo de Freixo — 145 pratas; DES 14; 1d8 + DES perfurante; alcance 30 m; não recebe penalidade de alcance contra alvos visíveis a longa distância.
-#### 4. Arco de Caça de Dornália — 90 pratas; DES 13; 1d8 + DES perfurante; alcance 24 m; vantagem em rastrear criaturas feridas.
-#### 5. Arco Composto de Chifre — 180 pratas; FOR 12, DES 15; 1d10 + DES perfurante; alcance 27 m; exige força para tensionar a corda.
-#### 6. Arco Rúnico de Sanguis — 210 pratas; DES 14, FÉ 11; 1d8 + DES perfurante; alcance 24 m; uma vez por rodada, converte o dano em sagrado contra mortos-vivos.
-#### 7. Arco de Guerra do Basalto — 230 pratas; FOR 14, DES 14; 1d10 + DES perfurante; alcance 27 m; causa +2 PP de impacto contra alvos em guarda.
+#### 1. Arco Curto de Caça
+- Slot: Arma Primária
+- Preço Base: 65 Peças de Prata
+- Requisito Mínimo: DES 12
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Mobilidade e combate à distância
+- Atributo Base: Dano: 1d6 + modificador de DES (Perfurante / Distância 18 m)
+- Efeito Especial: Leve e fácil de usar em movimento.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 2. Arco Recurvo de Guerra
+- Slot: Arma Primária
+- Preço Base: 100 Peças de Prata
+- Requisito Mínimo: DES 13
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Disparos consecutivos
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
+- Efeito Especial: Construção estável, adequada a disparos consecutivos.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 3. Arco Longo de Freixo
+- Slot: Arma Primária
+- Preço Base: 145 Peças de Prata
+- Requisito Mínimo: DES 14
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Alcance e precisão
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 30 m)
+- Efeito Especial: Não recebe penalidade de alcance contra alvos visíveis a longa distância.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 4. Arco de Caça de Dornália
+- Slot: Arma Primária
+- Preço Base: 90 Peças de Prata
+- Requisito Mínimo: DES 13
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Caça e rastreamento
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
+- Efeito Especial: Concede vantagem em testes para rastrear criaturas feridas.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 5. Arco Composto de Chifre
+- Slot: Arma Primária
+- Preço Base: 180 Peças de Prata
+- Requisito Mínimo: FOR 12, DES 15
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Potência de disparo
+- Atributo Base: Dano: 1d10 + modificador de DES (Perfurante / Distância 27 m)
+- Efeito Especial: O arco exige força para tensionar a corda; requer FOR 12.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 6. Arco Rúnico de Sanguis
+- Slot: Arma Primária
+- Preço Base: 210 Peças de Prata
+- Requisito Mínimo: DES 14, FÉ 11
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Caça a mortos-vivos
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
+- Efeito Especial: Uma vez por rodada, pode converter o dano do disparo em dano Sagrado contra mortos-vivos.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 7. Arco de Guerra do Basalto
+- Slot: Arma Primária
+- Preço Base: 230 Peças de Prata
+- Requisito Mínimo: FOR 14, DES 14
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Dano e ruptura de guarda
+- Atributo Base: Dano: 1d10 + modificador de DES (Perfurante / Distância 27 m)
+- Efeito Especial: Causa +2 PP de impacto contra alvos em guarda.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
 
 ### Bestas
 
-#### 8. Besta de Mão — 125 pratas; DES 13; 1d6 + DES perfurante; alcance 12 m; pode ser empunhada com uma mão.
-#### 9. Besta Leve de Patrulha — 95 pratas; DES 12; 1d8 + DES perfurante; alcance 18 m; leve, adequada a patrulhas e emboscadas.
-#### 10. Besta Pesada de Kael-Ghar — 180 pratas; FOR 14, DES 13; 1d10 + DES perfurante; alcance 30 m; disparo pesado, com recarga mais exigente.
-#### 11. Besta de Repetição Tríplice — 260 pratas; DES 15; 1d8 + DES perfurante; alcance 24 m; comporta três virotes antes de recarregar.
-#### 12. Besta de Precisão do Vigia — 320 pratas; DES 16; 1d12 + DES perfurante; alcance 36 m; exige que o atirador não se mova antes do disparo.
-#### 13. Besta de Caça Antipraga — 150 pratas; DES 13, VIG 11; 1d8 + DES perfurante; alcance 18 m; virotes tratados causam +1d4 contra vetores de praga.
-#### 14. Besta Rúnica de Cristal — 285 pratas; DES 14, INT 13; 1d8 + DES perfurante e arcano; alcance 30 m; uma vez por combate, pode canalizar uma Estela Arcana pelo virote.
-#### 15. Besta de Cerco Portátil — 350 pratas; FOR 16, DES 14; 2d8 + DES perfurante; alcance 45 m; precisa ser apoiada antes do disparo.
+#### 8. Besta de Mão
+- Slot: Arma Primária
+- Preço Base: 125 Peças de Prata
+- Requisito Mínimo: DES 13
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Combate à distância com uma mão
+- Atributo Base: Dano: 1d6 + modificador de DES (Perfurante / Distância 12 m)
+- Efeito Especial: Pode ser empunhada com uma mão.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 9. Besta Leve de Patrulha
+- Slot: Arma Primária
+- Preço Base: 95 Peças de Prata
+- Requisito Mínimo: DES 12
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Patrulha e emboscada
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 18 m)
+- Efeito Especial: Leve, adequada a patrulhas e emboscadas.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 10. Besta Pesada de Kael-Ghar
+- Slot: Arma Primária
+- Preço Base: 180 Peças de Prata
+- Requisito Mínimo: FOR 14, DES 13
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Potência de disparo
+- Atributo Base: Dano: 1d10 + modificador de DES (Perfurante / Distância 30 m)
+- Efeito Especial: Disparo pesado, com recarga mais exigente.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 11. Besta de Repetição Tríplice
+- Slot: Arma Primária
+- Preço Base: 260 Peças de Prata
+- Requisito Mínimo: DES 15
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Disparos consecutivos
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
+- Efeito Especial: Comporta três virotes antes de precisar ser recarregada.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 12. Besta de Precisão do Vigia
+- Slot: Arma Primária
+- Preço Base: 320 Peças de Prata
+- Requisito Mínimo: DES 16
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Precisão e longo alcance
+- Atributo Base: Dano: 1d12 + modificador de DES (Perfurante / Distância 36 m)
+- Efeito Especial: O atirador não pode se deslocar antes de disparar no mesmo turno.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 13. Besta de Caça Antipraga
+- Slot: Arma Primária
+- Preço Base: 150 Peças de Prata
+- Requisito Mínimo: DES 13, VIG 11
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Caça a vetores de praga
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 18 m)
+- Efeito Especial: Virotes tratados causam +1d4 de dano contra vetores de praga.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 14. Besta Rúnica de Cristal
+- Slot: Arma Primária
+- Preço Base: 285 Peças de Prata
+- Requisito Mínimo: DES 14, INT 13
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Dano híbrido e canalização arcana
+- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante e Arcano / Distância 30 m)
+- Efeito Especial: Uma vez por combate, pode canalizar uma Estela Arcana pelo virote.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
+
+#### 15. Besta de Cerco Portátil
+- Slot: Arma Primária
+- Preço Base: 350 Peças de Prata
+- Requisito Mínimo: FOR 16, DES 14
+- Conjunto: Nenhum (item individual)
+- Foco Primário: Dano e alcance extremos
+- Atributo Base: Dano: 2d8 + modificador de DES (Perfurante / Distância 45 m)
+- Efeito Especial: Precisa ser apoiada antes do disparo.
+- Sinergia de Conjunto: Não se aplica.
+- Efeito Passivo Livre: (Definido pelo Mestre).
 
 ## Material consolidado
+
+> As decisões consolidadas acima prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
 
 <a id="fonte-1"></a>
 
@@ -217,7 +376,7 @@ Fonte: [Armaduras de Torso.pdf](<../Rascunhos/Armaduras de Torso.pdf>)
 - Atributo Base : CA 11 + Modificador Integral de DES | +3 PV, +3 PM & +3 PVig Máximos
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
 
--  Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 2 (Torso) está finalizado com seus 15 itens base!
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 <a id="fonte-2"></a>
 
@@ -377,7 +536,7 @@ Fonte: [Catálogo de Equipamentos.pdf](<../Rascunhos/Catálogo de Equipamentos.p
 - Foco Primário : Adaptabilidade Flexível
 - Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 3 (Braços / Mãos) está concluído!
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 <a id="fonte-3"></a>
 
@@ -537,7 +696,7 @@ Fonte: [Guia de Grevas.pdf](<../Rascunhos/Guia de Grevas.pdf>)
 - Foco Primário : Adaptabilidade Flexível
 - Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 4 (Pernas e Pés) está concluído!
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 Podemos avançar para o SLOT 5: ARMA PRIMÁRIA (15 Itens Base) para mapear o arsenal principal (espadas pesadas, katanas, cajados, arcos, machados e adagas)?
 
@@ -702,7 +861,7 @@ Fonte: [Arsenal Primário.pdf](<../Rascunhos/Arsenal Primário.pdf>)
 - Foco Primário : Adaptabilidade Flexível
 - Atributo Base : Dano: 1d6 + Modificador de FOR ou DES (Cortante / 1 Mão) | +2 PV, +2 PM & +2 PVig Máximos
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 5 (Arma Primária) está 100% concluído!
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 <a id="fonte-5"></a>
 
@@ -865,7 +1024,7 @@ Fonte: [Equipamentos de Combate.pdf](<../Rascunhos/Equipamentos de Combate.pdf>)
 - Atributo Base : +1 de CA Base | +2 PV, +2 PM & +2 PVig Máximos
 
 -  Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 6 (Mão Secundária / Escudo) está 100% estruturado!
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 <a id="fonte-6"></a>
 
@@ -1025,7 +1184,7 @@ Fonte: [Anéis de Equipamento.pdf](<../Rascunhos/Anéis de Equipamento.pdf>)
 - Foco Primário : Adaptabilidade Flexível
 - Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 7 (Anel 1) está concluído!
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 Podemos avançar para o SLOT 8: ANEL 2 (15 Itens Base) para mapear anéis focados em amplificação de utilidade, crítico avançado, redução de custos e mobilidade?
 
@@ -1190,7 +1349,7 @@ Fonte: [Anéis de Combate.pdf](<../Rascunhos/Anéis de Combate.pdf>)
 - Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
 
--  Efeito Passivo Livre : (Definido pelo Mestre) 📜 O Slot 8 (Anel 2) está concluído!
+-  Efeito Passivo Livre : (Definido pelo Mestre)
 
 <a id="fonte-8"></a>
 
@@ -1353,7 +1512,6 @@ Fonte: [Amuletos Místicos.pdf](<../Rascunhos/Amuletos Místicos.pdf>)
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
 - Efeito Passivo Livre : (Definido pelo Mestre)
 
-📜 O Slot 9 (Amuleto / Colar) está concluído!
 
 <a id="fonte-9"></a>
 
@@ -1516,9 +1674,7 @@ Fonte: [Cintos Táticos.pdf](<../Rascunhos/Cintos Táticos.pdf>)
 -  Foco Primário : Adaptabilidade Flexível & Inventário
 - Atributo Base : +2 PV, +2 PM & +2 PVig Máximos | +2 Slots de Carga
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) 🎉 CATÁLOGO COMPLETO DE EQUIPAMENTOS BASE CONCLUÍDO!
-- 150 Equipamentos Base mapeados (15 em cada um dos 10 Slots).
-- Todos integrados com os Preços de Mercado , Requisitos Mínimos , Focagem Primária , Sinergias de Conjunto (2+ Peças) e Campo livre para Efeito Passivo do Mestre . Com as Fases 1 a 6 inteiramente concluídas, o nosso próximo passo no roadmap é a FASE 7: Criaturas, Bestiário, Regras para Chefes Massivos, Layout da Ficha e Simulação de Playtest .
+- Efeito Passivo Livre : (Definido pelo Mestre)
 
 <a id="fonte-10"></a>
 
@@ -1526,10 +1682,9 @@ Fonte: [Cintos Táticos.pdf](<../Rascunhos/Cintos Táticos.pdf>)
 
 Fonte: [Arsenal RPG.pdf](<../Rascunhos/Arsenal RPG.pdf>)
 
+> As decisões consolidadas acima prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
 
-Excelente correção! Essa mudança traz equilíbrio tático e profundidade econômica ao sistema:
-- Preço Base de Mercado : Permite a compra e venda entre NPCs e jogadores, criando valor para saques ( loot ) e transações em tavernas ou ferreiros.
-- Separação entre Sinergia de Conjunto e Efeito Passivo Livre :
+
 - Sinergia de Conjunto (Set Bonus) : Requer a equipagem de 2 ou mais peças do mesmo conjunto (ex: Cabeça + Torso) para ativar o efeito especial. Conjuntos com bônus mais fortes exigem 3 ou 4 peças. Existem poucas exceções individuais. Isso evita builds quebradas no nível 1 com 10 itens desconexos.
 - Efeito Passivo (Campo Livre do Mestre) : Um espaço em branco no rótulo para o Mestre aplicar modificadores narrativos, maldições, bênçãos de campanha ou ajustes específicos de mesa. 🏷 Novo Modelo Padronizado de Equipamento Base ┌────────────────────────────────────────────────────────┐ │ NOME DO EQUIPAMENTO BASE [PREÇO BASE]│ │ Slot: [Cabeça | Torso | Braços | Pernas | Arma | etc.] │ ├────────────────────────────────────────────────────────┤ │ Requisito Mínimo: [Atributo Base X] │ │ Conjunto Pertencente: [Nome do Conjunto / Nível de Peças]│ │ Foco Primário: [CA | Mana | Vigor | Postura | Crítico] │ ├────────────────────────────────────────────────────────┤ │ Atributo Base: [CA Base / Dano Base / Recurso Base] │ ├────────────────────────────────────────────────────────┤ │ Sinergia de Conjunto (Requer X Peças Equipadas): │ │
 - [Efeito ativo apenas ao equipar o número de peças] │ ├────────────────────────────────────────────────────────┤ │ Efeito Passivo Livre: │ │ [Reservado ao Mestre: Efeitos narrativos ou customizados]│ └────────────────────────────────────────────────────────┘ 🛡 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 1: CABEÇA (15 ITENS BASE REVISADOS)
@@ -1687,4 +1842,4 @@ Excelente correção! Essa mudança traz equilíbrio tático e profundidade econ
 - Foco Primário : Adaptabilidade Flexível
 - Atributo Base : +2 PV & +2 PM & +2 PVig
 - Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre) ⚔ O Slot 1 (Cabeça) agora está 100% ajustado com os novos parâmetros!
+- Efeito Passivo Livre : (Definido pelo Mestre)
