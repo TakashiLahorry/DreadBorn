@@ -3,41 +3,48 @@
 > Criaturas, ameaças, chefes, intenções e mecânicas especiais.
 
 **Projeto:** DreadBorn  
-**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
-- [Bestiário fantasia sombria](#fonte-1)
-- [Guardiões de Elite](#fonte-2)
-- [Arautos da Ruína](#fonte-3)
-- [Abominações da Praga](#fonte-4)
-- [Colossos e Titãs](#fonte-5)
-- [Chefes de Domínio](#fonte-6)
-- [Horrores Cósmicos](#fonte-7)
-- [Decisões consolidadas](#decisoes-consolidadas)
-- [Material consolidado](#material-consolidado)
+- [Como usar o bestiário](#como-usar-o-bestiario)
+- [Bestiário fantasia sombria](#bestiario-fantasia-sombria)
+- [Guardiões de Elite](#guardioes-de-elite)
+- [Arautos da Ruína](#arautos-da-ruina)
+- [Abominações da Praga](#abominacoes-da-praga)
+- [Colossos e Titãs](#colossos-e-titas)
+- [Chefes de Domínio](#chefes-de-dominio)
+- [Horrores Cósmicos](#horrores-cosmicos)
+- [Dúvidas frequentes](../Duvidas/08-Bestiario.md)
 
-## Decisões consolidadas
+## Como usar o bestiário
 
-- Oito categorias: seis categorias com 15 criaturas e duas categorias especiais com seis ícones cada, totalizando **102 criaturas**.
-- Cada ficha deve indicar CA, PV, PP, velocidade, atributo-chave, intenções e mecânica mortal/passiva.
-- As intenções são anunciadas antes de resolver a rodada. Adaptações narrativas não devem ocultar os efeitos mecânicos.
+O Bestiário reúne ameaças em oito categorias. Em cada ficha, **CA** é a defesa, **PV** indica a vida e **PP** indica a postura da criatura.
 
-## Material consolidado
+- Escolha uma criatura que combine com o lugar, a história e o desafio que deseja apresentar.
+- Antes do encontro, leia sua defesa, vida, postura, deslocamento, intenções e habilidades especiais.
+- Anuncie as intenções importantes antes de os jogadores agirem. Explique as áreas ameaçadas e os efeitos que podem mudar suas decisões.
+- Se um chefe tiver partes separadas, informe o que acontece quando uma delas é derrotada antes que os jogadores escolham o alvo.
 
-> As regras gerais de combate, recursos e condições do [Livro do Jogador](01-Livro-do-Jogador.md) e do [Guia do Mestre](02-Guia-do-Mestre.md) prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
+## Criaturas e ameaças
 
 <a id="fonte-1"></a>
 
 ## Bestiário fantasia sombria
 
-Fonte: [Bestiário Souls-Like.pdf](<../Rascunhos/Bestiário Souls-Like.pdf>)
+As ameaças estão organizadas em oito categorias: seis grupos de criaturas comuns e dois grupos especiais de chefes e horrores cósmicos. Escolha uma ficha que combine com o encontro e confira seus atributos antes de usá-la.
 
+Cada ficha informa defesa (CA), vida (PV), postura (PP), deslocamento, intenções e habilidades especiais. Anuncie as intenções importantes antes de resolvê-las. Você pode adaptar nomes e descrições à campanha, mas deixe claros os efeitos que afetam as decisões dos jogadores.
 
-💀 FASE 7 (REVISADA): O BESTIÁRIO SOULS-LIKE E AS 8 CATEGORIAS DE AMEAÇAS No espírito fantasia sombria , não existem "inimigos inofensivos". Até o lacaio mais básico pode encerrar a jornada de um jogador desatento através de um ataque surpresa, um veneno necrótico ou uma quebra violenta de postura. O Mestre possui liberdade total para renomear, reclassificar ou adaptar qualquer uma das ameaças abaixo para se ajustar ao tom de sua campanha ou narrativa. 🗂 Estrutura das 8 Categorias de Inimigos Categorias (1 a 6) — 15 Inimigos Cada (90 Total),Categorias Especiais (7 e 8) — 6 Ícones Cada (12 Total) 1. 👣 Espreitadores & Emboscadores,7. 👑 Chefes de Domínio & Senhores de Runa 2. 🐕 Perseguidores & Caçadores de Matilha,8. 🌌 Entidades Primordiais & Horrores Cósmicos 3. 🛡 Campeões & Guardiões de Elite, 4. ☣ Amaldiçoadores & Arautos da Ruína, 5. 🧟 Abominações & Vetores de Praga, 6. 🗿 Colossos & Titãs de Guerra, 📋 Modelo Padronizado de Ficha de Inimigo ┌────────────────────────────────────────────────────────┐ │ NOME DO INIMIGO [CATEGORIA] │ ├────────────────────────────────────────────────────────┤ │ CA: [Valor] | PV: [Pontos de Vida] | PP: [Postura] │ │ Velocidade: [Metros] | Atributo Chave: [Atributo] │ ├────────────────────────────────────────────────────────┤ │ DECK DE INTENÇÃO (Ações Telegrafadas): │ │
-- Intenção A (Ataque Primário): [Dano + Impacto PP] │ │
-- Intenção B (Manobra / Debuff): [Efeito Mecânico] │ ├────────────────────────────────────────────────────────┤ │ MECÂNICA MORTAL (Efeito Souls): │ │ [Passiva ou gatilho de letalidade do inimigo] │ └────────────────────────────────────────────────────────┘ 👣 CATEGORIA 1: ESPREITADORES & EMBOSCADORES (15 INIMIGOS) Focados em ataques à traição, ocultação, venenos rápidos e dano crítico massivo ao atingirem alvos desatentos.
+As categorias são:
 
+- Espreitadores e Emboscadores
+- Perseguidores e Caçadores de Matilha
+- Campeões e Guardiões de Elite
+- Amaldiçoadores e Arautos da Ruína
+- Abominações e Vetores de Praga
+- Colossos e Titãs de Guerra
+- Chefes de Domínio e Senhores de Runa
+- Entidades Primordiais e Horrores Cósmicos
 
 #### 1. Espreitador das Sombras de Cinza
 - Categoria: Espreitadores
@@ -60,7 +67,7 @@ Fonte: [Bestiário Souls-Like.pdf](<../Rascunhos/Bestiário Souls-Like.pdf>)
 - CA : 14 | PV : 24 | PP : 8 | Velocidade : 10,5m
 - Deck de Intenção :
 - Intenção A (Corte Duplo Cruzado) : 2d6 + 3 de dano cortante. (-4 PP)
-- Intenção B (Finta Sombria) : Força o alvo a gastar sua Reação/Ação Extra tentando defender um golpe falso. (-3 PP)
+- Intenção B (Finta Sombria) : Força o alvo a gastar sua Reação tentando defender um golpe falso. (-3 PP)
 - Mecânica Mortal : Possui Parry Ágil nativo . Ao sofrer um ataque corporal direto, tem 33% de chance de repelir 100% do dano e contra-atacar com 1d6 de dano perfurante .
 
 #### 4. Assassino do Véu Rúnico

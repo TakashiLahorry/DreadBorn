@@ -6,6 +6,8 @@ O mestre pode ler esta abertura ao grupo antes da primeira cena. Ela apresenta o
 
 ## Leia em voz alta
 
+> **Quando o Tear se rompeu, até os deuses perderam o rumo. Agora, uma Estela pode ser a última esperança de Dornália — ou o começo de sua ruína.**
+
 Dornália já foi um mundo inteiro.
 
 Contam que, na Era da Prata, torres de cristal tocavam as nuvens e as runas mantinham o Tear da realidade em equilíbrio. Então, no alto do mundo, alguém quis alcançar o que existia além do céu. Ninguém concorda sobre o que aconteceu em seguida. A versão ensinada nos templos fala de uma punição divina. As ruínas não contam história alguma. Apenas permanecem.

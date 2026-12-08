@@ -10,7 +10,7 @@
 
 <p align="center"><strong>Edição de 2026 · Fantasia sombria · RPG de mesa tático</strong></p>
 
-DreadBorn é um RPG de fantasia sombria sobre sobreviventes que exploram um mundo fraturado, enfrentam ameaças monstruosas e moldam seus personagens por meio de atributos, habilidades, equipamentos e **Estelas de Runa**. Este repositório reúne a edição **2026**, identificada como **DB26**, e serve de ponto de partida para jogar, consultar as regras e desenvolver versões futuras.
+DreadBorn é um RPG de fantasia sombria sobre sobreviventes que exploram um mundo fraturado, enfrentam ameaças monstruosas e moldam seus personagens por meio de atributos, habilidades, equipamentos e **Artes do Tear**. Este repositório reúne a edição **2026**, identificada como **DB26**, e serve de ponto de partida para jogar, consultar as regras e desenvolver versões futuras.
 
 > **Estado do material:** DB26 está consolidado como **versão de playtest 0.1**. Algumas regras ainda precisam de validação; lacunas identificadas nos livros devem ser registradas durante o teste, sem serem tratadas como regras oficiais.
 
@@ -20,6 +20,7 @@ DreadBorn é um RPG de fantasia sombria sobre sobreviventes que exploram um mund
 - [Resumo de DB26](#resumo-de-db26)
 - [O que diferencia DreadBorn](#o-que-diferencia-dreadborn)
 - [Livros do sistema](#livros-do-sistema)
+- [Dúvidas frequentes](#duvidas-frequentes)
 - [Estrutura do repositório](#estrutura-do-repositório)
 - [Licença e direitos](#licença-e-direitos)
 - [Como contribuir e criar outra versão](#como-contribuir-e-criar-outra-versão)
@@ -30,22 +31,15 @@ DreadBorn é um RPG de fantasia sombria sobre sobreviventes que exploram um mund
 
 DreadBorn combina combate tático, progressão modular e fantasia sombria. A campanha se passa em **Dornália**, um continente devastado pela Fratura do Vazio, onde reinos sobreviventes disputam recursos, poder e a verdade sobre o cataclismo. **Yharnam**, o reino mais poderoso, projeta sua influência sobre a maioria das cidades menores por meio da religião, da medicina e da Igreja da Cura.
 
-Os personagens são Tecelões de Runa capazes de usar as **Estelas de Runa** — fragmentos do Tear da Realidade — canalizadas pelo **Arnês Rúnico**. As escolhas de personagem não se limitam ao arquétipo: atributos, árvore de habilidades, cartas e equipamentos se combinam para definir o estilo de jogo.
+Os personagens são Tecelões de Runa que aprendem e manifestam **Artes do Tear**. As **Estelas de Runa** são fragmentos do Tear da Realidade que podem revelar ou transmitir essas técnicas; o **Arnês Rúnico** é o dispositivo que ajuda o personagem a sintonizá-las, não um porta-cartas literal. “Cartas” é o formato de referência usado nas regras e na ficha.
 
 ## Resumo de DB26
 
-- **Seis atributos base:** FOR, DES, VIG, INT, FÉ e SOR. PER não é atributo: designa as manobras de Parry, Esquiva e Rolamento.
-- **Dez arquétipos:** oferecem identidade inicial, habilidade inata, afinidades e cinco estágios de maestria. A maestria avança com investimento no ramo principal e os estágios conquistados permanecem após uma redefinição de build.
-- **Árvore de habilidades:** seis ramos — Marcial, Técnico, Balístico, Arcano, Sutil e Híbrido — organizados como grafo circular. Keystones representam transições entre arquétipos, sem transição para o próprio arquétipo.
-- **Cartas e Estelas:** seis disciplinas ativas com 30 cartas cada, além de 30 Cartas Passivas. Uma Carta Passiva equipada impede o uso da Habilidade Inata enquanto estiver no slot passivo; não apaga a habilidade nem remove slots do arquétipo.
-- **Aprimoramento:** cartas usam um índice numérico de raridade e nível com escalonamento declarado; equipamentos usam raridade como orçamento de passivos e aprimoram um foco por vez. Consulte o [Guia de Progressão e Consumíveis](Livros/09-Progressao-e-Consumiveis.md).
-- **Polarização:** um slot compatível reduz o Custo de Capacidade da carta à metade, arredondada para cima; um slot incompatível dobra esse custo. O custo de ativação não muda por incompatibilidade.
-- **Equipamentos:** catálogo modular de armas, armaduras, acessórios e melhorias. Raridade define o orçamento de passivos; níveis aprimoram um foco declarado, sem bônus numérico automático por raridade.
-- **Combate:** 2 PVig fixos recuperados no início de cada turno, sem recuperação automática de PM em combate. Ataques físicos básicos não custam PVig; ataques mágicos básicos custam 1 PM. O dano da carta substitui, e não soma, o dano-base da arma.
-- **Mundo e ameaças:** cinco reinos, 20 cidades/entrepostos — 11 sob controle de Yharnam — e um bestiário organizado em categorias.
-- **Risco:** a morte do personagem é definitiva; não há retorno por fogueiras ou checkpoints.
+DreadBorn é um RPG de mesa de fantasia sombria. Os jogadores interpretam Tecelões de Runa que exploram Dornália, enfrentam ameaças e aprendem Artes do Tear.
 
-Os livros são a referência para os detalhes, exceções e conteúdo completo. Este resumo apresenta as linhas centrais de DB26, não substitui as regras.
+Durante a partida, os jogadores descrevem o que seus personagens fazem; o Mestre apresenta o mundo, decide quando uma ação exige um teste e conduz os perigos. O combate valoriza posicionamento, defesa e uso cuidadoso dos recursos.
+
+Os personagens crescem de várias formas: aprimoram atributos e perícias, aprendem Artes, desenvolvem a árvore de habilidades e encontram equipamentos. Cada livro explica uma parte do sistema; comece pelo [Livro do Jogador](Livros/01-Livro-do-Jogador.md) e consulte os outros quando precisar de detalhes.
 
 ## O que diferencia DreadBorn
 
@@ -56,11 +50,13 @@ DreadBorn foi concebido com ênfase em escolhas táticas e construção modular.
 | Defesa | Em vez de depender somente da defesa passiva, o combate incentiva decisões ativas de Parry, Esquiva e Rolamento, com custo de recursos e timing. |
 | Estado do combate | Postura é acompanhada como recurso tático. Sua Ruptura pode criar uma abertura perigosa, tornando defesa e pressão parte do mesmo ciclo. |
 | Construção de personagem | O arquétipo dá um ponto de partida; atributos, árvore circular, cartas e equipamento permitem especializar e combinar estilos. |
-| Habilidades | Estelas de Runa funcionam como técnicas preparadas no Arnês Rúnico. Disciplinas e polarização conectam a identidade do personagem à gestão de capacidade. |
+| Habilidades | As Artes do Tear são técnicas canalizadas pelo Arnês Rúnico; Estelas de Runa podem servir como fonte de aprendizado. Disciplinas e polarização conectam a identidade do personagem à gestão de capacidade. |
 | Progressão | O avanço é distribuído entre atributos, nós de habilidade, maestria, cartas e equipamento, em vez de depender de uma única trilha de classe. |
 | Tom e risco | O cenário é de fantasia sombria e a morte definitiva incentiva decisões sobre risco, preparação e retirada. |
 
 ## Livros do sistema
+
+Para começar, jogadores podem ler primeiro o [Livro do Jogador](Livros/01-Livro-do-Jogador.md). O Mestre pode usar este livro junto do [Guia do Mestre](Livros/02-Guia-do-Mestre.md). Os outros livros servem como consulta de cenário, arquétipos, equipamentos, Artes, criaturas e progressão.
 
 1. [Livro do Jogador](Livros/01-Livro-do-Jogador.md) — regras centrais, combate, recursos, economia e progressão.
 2. [Guia do Mestre](Livros/02-Guia-do-Mestre.md) — condução de sessões, encontros, inimigos e arbitragem.
@@ -71,12 +67,27 @@ DreadBorn foi concebido com ênfase em escolhas táticas e construção modular.
 7. [Compêndio de Cartas e Disciplinas](Livros/07-Compendio-de-Cartas-e-Disciplinas.md) — disciplinas ativas, Cartas Passivas, polarização e catálogo.
 8. [Bestiário](Livros/08-Bestiario.md) — criaturas, inimigos e ameaças do cenário.
 9. [Guia de Progressão e Consumíveis](Livros/09-Progressao-e-Consumiveis.md) — referências de raridade e aprimoramento para cartas e equipamentos, efeitos limitados e poções para playtest.
+10. [Livro de Antecedentes](Livros/10-Livro-de-Antecedentes.md) — cidades de origem, perícia inicial e kits de equipamento e moedas.
+
+## Dúvidas frequentes
+
+Consulte [Dúvidas frequentes por livro](Duvidas/README.md) para respostas rápidas às perguntas mais comuns.
+
+### Exportar um livro para PDF
+
+Os arquivos Markdown continuam sendo a fonte principal. O tema [livro.css](Livros/livro.css) prepara páginas A4 com duas colunas, cabeçalhos, tabelas e tons inspirados em livros de fantasia. Com Pandoc instalado, gere o HTML a partir da raiz do repositório:
+
+```powershell
+pandoc Livros/01-Livro-do-Jogador.md --standalone --css=livro.css -o Livros/01-Livro-do-Jogador.html
+```
+
+Abra o HTML no navegador e use **Imprimir → Salvar como PDF**. Troque o arquivo Markdown de entrada para exportar outro livro; não é necessário converter a fonte Markdown em outro formato no repositório.
 
 ### Material de apoio
 
-- [Conheça DreadBorn](Livros/Conheca-DreadBorn.md) — apresentação do cenário e do sistema para novos jogadores e quem já joga D&D.
+- [Conheça DreadBorn](Outros/Conheca-DreadBorn.md) — apresentação do cenário e do sistema para novos jogadores e quem já joga D&D.
 - [Abertura Narrativa de Dornália](Livros/Abertura-Narrativa-Dornalia.md) — texto opcional para o mestre ler ao grupo no início de uma campanha.
-- [Prompt para o Mapa de Dornália](Livros/Mapa-de-Dornalia-Prompt.md) — briefing de geração em alta resolução, com elementos canônicos e nota sobre geografia ainda não definida.
+- [Prompt para o Mapa de Dornália](Outros/Mapa-de-Dornalia-Prompt.md) — briefing de geração em alta resolução, com elementos canônicos e nota sobre geografia ainda não definida.
 - [Prompts de arte das cidades](Prompts/Cidades/README.md) — descrições, dados sugeridos e prompts visuais para as cinco capitais.
 
 Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os livros em Markdown para a compilação organizada de DB26.
@@ -86,6 +97,9 @@ Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os li
 | Caminho | Conteúdo |
 |---|---|
 | [`Livros/`](Livros/) | Livros de regras e cenário em Markdown; fonte principal para consulta da edição compilada. |
+| [`Design/`](Design/) | Referência técnica interna para manter regras consistentes; não é material do Livro do Jogador. |
+| [`Duvidas/`](Duvidas/) | Respostas rápidas organizadas por livro. |
+| [`Outros/`](Outros/) | Materiais de apresentação e apoio para o cenário. |
 | [`Rascunhos/`](Rascunhos/) | PDFs originais usados como materiais de referência. |
 | [`Images/`](Images/) | Logotipos e emblemas do projeto. |
 | [`Cartas/`](Cartas/) | Arquivo RAR de backup das artes anteriores. As cartas vigentes estão centralizadas no [Compêndio de Cartas e Disciplinas](Livros/07-Compendio-de-Cartas-e-Disciplinas.md). |
@@ -121,7 +135,7 @@ Se uma versão futura precisar coexistir no mesmo repositório, organize-a em um
 
 - Escreva em português claro e mantenha os termos mecânicos consistentes entre livros.
 - Use **DreadBorn** para o sistema, **DB26** para a edição de 2026 e **Dornália** para o continente.
-- Na ficção, cartas são **Estelas de Runa**, fragmentos do Tear, e o equipamento que as canaliza é o **Arnês Rúnico**.
+- Na ficção, as técnicas são **Artes do Tear**. **Estelas de Runa** são fragmentos que podem revelá-las, e o **Arnês Rúnico** auxilia a sintonia e a canalização. “Carta” é apenas o formato de referência mecânica, não um objeto literal no mundo.
 - Preserve os nomes canônicos e explique abreviações na primeira ocorrência.
 - Diferencie regra consolidada, conteúdo de origem e proposta editorial; marque explicitamente valores que ainda exigem decisão ou playtest.
 - Ao alterar quantidades ou regras, corrija os resumos e referências cruzadas nos demais livros.

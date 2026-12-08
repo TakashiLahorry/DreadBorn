@@ -4,6 +4,7 @@
 
 ## Navegação
 
+- [Como funciona a árvore](#como-funciona-a-arvore)
 - [Regras gerais](#regras-gerais)
 - [Grafo circular](#grafo-circular)
 - [Ramo Marcial](#ramo-marcial)
@@ -13,11 +14,18 @@
 - [Ramo Sutil](#ramo-sutil)
 - [Ramo Híbrido](#ramo-híbrido)
 - [Contagem final](#contagem-final)
-- [Referência de origem](#referência-de-origem)
+- [Referência de origem](#referencia-de-origem)
+- [Dúvidas frequentes](../Duvidas/06-Arvore-de-Habilidades.md)
+
+## Como funciona a árvore
+
+A árvore é uma forma de desenvolver seu personagem por meio de Pontos de Habilidade (PH). Escolha nós nos ramos disponíveis e pague o custo indicado. Cada nó é comprado individualmente; leia seu efeito antes de gastar PH.
 
 ## Regras gerais
 
 A árvore contém seis ramos: **Marcial, Técnico, Balístico, Arcano, Sutil e Híbrido**. Cada ramo possui 49 nós:
+
+Os nós de atributo aumentam o valor do atributo indicado em +1, respeitando o limite máximo 20. O custo em PH do nó permanece o mesmo; ele não substitui os Pontos de Atributo (PA) gastos ao elevar atributos fora da árvore. PH compram exclusivamente nós da árvore; não aumentam o nível de perícias, que usam Pontos de Treinamento (PT) conforme o [Livro do Jogador](01-Livro-do-Jogador.md).
 
 | Tipo de nó | Quantidade por ramo | Custo em PH | Função |
 |---|---:|---:|---|
@@ -83,7 +91,7 @@ O diagrama representa conexões possíveis por nós de Conexão; não concede n�
 - **10 de Desbloqueio:** distribuição padrão de slots e capacidade.
 - **9 Keystones:**
   - **Magistrado Balístico Marcial — Arremesso Ruptor:** permite arremessar escudos ou detritos pesados a 12 m, com bônus de dreno de PP.
-  - **Duelista Marcial — Parry Inabalável:** um Parry bem-sucedido com arma pesada restaura 1 PVig e não consome a Ação Extra.
+  - **Duelista Marcial — Parry Inabalável:** uma vez por rodada, um Parry bem-sucedido com arma pesada restaura 1 PVig.
   - **Feiticeiro Rúnico Marcial — Conversão Eterizada:** converte o dano físico das Cartas Marciais em dano mágico elétrico ou de fogo, escalonado com INT.
   - **Inquisidor Sacro Marcial — Pancada Sagrada:** golpes marciais causam +1d6 de dano sagrado e curam 2 PP de aliados próximos.
   - **Algoz da Sombra Marcial — Impacto Oportunista:** golpes pelas costas causam +100% de dano de postura em alvos desestabilizados.

@@ -3,1843 +3,382 @@
 > Equipamentos, slots, sinergias e melhoria.
 
 **Projeto:** DreadBorn  
-**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
-- [Armaduras de Torso](#fonte-1)
-- [Catálogo de Equipamentos](#fonte-2)
-- [Guia de Grevas](#fonte-3)
-- [Arsenal Primário](#fonte-4)
-- [Equipamentos de Combate](#fonte-5)
-- [Anéis de Equipamento](#fonte-6)
-- [Anéis de Combate](#fonte-7)
-- [Amuletos Místicos](#fonte-8)
-- [Cintos Táticos](#fonte-9)
-- [Arsenal RPG](#fonte-10)
-- [Decisões consolidadas](#decisoes-consolidadas)
-- [Material consolidado](#material-consolidado)
+- [Como usar o catálogo](#como-usar-o-catalogo)
+- [Equipamentos por espaço](#equipamentos-por-espaco)
+- [Cabeça e elmos — espaço 1](#cabeca-e-elmos)
+- [Armaduras de torso — espaço 2](#armaduras-de-torso)
+- [Braços e mãos — espaço 3](#bracos-e-maos)
+- [Pernas e pés — espaço 4](#pernas-e-pes)
+- [Armas primárias — espaço 5](#armas-primarias)
+- [Mão secundária — espaço 6](#mao-secundaria)
+- [Anel 1 — espaço 7](#anel-1)
+- [Anel 2 — espaço 8](#anel-2)
+- [Amuletos e colares — espaço 9](#amuletos-e-colares)
+- [Cintos e utilitários — espaço 10](#cintos-e-utilitarios)
+- [Dúvidas frequentes](../Duvidas/04-Catalogo-de-Equipamentos.md)
 
-## Decisões consolidadas
+<a id="como-usar-o-catalogo"></a>
 
-- Dez slots: 1 Cabeça; 2 Torso; 3 Braços/Mãos; 4 Pernas/Pés; 5 Arma Primária; 6 Mão Secundária/Escudo; 7 Anel 1; 8 Anel 2; 9 Amuleto/Colar; 10 Cinto/Utilitário.
-- O slot 1 é **Cabeça/Elmo** e já possui 15 itens no catálogo de origem *Arsenal RPG.pdf*.
-- São compilados 15 itens base por slot nos dez slots (150 itens), mais 15 armas balísticas novas para arcos/bestas (165 itens no total).
-- Runas aprimoram equipamento N1–N4; Platina é necessária para N5 e N6. Custos e receitas de forja continuam pendentes de tabela.
-- Os itens deste catálogo são perfis-base; um item sem raridade ou nível indicados é tratado como Comum N1. Consulte o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md) para a progressão separada de raridade e nível e para os limites de efeitos.
+## Como usar o catálogo
+
+Cada item informa onde é equipado, seus requisitos e seus efeitos. Os dez espaços de equipamento são:
+
+| Espaço | Equipamento |
+|---:|---|
+| 1 | Cabeça ou elmo |
+| 2 | Torso |
+| 3 | Braços ou mãos |
+| 4 | Pernas ou pés |
+| 5 | Arma principal |
+| 6 | Mão secundária ou escudo |
+| 7 | Anel 1 |
+| 8 | Anel 2 |
+| 9 | Amuleto ou colar |
+| 10 | Cinto ou utilitário |
+
+Se um item não indicar raridade ou nível, considere-o Comum N1. Raridade e nível são aprimorados separadamente; consulte o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md). A raridade não concede bônus numérico automático.
+
+O campo **Efeito Base** mostra o principal benefício do item, como dano, defesa ou recurso. Não some bônus de atributo ou perícia ao dano da arma.
+
+O Arnês Rúnico é usado por todos os personagens e não ocupa um desses dez espaços. Regras de ataques e dano estão no [Livro do Jogador](01-Livro-do-Jogador.md).
 
 ### Arnês Rúnico
 
-Todo personagem possui um **Arnês Rúnico**, equipamento que guarda e permite canalizar as Estelas de Runa. Ele não substitui os dez slots de equipamento.
+Todo personagem possui um **Arnês Rúnico**, equipamento que ajuda a sintonizar e canalizar as Estelas de Runa. Ele não substitui nenhum espaço de equipamento.
 
-### Armas e dano de cartas
+### Regras de uso
 
-O slot de Arma Primária representa a mão principal; o slot de Mão Secundária pode conter escudo, arma, catalisador ou outro equipamento compatível. Um ataque físico básico usa uma Ação, não custa PVig e usa o dado de dano e o atributo indicados no perfil de uma arma equipada. Normalmente se usa a arma principal, mas uma arma secundária pode ser escolhida como a única arma do ataque. A mão secundária não acrescenta outro dado de dano nem concede um ataque automático; a ação ou carta precisa indicar expressamente que usa ambas as mãos ou armas.
+O espaço de Arma Primária corresponde à mão principal. O espaço de Mão Secundária pode receber um escudo, uma arma ou outro equipamento compatível.
 
-Quando uma carta de ataque usa uma arma, o dano indicado na carta substitui o dado-base e o modificador de atributo da arma naquele ataque. Não some os dados nem o atributo da arma ao dano da carta. Características e passivos da arma só se aplicam se forem compatíveis e explicitamente acionados; se a carta definir alcance ou tipo de dano, vale o da carta. Ataques mágicos básicos não somam o dado-base de cajados ou catalisadores.
+- Um ataque básico usa uma arma por vez; a mão secundária não concede um ataque adicional automaticamente.
+- Quando uma Arte indicar dano, use o dano da Arte em vez do dano da arma. Não some os dois.
+- Uma arma ou Arte pode ter efeitos próprios. Siga os gatilhos e limites descritos em sua ficha.
+- Bônus de conjunto só funciona quando você equipa o número de peças indicado na ficha.
+- **Efeito Passivo Livre** é opcional. O Mestre pode deixá-lo vazio ou criar um efeito para a campanha; se criar um, deve indicar quando funciona e com que limite.
 
-O campo **Efeito Passivo Livre** é espaço opcional para o Mestre adaptar o item à campanha; não exige conceder um bônus mecânico a todo equipamento. Efeitos especiais já escritos na ficha são parte do perfil do item e podem ter seus próprios limites — por exemplo, a Besta Rúnica de Cristal permite canalizar uma Estela Arcana pelo virote uma vez por combate. Para passivos mecânicos, registre gatilho, quantidade, duração, limite de uso e foco de aprimoramento. Efeitos de recuperação seguem limite individual e não há limite global de ativações por personagem. Efeitos diferentes podem ser usados no mesmo combate, respeitando cada limite; efeitos idênticos não se acumulam, a menos que a ficha autorize expressamente. Consulte o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md) para a referência de potência por raridade.
+Consulte o [Livro do Jogador](01-Livro-do-Jogador.md) para as regras de ataque e o [Guia de Progressão e Consumíveis](09-Progressao-e-Consumiveis.md) para aprimorar os equipamentos.
 
-### Armas para arcos e bestas
+<a id="equipamentos-por-espaco"></a>
 
-Estas 15 armas completam a oferta do Slot 5. Valores, preços e requisitos são propostas iniciais para playtest. Para manter o padrão do restante do catálogo, cada ficha informa slot, preço, requisito, conjunto, foco, atributo base e efeitos. Todas são itens individuais, sem sinergia de conjunto. Arcos usam flechas e bestas usam virotes; a ação e o custo de recarga seguem a regra geral de equipamento da campanha.
+## Equipamentos por espaço
 
-### Arcos
+As seções seguem a ordem dos dez espaços. As armas primárias e a mão secundária também estão separadas por categoria.
 
-#### 1. Arco Curto de Caça
-- Slot: Arma Primária
-- Preço Base: 65 Peças de Prata
-- Requisito Mínimo: DES 12
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Mobilidade e combate à distância
-- Atributo Base: Dano: 1d6 + modificador de DES (Perfurante / Distância 18 m)
-- Efeito Especial: Leve e fácil de usar em movimento.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
+<a id="cabeca-e-elmos"></a>
 
-#### 2. Arco Recurvo de Guerra
-- Slot: Arma Primária
-- Preço Base: 100 Peças de Prata
-- Requisito Mínimo: DES 13
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Disparos consecutivos
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
-- Efeito Especial: Construção estável, adequada a disparos consecutivos.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
+## Cabeça e Elmos
 
-#### 3. Arco Longo de Freixo
-- Slot: Arma Primária
-- Preço Base: 145 Peças de Prata
-- Requisito Mínimo: DES 14
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Alcance e precisão
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 30 m)
-- Efeito Especial: Não recebe penalidade de alcance contra alvos visíveis a longa distância.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
+Fonte: [Arsenal RPG.pdf](<../Rascunhos/Arsenal RPG.pdf>)
 
-#### 4. Arco de Caça de Dornália
-- Slot: Arma Primária
-- Preço Base: 90 Peças de Prata
-- Requisito Mínimo: DES 13
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Caça e rastreamento
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
-- Efeito Especial: Concede vantagem em testes para rastrear criaturas feridas.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
+Escolha uma peça para o espaço de cabeça; requisitos e efeitos estão descritos em cada ficha.
 
-#### 5. Arco Composto de Chifre
-- Slot: Arma Primária
-- Preço Base: 180 Peças de Prata
-- Requisito Mínimo: FOR 12, DES 15
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Potência de disparo
-- Atributo Base: Dano: 1d10 + modificador de DES (Perfurante / Distância 27 m)
-- Efeito Especial: O arco exige força para tensionar a corda; requer FOR 12.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Elmo de Placas do Baluarte | 45 Peças de Prata | FOR 10, VIG 10 | **Foco:** CA & Postura<br>**Efeito:** +1 de CA Base | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Cabeça + Torso)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Capuz de Seda Arcana | 50 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Feitiçaria<br>**Efeito:** +4 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Cabeça + Torso ou Mãos)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Bandana do Esgrimista | 35 Peças de Prata | DES 10 | **Foco:** Vigor (PVig) & Defesa Ativa<br>**Efeito:** +3 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Cabeça + Pernas ou Braços)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Máscara da Sombra Visceral | 60 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Ruptura<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Cabeça + Torso)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Cofia de Malha Reforçada | 30 Peças de Prata | FOR 10, VIG 10 | **Foco:** CA & Retenção Física<br>**Efeito:** +1 de CA Base | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Cabeça + Torso)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas na cabeça. |
+| Diadema do Vórtice Elemental | 120 Peças de Prata (1 Peça de Ouro e 20 Pratas) | INT 12 | **Foco:** Dano Arcano & Elementos<br>**Efeito:** +3 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Cabeça + Torso + Anel ou Amuleto)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Visor Tático de Bronze | 40 Peças de Prata | DES 10, INT 8 | **Foco:** Precisão & Sinergia Técnica<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Engenho Tático (Requer 2 Peças : Cabeça + Utilitário)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Corona da Fé Devota | 55 Peças de Prata | FÉ 10 | **Foco:** Fé, Mana & Cura<br>**Efeito:** +4 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Cabeça + Torso ou Amuleto)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Capuz do Caçador Furtivo | 35 Peças de Prata | DES 10, SOR 8 | **Foco:** Sutil & Furtividade<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Cabeça + Pernas)<br>**Bônus:** Concede Vantagem em testes de Furtividade para ocultar o rosto e a presença nas sombras. |
+| Elmo do Frenesi Titânico | 110 Peças de Prata | FOR 12, SOR 8 | **Foco:** Marcial & Dreno de Postura<br>**Efeito:** +1 de CA Base | **Conjunto:** Berserker Titânico (Requer 3 Peças : Cabeça + Torso + Armas de 2 Mãos)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Tiara da Sinergia Híbrida | 70 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PVig + PM)<br>**Efeito:** +2 PM & +2 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Cabeça + Braços ou Utilitário)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Máscara do Algoz de Sangue | 65 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Venenos<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Cabeça + Braços)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Yelmo Resiliente do Asceta | 50 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura<br>**Efeito:** +4 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Cabeça + Torso)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Chapéu de Abas de Explorador (Exceção Standalone) | 25 Peças de Prata | SOR 10 | **Foco:** Sorte & Oportunismo<br>**Efeito:** +1 em Salvaguardas de Sorte | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Concede +1 em testes de Percepção/Investigação e aumenta ligeiramente a chance de obter moedas extras em saques. |
+| Yelmo Rúnico do Nômade | 15 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +2 PV & +2 PM & +2 PVig | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Cabeça + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 6. Arco Rúnico de Sanguis
-- Slot: Arma Primária
-- Preço Base: 210 Peças de Prata
-- Requisito Mínimo: DES 14, FÉ 11
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Caça a mortos-vivos
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
-- Efeito Especial: Uma vez por rodada, pode converter o dano do disparo em dano Sagrado contra mortos-vivos.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 7. Arco de Guerra do Basalto
-- Slot: Arma Primária
-- Preço Base: 230 Peças de Prata
-- Requisito Mínimo: FOR 14, DES 14
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Dano e ruptura de guarda
-- Atributo Base: Dano: 1d10 + modificador de DES (Perfurante / Distância 27 m)
-- Efeito Especial: Causa +2 PP de impacto contra alvos em guarda.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-### Bestas
-
-#### 8. Besta de Mão
-- Slot: Arma Primária
-- Preço Base: 125 Peças de Prata
-- Requisito Mínimo: DES 13
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Combate à distância com uma mão
-- Atributo Base: Dano: 1d6 + modificador de DES (Perfurante / Distância 12 m)
-- Efeito Especial: Pode ser empunhada com uma mão.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 9. Besta Leve de Patrulha
-- Slot: Arma Primária
-- Preço Base: 95 Peças de Prata
-- Requisito Mínimo: DES 12
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Patrulha e emboscada
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 18 m)
-- Efeito Especial: Leve, adequada a patrulhas e emboscadas.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 10. Besta Pesada de Kael-Ghar
-- Slot: Arma Primária
-- Preço Base: 180 Peças de Prata
-- Requisito Mínimo: FOR 14, DES 13
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Potência de disparo
-- Atributo Base: Dano: 1d10 + modificador de DES (Perfurante / Distância 30 m)
-- Efeito Especial: Disparo pesado, com recarga mais exigente.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 11. Besta de Repetição Tríplice
-- Slot: Arma Primária
-- Preço Base: 260 Peças de Prata
-- Requisito Mínimo: DES 15
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Disparos consecutivos
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 24 m)
-- Efeito Especial: Comporta três virotes antes de precisar ser recarregada.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 12. Besta de Precisão do Vigia
-- Slot: Arma Primária
-- Preço Base: 320 Peças de Prata
-- Requisito Mínimo: DES 16
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Precisão e longo alcance
-- Atributo Base: Dano: 1d12 + modificador de DES (Perfurante / Distância 36 m)
-- Efeito Especial: O atirador não pode se deslocar antes de disparar no mesmo turno.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 13. Besta de Caça Antipraga
-- Slot: Arma Primária
-- Preço Base: 150 Peças de Prata
-- Requisito Mínimo: DES 13, VIG 11
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Caça a vetores de praga
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante / Distância 18 m)
-- Efeito Especial: Virotes tratados causam +1d4 de dano contra vetores de praga.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 14. Besta Rúnica de Cristal
-- Slot: Arma Primária
-- Preço Base: 285 Peças de Prata
-- Requisito Mínimo: DES 14, INT 13
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Dano híbrido e canalização arcana
-- Atributo Base: Dano: 1d8 + modificador de DES (Perfurante e Arcano / Distância 30 m)
-- Efeito Especial: Uma vez por combate, pode canalizar uma Estela Arcana pelo virote.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-#### 15. Besta de Cerco Portátil
-- Slot: Arma Primária
-- Preço Base: 350 Peças de Prata
-- Requisito Mínimo: FOR 16, DES 14
-- Conjunto: Nenhum (item individual)
-- Foco Primário: Dano e alcance extremos
-- Atributo Base: Dano: 2d8 + modificador de DES (Perfurante / Distância 45 m)
-- Efeito Especial: Precisa ser apoiada antes do disparo.
-- Sinergia de Conjunto: Não se aplica.
-- Efeito Passivo Livre: (Definido pelo Mestre).
-
-## Material consolidado
-
-> As decisões consolidadas acima prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
-
-<a id="fonte-1"></a>
+<a id="armaduras-de-torso"></a>
 
 ## Armaduras de Torso
 
 Fonte: [Armaduras de Torso.pdf](<../Rascunhos/Armaduras de Torso.pdf>)
 
+Armaduras de torso; cada ficha informa a defesa, os requisitos e os efeitos da peça.
 
-🛡 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 2: TORSO (15 ITENS BASE) O Torso é o slot central para a defesa passiva do personagem, definindo a categoria da armadura ( Leve, Média ou Pesada ) e influenciando diretamente a Classe de Armadura (CA) , o consumo de Vigor e a estabilidade corporal.
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Peitoral de Placas do Baluarte | 150 Peças de Prata (1 Peça de Ouro e 50 Pratas) | FOR 12, VIG 10 | **Foco:** CA Pesada & Postura<br>**Efeito:** CA 18 (Fixo) (Desvantagem em Furtividade \| +1 PVig no Rolamento) | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Torso + Cabeça)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Túnica de Seda Arcana | 90 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Feitiçaria<br>**Efeito:** CA 13 \| +6 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Torso + Cabeça ou Mãos)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Traje de Couro do Esgrimista | 80 Peças de Prata | DES 10 | **Foco:** Vigor (PVig) & Defesa Ativa<br>**Efeito:** CA 15 \| +4 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Torso + Cabeça ou Pernas)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Veste de Pano do Algoz Sombrio | 110 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Ruptura<br>**Efeito:** CA 14 \| +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Torso + Cabeça)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Cota de Malha de Infantaria | 100 Peças de Prata | FOR 10, VIG 10 | **Foco:** CA Média & Retenção Física<br>**Efeito:** CA 17 \| +8 PV Máximo | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Torso + Cabeça)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas no peito. |
+| Manto do Conjurador Elemental | 180 Peças de Prata (1 Peça de Ouro e 80 Pratas) | INT 12 | **Foco:** Dano Arcano & Elementos<br>**Efeito:** CA 14 \| +5 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Torso + Cabeça + Anel ou Amuleto)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Colete Tático de Couro e Bronze | 95 Peças de Prata | DES 10, INT 8 | **Foco:** Precisão & Sinergia Técnica<br>**Efeito:** CA 16 \| +3 PVig Máximo | **Conjunto:** Engenho Tático (Requer 2 Peças : Torso + Cabeça ou Utilitário)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Hábito do Zelote Sacro | 85 Peças de Prata | FÉ 10 | **Foco:** Fé, Mana & Cura<br>**Efeito:** CA 14 \| +6 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Torso + Cabeça ou Amuleto)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Jeco de Peles do Emboscador | 75 Peças de Prata | DES 10, SOR 8 | **Foco:** Sutil & Furtividade<br>**Efeito:** CA 15 \| +3 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Torso + Cabeça)<br>**Bônus:** Concede Vantagem em testes de Furtividade para ocultar o corpo nas sombras ou na vegetação. |
+| Peitoral do Berserker Titânico | 200 Peças de Prata (2 Peças de Ouro) | FOR 14, VIG 12 | **Foco:** CA Pesada & Dreno de Postura<br>**Efeito:** CA 17 (Fixo) \| +6 PP Máximo | **Conjunto:** Berserker Titânico (Requer 3 Peças : Torso + Cabeça + Arma de 2 Mãos)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Túnica Rúnica do Artífice | 125 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PVig + PM)<br>**Efeito:** CA 15 \| +3 PM & +3 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Torso + Cabeça ou Braços)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Gibão de Couro do Algoz de Sangue | 115 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Venenos<br>**Efeito:** CA 16 \| +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Torso + Cabeça ou Braços)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Veste de Lona do Asceta | 80 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Resiliência<br>**Efeito:** CA 14 \| +6 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Torso + Cabeça)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Manto do Mercador Itinerante (Exceção Standalone) | 60 Peças de Prata | SOR 10 | **Foco:** Comércio & Espaço Utilitário<br>**Efeito:** CA 13 \| +2 Slots de Carga de Inventário | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Concede 10% de desconto em compras com NPCs e aumenta o valor de venda dos seus itens em 10%. |
+| Capote Desgastado do Nômade | 25 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** CA 13 \| +3 PV, +3 PM & +3 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Torso + Cabeça ou Pernas)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 1. Peitoral de Placas do Baluarte
-- Slot: Torso
-- Preço Base : 150 Peças de Prata (1 Peça de Ouro e 50 Pratas)
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Torso + Cabeça)
-- Foco Primário : CA Pesada & Postura
-- Atributo Base : CA 18 (Fixo) (Desvantagem em Furtividade | +1 PVig no Rolamento)
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="bracos-e-maos"></a>
 
-#### 2. Túnica de Seda Arcana
-- Slot: Torso
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Torso + Cabeça ou Mãos)
-- Foco Primário : Mana (PM) & Feitiçaria
-- Atributo Base : CA 11 + Modificador Integral de DES | +6 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Traje de Couro do Esgrimista
-- Slot: Torso
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Torso + Cabeça ou Pernas)
-- Foco Primário : Vigor (PVig) & Defesa Ativa
-- Atributo Base : CA 13 + Modificador Integral de DES | +4 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-
-#### 4. Veste de Pano do Algoz Sombrio
-- Slot: Torso
-- Preço Base : 110 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Torso + Cabeça)
-- Foco Primário : Crítico & Ruptura
-- Atributo Base : CA 12 + Modificador Integral de DES | +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Cota de Malha de Infantaria
-- Slot: Torso
-- Preço Base : 100 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Torso + Cabeça)
-- Foco Primário : CA Média & Retenção Física
-- Atributo Base : CA 15 + Modificador de DES (Máximo +2) | +8 PV Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas no peito.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Manto do Conjurador Elemental
-- Slot: Torso
-- Preço Base : 180 Peças de Prata (1 Peça de Ouro e 80 Pratas)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Torso + Cabeça + Anel ou Amuleto)
-- Foco Primário : Dano Arcano & Elementos
-- Atributo Base : CA 12 + Modificador Integral de DES | +5 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Colete Tático de Couro e Bronze
-- Slot: Torso
-- Preço Base : 95 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Torso + Cabeça ou Utilitário)
-- Foco Primário : Precisão & Sinergia Técnica
-- Atributo Base : CA 14 + Modificador de DES (Máximo +2) | +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Hábito do Zelote Sacro
-- Slot: Torso
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Torso + Cabeça ou Amuleto)
-- Foco Primário : Fé, Mana & Cura
-- Atributo Base : CA 12 + Modificador Integral de DES | +6 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Jeco de Peles do Emboscador
-- Slot: Torso
-- Preço Base : 75 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Torso + Cabeça)
-- Foco Primário : Sutil & Furtividade
-- Atributo Base : CA 13 + Modificador Integral de DES | +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade para ocultar o corpo nas sombras ou na vegetação.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Peitoral do Berserker Titânico
-- Slot: Torso
-- Preço Base : 200 Peças de Prata (2 Peças de Ouro)
-- Requisito Mínimo : FOR 16, VIG 14
-- Conjunto : Berserker Titânico (Requer 3 Peças : Torso + Cabeça + Arma de 2 Mãos)
-- Foco Primário : CA Pesada & Dreno de Postura
-- Atributo Base : CA 17 (Fixo) | +6 PP Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Túnica Rúnica do Artífice
-- Slot: Torso
-- Preço Base : 125 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Torso + Cabeça ou Braços)
-- Foco Primário : Economia Mista (PVig + PM)
-- Atributo Base : CA 13 + Modificador Integral de DES | +3 PM & +3 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Gibão de Couro do Algoz de Sangue
-- Slot: Torso
-- Preço Base : 115 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Torso + Cabeça ou Braços)
-- Foco Primário : Sangramento & Venenos
-- Atributo Base : CA 14 + Modificador de DES (Máximo +2) | +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Veste de Lona do Asceta
-- Slot: Torso
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Torso + Cabeça)
-- Foco Primário : Regeneração de Postura & Resiliência
-- Atributo Base : CA 12 + Modificador Integral de DES | +6 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Manto do Mercador Itinerante (Exceção Standalone)
-- Slot: Torso
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : SOR 13
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Comércio & Espaço Utilitário
-- Atributo Base : CA 11 + Modificador Integral de DES | +2 Slots de Carga de Inventário
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Concede 10% de desconto em compras com NPCs e aumenta o valor de venda dos seus itens em 10%.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Capote Desgastado do Nômade
-- Slot: Torso
-- Preço Base : 25 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Torso + Cabeça ou Pernas)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : CA 11 + Modificador Integral de DES | +3 PV, +3 PM & +3 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-<a id="fonte-2"></a>
-
-## Catálogo de Equipamentos
+## Braços e Mãos
 
 Fonte: [Catálogo de Equipamentos.pdf](<../Rascunhos/Catálogo de Equipamentos.pdf>)
 
+Luvas e braçadeiras para o espaço de braços e mãos.
 
-🛡 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 3: BRAÇOS E MÃOS (15 ITENS BASE) O slot de Braços e Mãos influencia o manuseio de armas, a precisão de ataques, a eficiência de manobras de Parry , o gasto de Vigor em bloqueios e a canalização de mana através de manoplas e luvas rúnicas.
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Manoplas de Aço do Baluarte | 50 Peças de Prata | FOR 12, VIG 10 | **Foco:** CA & Postura<br>**Efeito:** +1 de CA Base | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Luvas de Seda Arcana | 45 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Feitiçaria<br>**Efeito:** +4 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Manopla do Esgrimista | 40 Peças de Prata | DES 10 | **Foco:** Vigor (PVig) & Defesa Ativa<br>**Efeito:** +3 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Luvas do Algoz Sombrio | 55 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Ruptura<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Braçadeiras de Malha de Infantaria | 35 Peças de Prata | FOR 10, VIG 10 | **Foco:** CA & Retenção Física<br>**Efeito:** +1 de CA Base | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas nos braços ou ombros. |
+| Luvas do Conjurador Elemental | 85 Peças de Prata | INT 12 | **Foco:** Dano Arcano & Elementos<br>**Efeito:** +3 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Braços + Torso + Cabeça)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Luvas Táticas de Bronze | 40 Peças de Prata | DES 10, INT 8 | **Foco:** Precisão & Sinergia Técnica<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Engenho Tático (Requer 2 Peças : Braços + Torso ou Utilitário)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Manoplas Sacras do Zelote | 50 Peças de Prata | FÉ 10 | **Foco:** Fé, Mana & Cura<br>**Efeito:** +4 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Luvas do Emboscador Terreno | 35 Peças de Prata | DES 10, SOR 8 | **Foco:** Sutil & Furtividade<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao manipular armas ou objetos em silêncio. |
+| Manoplas do Berserker Titânico | 90 Peças de Prata | FOR 12, VIG 10 | **Foco:** Impacto Brutal & Dreno de Postura<br>**Efeito:** +1 de CA Base | **Conjunto:** Berserker Titânico (Requer 3 Peças : Braços + Torso + Cabeça)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Braçadeiras Rúnicas do Artífice | 65 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PVig + PM)<br>**Efeito:** +2 PM & +2 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Luvas do Algoz de Sangue | 60 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Venenos<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Faixas de Pano do Asceta | 45 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Combate Desarmado/Leve<br>**Efeito:** +4 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Braços + Torso ou Cabeça)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Luvas do Batedor de Carteiras (Exceção Standalone) | 30 Peças de Prata | SOR 10 | **Foco:** Prestidigitação & Ladroagem<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Concede +2 de bônus em testes de Prestidigitação (Ladroagem) para bater carteiras e desarmar armadilhas delicadas. |
+| Manoplas de Couro do Nômade | 20 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Braços + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 1. Manoplas de Aço do Baluarte
-- Slot: Braços / Mãos
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : FOR 14, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : CA & Postura
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="pernas-e-pes"></a>
 
-#### 2. Luvas de Seda Arcana
-- Slot: Braços / Mãos
-- Preço Base : 45 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Mana (PM) & Feitiçaria
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Manopla do Esgrimista
-- Slot: Braços / Mãos
-- Preço Base : 40 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Vigor (PVig) & Defesa Ativa
-- Atributo Base : +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-
-#### 4. Luvas do Algoz Sombrio
-- Slot: Braços / Mãos
-- Preço Base : 55 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Crítico & Ruptura
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Braçadeiras de Malha de Infantaria
-- Slot: Braços / Mãos
-- Preço Base : 35 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : CA & Retenção Física
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas nos braços ou ombros.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Luvas do Conjurador Elemental
-- Slot: Braços / Mãos
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Braços + Torso + Cabeça)
-- Foco Primário : Dano Arcano & Elementos
-- Atributo Base : +3 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Luvas Táticas de Bronze
-- Slot: Braços / Mãos
-- Preço Base : 40 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Braços + Torso ou Utilitário)
-- Foco Primário : Precisão & Sinergia Técnica
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Manoplas Sacras do Zelote
-- Slot: Braços / Mãos
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Fé, Mana & Cura
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Luvas do Emboscador Terreno
-- Slot: Braços / Mãos
-- Preço Base : 35 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Sutil & Furtividade
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao manipular armas ou objetos em silêncio.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Manoplas do Berserker Titânico
-- Slot: Braços / Mãos
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Berserker Titânico (Requer 3 Peças : Braços + Torso + Cabeça)
-- Foco Primário : Impacto Brutal & Dreno de Postura
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Braçadeiras Rúnicas do Artífice
-- Slot: Braços / Mãos
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Economia Mista (PVig + PM)
-- Atributo Base : +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Luvas do Algoz de Sangue
-- Slot: Braços / Mãos
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Sangramento & Venenos
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Faixas de Pano do Asceta
-- Slot: Braços / Mãos
-- Preço Base : 45 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Braços + Torso ou Cabeça)
-- Foco Primário : Regeneração de Postura & Combate Desarmado/Leve
-- Atributo Base : +4 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Luvas do Batedor de Carteiras (Exceção Standalone)
-- Slot: Braços / Mãos
-- Preço Base : 30 Peças de Prata
-- Requisito Mínimo : SOR 13
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Prestidigitação & Ladroagem
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Concede +2 de bônus em testes de Prestidigitação (Ladroagem) para bater carteiras e desarmar armadilhas delicadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Manoplas de Couro do Nômade
-- Slot: Braços / Mãos
-- Preço Base : 20 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Braços + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-<a id="fonte-3"></a>
-
-## Guia de Grevas
+## Pernas e Pés
 
 Fonte: [Guia de Grevas.pdf](<../Rascunhos/Guia de Grevas.pdf>)
 
+Botas e grevas para o espaço de pernas e pés.
 
-🛡 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 4: PERNAS E PÉS (15 ITENS BASE) O slot de Pernas e Pés é responsável pela mobilidade no campo de batalha , influenciando a velocidade de deslocamento, a resistência contra derrubadas, o custo de Vigor para Rolamentos e Esquivas e a furtividade dos passos.
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Grevas de Placas do Baluarte | 60 Peças de Prata | FOR 12, VIG 10 | **Foco:** CA & Estabilidade Físico-Corporal<br>**Efeito:** +1 de CA Base | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Sapatilhas de Seda Arcana | 40 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Passada Leve<br>**Efeito:** +4 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Botas do Esgrimista | 45 Peças de Prata | DES 10 | **Foco:** Vigor (PVig) & Evasão Ágil<br>**Efeito:** +3 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Botas do Algoz Sombrio | 55 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Velocidade de Emboscada<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Grevas de Malha de Infantaria | 40 Peças de Prata | FOR 10, VIG 10 | **Foco:** CA & Retenção de Impacto<br>**Efeito:** +1 de CA Base | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ou derrubadas involuntárias por rasteiras leves. |
+| Botas do Conjurador Elemental | 80 Peças de Prata | INT 12 | **Foco:** Dano Arcano & Posicionamento<br>**Efeito:** +3 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Pernas + Torso + Cabeça)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Botas Táticas de Bronze | 45 Peças de Prata | DES 10, INT 8 | **Foco:** Precisão & Marcha Tática<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Engenho Tático (Requer 2 Peças : Pernas + Torso ou Utilitário)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Grevas Sacras do Zelote | 50 Peças de Prata | FÉ 10 | **Foco:** Fé, Mana & Firmeza Sacra<br>**Efeito:** +4 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Botas do Emboscador Terreno | 35 Peças de Prata | DES 10, SOR 8 | **Foco:** Sutil & Passada Silenciosa<br>**Efeito:** +2 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao mover-se por terrenos com folhas secas, cascalhos ou pisos ruidosos. |
+| Grevas do Berserker Titânico | 95 Peças de Prata | FOR 12, VIG 10 | **Foco:** Impulso Brutal & Postura<br>**Efeito:** +1 de CA Base | **Conjunto:** Berserker Titânico (Requer 3 Peças : Pernas + Torso + Cabeça)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Botas Rúnicas do Artífice | 65 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PVig + PM)<br>**Efeito:** +2 PM & +2 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Botas do Algoz de Sangue | 60 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Perseguição<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Sandálias do Asceta | 35 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Leveza<br>**Efeito:** +4 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Pernas + Torso ou Cabeça)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Botas de Sete Léguas (Maratona) (Exceção Standalone) | 50 Peças de Prata | DES 10 | **Foco:** Velocidade de Deslocamento Puramente<br>**Efeito:** +1,5 m de Deslocamento Base por Turno | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Reduz em 1 PVig o custo de Vigor para realizar a manobra de Rolamento . |
+| Botas de Couro do Nômade | 20 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Pernas + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 1. Grevas de Placas do Baluarte
-- Slot: Pernas / Pés
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : FOR 14, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : CA & Estabilidade Físico-Corporal
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="armas-primarias"></a>
 
-#### 2. Sapatilhas de Seda Arcana
-- Slot: Pernas / Pés
-- Preço Base : 40 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Mana (PM) & Passada Leve
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Botas do Esgrimista
-- Slot: Pernas / Pés
-- Preço Base : 45 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Vigor (PVig) & Evasão Ágil
-- Atributo Base : +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-
-#### 4. Botas do Algoz Sombrio
-- Slot: Pernas / Pés
-- Preço Base : 55 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Crítico & Velocidade de Emboscada
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Grevas de Malha de Infantaria
-- Slot: Pernas / Pés
-- Preço Base : 40 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : CA & Retenção de Impacto
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ou derrubadas involuntárias por rasteiras leves.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Botas do Conjurador Elemental
-- Slot: Pernas / Pés
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Pernas + Torso + Cabeça)
-- Foco Primário : Dano Arcano & Posicionamento
-- Atributo Base : +3 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Botas Táticas de Bronze
-- Slot: Pernas / Pés
-- Preço Base : 45 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Pernas + Torso ou Utilitário)
-- Foco Primário : Precisão & Marcha Tática
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Grevas Sacras do Zelote
-- Slot: Pernas / Pés
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Fé, Mana & Firmeza Sacra
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Botas do Emboscador Terreno
-- Slot: Pernas / Pés
-- Preço Base : 35 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Sutil & Passada Silenciosa
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao mover-se por terrenos com folhas secas, cascalhos ou pisos ruidosos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Grevas do Berserker Titânico
-- Slot: Pernas / Pés
-- Preço Base : 95 Peças de Prata
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Berserker Titânico (Requer 3 Peças : Pernas + Torso + Cabeça)
-- Foco Primário : Impulso Brutal & Postura
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Botas Rúnicas do Artífice
-- Slot: Pernas / Pés
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Economia Mista (PVig + PM)
-- Atributo Base : +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Botas do Algoz de Sangue
-- Slot: Pernas / Pés
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Sangramento & Perseguição
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Sandálias do Asceta
-- Slot: Pernas / Pés
-- Preço Base : 35 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Pernas + Torso ou Cabeça)
-- Foco Primário : Regeneração de Postura & Leveza
-- Atributo Base : +4 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Botas de Sete Léguas (Maratona) (Exceção Standalone)
-- Slot: Pernas / Pés
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : DES 12
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Velocidade de Deslocamento Puramente
-- Atributo Base : +1,5m de Deslocamento Base por Turno
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Reduz em 1 PVig o custo de Vigor para realizar a manobra de Rolamento .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Botas de Couro do Nômade
-- Slot: Pernas / Pés
-- Preço Base : 20 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Pernas + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-Podemos avançar para o SLOT 5: ARMA PRIMÁRIA (15 Itens Base) para mapear o arsenal principal (espadas pesadas, katanas, cajados, arcos, machados e adagas)?
-
-<a id="fonte-4"></a>
-
-## Arsenal Primário
+## Armas Primárias
 
 Fonte: [Arsenal Primário.pdf](<../Rascunhos/Arsenal Primário.pdf>)
 
+Armas para o espaço principal: corpo a corpo, à distância e de fogo.
 
-⚔ CATÁLOGO DE EQUIPAMENTOS BASE SLOT 5: ARMA PRIMÁRIA (15 ITENS BASE) O slot de Arma Primária é o núcleo ofensivo do personagem, definindo o tipo de dano base (físico, mágico, elemental ou perfurante), a escala de atributos principais e as propriedades de combate corporal ou à distância.
+### Armas corpo a corpo
 
-#### 1. Espadão do Berserker Titânico
-- Slot: Arma Primária
-- Preço Base : 220 Peças de Prata (2 Peças de Ouro e 20 Pratas)
-- Requisito Mínimo : FOR 16, VIG 14
-- Conjunto : Berserker Titânico (Requer 3 Peças : Arma + Torso + Cabeça ou Pernas)
-- Foco Primário : Dano Físico Massivo & Dreno de Postura
-- Atributo Base : Dano: 2d10 + Modificador de FOR (Cortante / 2 Mãos) | -5 PP no Alvo por Acerto
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Espadão do Berserker Titânico | 220 Peças de Prata (2 Peças de Ouro e 20 Pratas) | FOR 14, VIG 12 | **Foco:** Dano Físico Massivo & Dreno de Postura<br>**Efeito:** Dano: 2d10 (Cortante / 2 Mãos) \| -5 PP no Alvo por Acerto | **Conjunto:** Berserker Titânico (Requer 3 Peças : Arma + Torso + Cabeça ou Pernas)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Rapieira do Esgrimista | 110 Peças de Prata | DES 12 | **Foco:** Precisão & Parry<br>**Efeito:** Dano: 1d8 (Perfurante / 1 Mão) \| +2 no Teste de Parry | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Adaga do Algoz Sombrio | 90 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Emboscada<br>**Efeito:** Dano: 1d6 (Perfurante / Leve) \| Margem de Crítico 19-20 | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Espada Bastarda do Baluarte | 140 Peças de Prata (1 Peça de Ouro e 40 Pratas) | FOR 12, VIG 10 | **Foco:** Dano Versátil & Retenção de Postura<br>**Efeito:** Dano: 1d10 (Cortante / Versátil 1 ou 2 Mãos) \| +3 PP Máximo | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Espada Longa de Infantaria | 95 Peças de Prata | FOR 10, VIG 10 | **Foco:** Equilíbrio Marcial & Vida<br>**Efeito:** Dano: 1d8 (Cortante / 1 Mão) \| +5 PV Máximo | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas na guarda. |
+| Lâmina Rúnica do Artífice | 130 Peças de Prata | INT 10, DES 10 | **Foco:** Dano Híbrido (Físico/Arcano)<br>**Efeito:** Dano: 1d6 (Físico) + 1d6 (Arcano) (1 Mão) \| +3 PM Máximo | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Garra Sangrenta do Algoz | 105 Peças de Prata | DES 12, SOR 10 | **Foco:** Sangramento & Lacre de Artérias<br>**Efeito:** Dano: 1d6 (Cortante / Leve) \| Aplica 1 Acúmulo de Sangramento | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Espada Curta do Nômade | 30 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** Dano: 1d6 (Cortante / 1 Mão) \| +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Arma + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 2. Cajado do Conjurador Elemental
-- Slot: Arma Primária
-- Preço Base : 160 Peças de Prata (1 Peça de Ouro e 60 Pratas)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Arma + Torso + Cabeça)
-- Foco Primário : Dano Arcano & Amplificação Elemental
-- Atributo Base : Dano: 1d8 + Modificador de INT (Mágico Elemental / 2 Mãos) | +4 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+### Cajados e catalisadores
 
-#### 3. Rapieira do Esgrimista
-- Slot: Arma Primária
-- Preço Base : 110 Peças de Prata
-- Requisito Mínimo : DES 14
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Precisão & Parry
-- Atributo Base : Dano: 1d8 + Modificador de DES (Perfurante / 1 Mão) | +2 no Teste de Parry
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Cajado do Conjurador Elemental | 160 Peças de Prata (1 Peça de Ouro e 60 Pratas) | INT 12 | **Foco:** Dano Arcano & Amplificação Elemental<br>**Efeito:** Dano: 1d8 (Mágico Elemental / 2 Mãos) \| +4 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Arma + Torso + Cabeça)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Cajado Sacro do Zelote | 120 Peças de Prata | FÉ 12, FOR 8 | **Foco:** Fé, Cura & Dano Divino<br>**Efeito:** Dano: 1d8 (Contundente/Sagrado / 2 Mãos) \| +5 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Cajado do Asceta da Mente | 85 Peças de Prata | VIG 12, FÉ 10 | **Foco:** Regeneração de Postura & Defesa Espiritual<br>**Efeito:** Dano: 1d8 (Contundente / 2 Mãos) \| +5 PP Máximo | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Cajado de Cristal Eterizado | 115 Peças de Prata | INT 10 | **Foco:** Conjurador Arcano Leve<br>**Efeito:** Dano: 1d6 (Mágico / 1 Mão) \| +5 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
 
+### Arcos
 
--  Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Arco Curvo do Emboscador | 100 Peças de Prata | DES 10, SOR 8 | **Foco:** Ataque à Distância & Furtividade<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 18 m) \| +2 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Arma + Torso ou Cabeça)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao realizar disparos a partir de coberturas. |
+| Arco Longo de Precisão Imperial (Exceção Standalone) | 140 Peças de Prata | DES 12 | **Foco:** Alcance Extremo & Dano Perfurante<br>**Efeito:** Dano: 1d10 (Perfurante / Distância 24 m) | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Concede +2 de bônus no teste de Ataque à Distância contra alvos a mais de 12 metros. |
+| Arco Curto de Caça | 65 Peças de Prata | DES 10 | **Foco:** Mobilidade e combate à distância<br>**Efeito:** Dano: 1d6 (Perfurante / Distância 18 m)<br>**Extra:** Leve e fácil de usar em movimento. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Arco Recurvo de Guerra | 100 Peças de Prata | DES 10 | **Foco:** Disparos consecutivos<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 24 m)<br>**Extra:** Construção estável, adequada a disparos consecutivos. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Arco Longo de Freixo | 145 Peças de Prata | DES 12 | **Foco:** Alcance e precisão<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 30 m)<br>**Extra:** Não recebe penalidade de alcance contra alvos visíveis a longa distância. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Arco de Caça de Dornália | 90 Peças de Prata | DES 10 | **Foco:** Caça e rastreamento<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 24 m)<br>**Extra:** Concede vantagem em testes para rastrear criaturas feridas. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Arco Composto de Chifre | 180 Peças de Prata | FOR 10, DES 12 | **Foco:** Potência de disparo<br>**Efeito:** Dano: 1d10 (Perfurante / Distância 27 m)<br>**Extra:** O arco exige força para tensionar a corda; requer FOR 10. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Arco Rúnico de Sanguis | 210 Peças de Prata | DES 12, FÉ 8 | **Foco:** Caça a mortos-vivos<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 24 m)<br>**Extra:** Uma vez por rodada, pode converter o dano do disparo em dano Sagrado contra mortos-vivos. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Arco de Guerra do Basalto | 230 Peças de Prata | FOR 12, DES 12 | **Foco:** Dano e ruptura de guarda<br>**Efeito:** Dano: 1d10 (Perfurante / Distância 27 m)<br>**Extra:** Causa +2 PP de impacto contra alvos em guarda. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
 
-#### 4. Adaga do Algoz Sombrio
-- Slot: Arma Primária
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Crítico & Emboscada
-- Atributo Base : Dano: 1d6 + Modificador de DES (Perfurante / Leve) | Margem de Crítico 19-20
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
+### Bestas
 
-#### 5. Espada Bastarda do Baluarte
-- Slot: Arma Primária
-- Preço Base : 140 Peças de Prata (1 Peça de Ouro e 40 Pratas)
-- Requisito Mínimo : FOR 14, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Dano Versátil & Retenção de Postura
-- Atributo Base : Dano: 1d10 + Modificador de FOR (Cortante / Versátil 1 ou 2 Mãos) | +3 PP Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Besta de Mão | 125 Peças de Prata | DES 10 | **Foco:** Combate à distância com uma mão<br>**Efeito:** Dano: 1d6 (Perfurante / Distância 12 m)<br>**Extra:** Pode ser empunhada com uma mão. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta Leve de Patrulha | 95 Peças de Prata | DES 10 | **Foco:** Patrulha e emboscada<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 18 m)<br>**Extra:** Leve, adequada a patrulhas e emboscadas. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta Pesada de Kael-Ghar | 180 Peças de Prata | FOR 12, DES 10 | **Foco:** Potência de disparo<br>**Efeito:** Dano: 1d10 (Perfurante / Distância 30 m)<br>**Extra:** Disparo pesado de longo alcance. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta de Repetição Tríplice | 260 Peças de Prata | DES 12 | **Foco:** Disparos consecutivos<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 24 m)<br>**Extra:** Comporta três virotes antes de precisar ser recarregada. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta de Precisão do Vigia | 320 Peças de Prata | DES 14 | **Foco:** Precisão e longo alcance<br>**Efeito:** Dano: 1d12 (Perfurante / Distância 36 m)<br>**Extra:** O atirador não pode se deslocar antes de disparar no mesmo turno. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta de Caça Antipraga | 150 Peças de Prata | DES 10, VIG 8 | **Foco:** Caça a vetores de praga<br>**Efeito:** Dano: 1d8 (Perfurante / Distância 18 m)<br>**Extra:** Virotes tratados causam +1d4 de dano contra vetores de praga. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta Rúnica de Cristal | 285 Peças de Prata | DES 12, INT 10 | **Foco:** Dano híbrido e canalização arcana<br>**Efeito:** Dano: 1d8 (Perfurante e Arcano / Distância 30 m)<br>**Extra:** Uma vez por combate, pode canalizar uma Estela Arcana pelo virote. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Besta de Cerco Portátil | 350 Peças de Prata | FOR 14, DES 12 | **Foco:** Dano e alcance extremos<br>**Efeito:** Dano: 2d8 (Perfurante / Distância 45 m)<br>**Extra:** Precisa ser apoiada antes do disparo. | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
 
-#### 6. Espada Longa de Infantaria
-- Slot: Arma Primária
-- Preço Base : 95 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Equilíbrio Marcial & Vida
-- Atributo Base : Dano: 1d8 + Modificador de FOR (Cortante / 1 Mão) | +5 PV Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas na guarda.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+### Armas de fogo
 
-#### 7. Cajado Sacro do Zelote
-- Slot: Arma Primária
-- Preço Base : 120 Peças de Prata
-- Requisito Mínimo : FÉ 14, FOR 11
-- Conjunto : Zelote Sacro (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Fé, Cura & Dano Divino
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Mosquete Tático de Bronze | 150 Peças de Prata | DES 10, INT 10 | **Foco:** Dano Técnico à Distância<br>**Efeito:** Dano: 2d6 (Perfurante / Distância 15 m) \| +2 PVig Máximo<br>**Tipo:** Arma de fogo | **Conjunto:** Engenho Tático (Requer 2 Peças : Arma + Torso ou Utilitário)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
 
--  Atributo Base : Dano: 1d8 + Modificador de FÉ (Contundente/Sagrado / 2 Mãos) | +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="mao-secundaria"></a>
 
-#### 8. Arco Curvo do Emboscador
-- Slot: Arma Primária
-- Preço Base : 100 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Ataque à Distância & Furtividade
-- Atributo Base : Dano: 1d8 + Modificador de DES (Perfurante / Distância 18m) | +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao realizar disparos a partir de coberturas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Lâmina Rúnica do Artífice
-- Slot: Arma Primária
-- Preço Base : 130 Peças de Prata
-- Requisito Mínimo : INT 13, DES 13
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Dano Híbrido (Físico/Arcano)
-- Atributo Base : Dano: 1d6 (Físico) + 1d6 (Arcano) + Mod (DES ou INT) (1 Mão) | +3 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Garra Sangrenta do Algoz
-- Slot: Arma Primária
-- Preço Base : 105 Peças de Prata
-- Requisito Mínimo : DES 14, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Sangramento & Lacre de Artérias
-- Atributo Base : Dano: 1d6 + Modificador de DES (Cortante / Leve) | Aplica 1 Acúmulo de Sangramento
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Cajado do Asceta da Mente
-- Slot: Arma Primária
-
--  Preço Base : 85 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 12
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Regeneração de Postura & Defesa Espiritual
-- Atributo Base : Dano: 1d8 + Modificador de FÉ (Contundente / 2 Mãos) | +5 PP Máximo
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Cajado de Cristal Eterizado
-- Slot: Arma Primária
-- Preço Base : 115 Peças de Prata
-- Requisito Mínimo : INT 13
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Arma + Torso ou Cabeça)
-- Foco Primário : Conjurador Arcano Leve
-- Atributo Base : Dano: 1d6 + Modificador de INT (Mágico / 1 Mão) | +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Mosquete Tático de Bronze
-- Slot: Arma Primária
-- Preço Base : 150 Peças de Prata
-- Requisito Mínimo : DES 13, INT 12
-- Conjunto : Engenho Tático (Requer 2 Peças : Arma + Torso ou Utilitário)
-- Foco Primário : Dano Técnico à Distância
-- Atributo Base : Dano: 2d6 + Modificador de DES (Perfurante / Distância 15m) | +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Arco Longo de Precisão Imperial (Exceção Standalone)
-- Slot: Arma Primária
-- Preço Base : 140 Peças de Prata
-- Requisito Mínimo : DES 15
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Alcance Extremo & Dano Perfurante
-- Atributo Base : Dano: 1d10 + Modificador de DES (Perfurante / Distância 24m)
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Concede +2 de bônus no teste de Ataque à Distância contra alvos a mais de 12 metros.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Espada Curta do Nômade
-- Slot: Arma Primária
-- Preço Base : 30 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Arma + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : Dano: 1d6 + Modificador de FOR ou DES (Cortante / 1 Mão) | +2 PV, +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-<a id="fonte-5"></a>
-
-## Equipamentos de Combate
+## Mão Secundária
 
 Fonte: [Equipamentos de Combate.pdf](<../Rascunhos/Equipamentos de Combate.pdf>)
 
+Escudos, armas leves, armas de fogo e catalisadores para a mão secundária.
 
-🛡 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 6: MÃO SECUNDÁRIA / ESCUDO (15 ITENS BASE) O slot de Mão Secundária é crucial para definir o perfil defensivo ou ofensivo do combatente. Ele abriga escudos pesados (Pavês), escudos leves (Broquéis), adagas de contra-ataque ( Parry ), pistolas/bestas de mão e catalisadores mágicos secundários (tomos, relíquias e orbes).
+### Escudos e defesa
 
-#### 1. Escudo Pavês do Baluarte
-- Slot: Mão Secundária / Escudo
-- Preço Base : 120 Peças de Prata (1 Peça de Ouro e 20 Pratas)
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : CA Pesada & Estabilidade de Bloqueio
-- Atributo Base : +3 de CA Base (+1 PVig no custo de Rolamento)
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Escudo Pavês do Baluarte | 120 Peças de Prata (1 Peça de Ouro e 20 Pratas) | FOR 12, VIG 10 | **Foco:** CA Pesada & Estabilidade de Bloqueio<br>**Efeito:** +3 de CA Base (+1 PVig no custo de Rolamento) | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Broquel de Parry do Esgrimista | 65 Peças de Prata | DES 12 | **Foco:** Parry (Aparar) & Defesa Ágil<br>**Efeito:** +1 de CA Base \| +2 nos Testes de Parry | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Escudo de Madeira de Infantaria | 50 Peças de Prata | FOR 10, VIG 10 | **Foco:** CA Média & Vida<br>**Efeito:** +2 de CA Base | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao realizar bloqueios de escudo. |
+| Broquel das Sombras do Emboscador | 55 Peças de Prata | DES 10, SOR 8 | **Foco:** Sutil & Bloqueio Silencioso<br>**Efeito:** +1 de CA Base \| +2 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao esgueirar-se mantendo o escudo empunhado. |
+| Escudo Esmagador do Berserker | 140 Peças de Prata (1 Peça de Ouro e 40 Pratas) | FOR 12, VIG 12 | **Foco:** CA & Dreno de Postura no Bloqueio<br>**Efeito:** +2 de CA Base \| -2 PP no Alvo ao Realizar Bloqueio Perfeito | **Conjunto:** Berserker Titânico (Requer 3 Peças : Mão Secundária + Torso + Cabeça)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Escudo Rúnico do Artífice | 90 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista & Barreira Arcana<br>**Efeito:** +1 de CA Base \| +2 PM & +2 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Manopla de Bloqueio do Asceta | 60 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Aparo Desarmado<br>**Efeito:** +1 de CA Base \| +4 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Pavês Imperial do Guardião (Exceção Standalone) | 180 Peças de Prata (1 Peça de Ouro e 80 Pratas) | FOR 14, VIG 12 | **Foco:** Baluarte de Defesa Absoluta<br>**Efeito:** +4 de CA Base (Impoõe Desvantagem em Rolamentos) | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Concede cobertura total contra projéteis físicos à distância enquanto estiver em postura de bloqueio. |
+| Broquel de Madeira do Nômade | 15 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +1 de CA Base \| +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Mão Secundária + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 2. Tomo Eterizado de Canalização
-- Slot: Mão Secundária / Catalisador
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Reserva de Mana & Conjurador
-- Atributo Base : +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+### Catalisadores
 
-#### 3. Broquel de Parry do Esgrimista
-- Slot: Mão Secundária / Escudo Leve
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : DES 14
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Parry (Aparar) & Defesa Ágil
-- Atributo Base : +1 de CA Base | +2 nos Testes de Parry
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Tomo Eterizado de Canalização | 70 Peças de Prata | INT 10 | **Foco:** Reserva de Mana & Conjurador<br>**Efeito:** +5 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Orbe de Foco Elemental | 110 Peças de Prata | INT 12 | **Foco:** Dano Arcano Elemental<br>**Efeito:** +4 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Mão Secundária + Torso + Cabeça)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Relicário Sacro do Zelote | 80 Peças de Prata | FÉ 10 | **Foco:** Fé & Potencializador de Milagres<br>**Efeito:** +5 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
 
+### Armas leves
 
-#### 4. Adaga de Mão Esquerda do Algoz
-- Slot: Mão Secundária / Arma Leve
-- Preço Base : 75 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Crítico Secundário & Emboscada
-- Atributo Base : Dano: 1d4 + Modificador de DES (Perfurante) | +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Adaga de Mão Esquerda do Algoz | 75 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico Secundário & Emboscada<br>**Efeito:** Dano: 1d4 (Perfurante) \| +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Adaga Serrilhada do Algoz de Sangue | 70 Peças de Prata | DES 10, SOR 10 | **Foco:** Aplicação de Sangramento Secundária<br>**Efeito:** Dano: 1d4 (Cortante) \| Aplica 1 Acúmulo de Sangramento | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
 
-#### 5. Escudo de Madeira de Infantaria
-- Slot: Mão Secundária / Escudo Médio
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : CA Média & Vida
-- Atributo Base : +2 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao realizar bloqueios de escudo.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+### Armas de fogo
 
-#### 6. Orbe de Foco Elemental
-- Slot: Mão Secundária / Catalisador
-- Preço Base : 110 Peças de Prata
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Mão Secundária + Torso + Cabeça)
-- Foco Primário : Dano Arcano Elemental
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Pistola Tática de Bronze | 130 Peças de Prata | DES 10, INT 10 | **Foco:** Dano Técnico Secundário<br>**Efeito:** Dano: 1d8 (Perfurante / Alcance 9 m) \| +2 PVig Máximo<br>**Tipo:** Arma de fogo | **Conjunto:** Engenho Tático (Requer 2 Peças : Mão Secundária + Torso ou Utilitário)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Pistola Rúnica de Caça | 100 Peças de Prata | DES 10, INT 8 | **Foco:** Alcance e mobilidade<br>**Efeito:** Dano: 1d6 (Perfurante / Alcance 12 m)<br>**Tipo:** Arma de fogo | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
+| Trabuco do Caçador | 170 Peças de Prata | DES 12, FOR 10 | **Foco:** Dano a curta distância<br>**Efeito:** Dano: 1d10 (Perfurante / Alcance 6 m)<br>**Tipo:** Arma de fogo | **Conjunto:** Nenhum (item individual)<br>**Bônus:** Não se aplica. |
 
-#### 7. Pistola Tática de Bronze
-- Slot: Mão Secundária / Armamento Tático
-- Preço Base : 130 Peças de Prata
-- Requisito Mínimo : DES 13, INT 12
-- Conjunto : Engenho Tático (Requer 2 Peças : Mão Secundária + Torso ou Utilitário)
-- Foco Primário : Dano Técnico Secundário
-- Atributo Base : Dano: 1d8 + Modificador de DES (Perfurante / Alcance 9m) | +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
+<a id="anel-1"></a>
 
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Relicário Sacro do Zelote
-- Slot: Mão Secundária / Catalisador
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Fé & Potencializador de Milagres
-- Atributo Base : +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Broquel das Sombras do Emboscador
-- Slot: Mão Secundária / Escudo Leve
-- Preço Base : 55 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Sutil & Bloqueio Silencioso
-- Atributo Base : +1 de CA Base | +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao esgueirar-se mantendo o escudo empunhado.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Escudo Esmagador do Berserker
-- Slot: Mão Secundária / Escudo Pesado
-- Preço Base : 140 Peças de Prata (1 Peça de Ouro e 40 Pratas)
-- Requisito Mínimo : FOR 15, VIG 14
-- Conjunto : Berserker Titânico (Requer 3 Peças : Mão Secundária + Torso + Cabeça)
-- Foco Primário : CA & Dreno de Postura no Bloqueio
-- Atributo Base : +2 de CA Base | -2 PP no Alvo ao Realizar Bloqueio Perfeito
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Escudo Rúnico do Artífice
-- Slot: Mão Secundária / Escudo Híbrido
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Economia Mista & Barreira Arcana
-- Atributo Base : +1 de CA Base | +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Adaga Serrilhada do Algoz de Sangue
-- Slot: Mão Secundária / Arma Leve
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Aplicação de Sangramento Secundária
-- Atributo Base : Dano: 1d4 + Modificador de DES (Cortante) | Aplica 1 Acúmulo de Sangramento
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Manopla de Bloqueio do Asceta
-- Slot: Mão Secundária / Manopla Defensiva
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Mão Secundária + Torso ou Cabeça)
-- Foco Primário : Regeneração de Postura & Aparo Desarmado
-- Atributo Base : +1 de CA Base | +4 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Pavês Imperial do Guardião (Exceção Standalone)
-- Slot: Mão Secundária / Escudo Pesado
-- Preço Base : 180 Peças de Prata (1 Peça de Ouro e 80 Pratas)
-- Requisito Mínimo : FOR 16, VIG 15
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Baluarte de Defesa Absoluta
-- Atributo Base : +4 de CA Base (Impoõe Desvantagem em Rolamentos)
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Concede cobertura total contra projéteis físicos à distância enquanto estiver em postura de bloqueio.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Broquel de Madeira do Nômade
-- Slot: Mão Secundária / Escudo Leve
-- Preço Base : 15 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Mão Secundária + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +1 de CA Base | +2 PV, +2 PM & +2 PVig Máximos
-
--  Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-<a id="fonte-6"></a>
-
-## Anéis de Equipamento
+## Anel 1
 
 Fonte: [Anéis de Equipamento.pdf](<../Rascunhos/Anéis de Equipamento.pdf>)
 
+Anéis com efeitos de atributo, recurso e conjunto.
 
-💍 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 7: ANEL 1 (15 ITENS BASE) O slot de Anel 1 foca na expansão de recursos primários (PM, PVig, PV, PP) , concessão de bônus em atributos base, resistências mágicas/elementais e na complementação das Sinergias de Conjunto dos 10 arquétipos.
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Anel do Baluarte de Aço | 80 Peças de Prata | FOR 10, VIG 10 | **Foco:** Postura & Retenção de Impacto<br>**Efeito:** +3 Pontos de Postura Máxima (PP) \| +1 em VIG | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Anel + Qualquer outro slot Baluarte)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Anel de Seda do Tecido Eterizado | 75 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Fluxo Arcano<br>**Efeito:** +5 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Anel + Qualquer outro slot Eterizado)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Anel de Prata do Esgrimista | 70 Peças de Prata | DES 10 | **Foco:** Vigor (PVig) & Agilidade<br>**Efeito:** +4 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Anel + Qualquer outro slot Esgrimista)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Anel Ósseo do Algoz Sombrio | 85 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Ruptura<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Anel + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Anel de Ferro da Infantaria | 60 Peças de Prata | FOR 10, VIG 10 | **Foco:** Pontos de Vida (PV) & Resiliência<br>**Efeito:** +6 Pontos de Vida (PV) | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Anel + Qualquer outro slot Infantaria)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas. |
+| Anel de Rubi do Conjurador Elemental | 130 Peças de Prata (1 Peça de Ouro e 30 Pratas) | INT 12 | **Foco:** Dano Arcano Elemental & Mana<br>**Efeito:** +4 PM Máximo \| +1 em INT | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Anel + Torso/Cabeça + Arma/Mão Secundária)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Anel de Engrenagem do Engenho Tático | 80 Peças de Prata | DES 10, INT 8 | **Foco:** Precisão & Vigor Tático<br>**Efeito:** +3 PVig Máximo \| +1 em INT | **Conjunto:** Engenho Tático (Requer 2 Peças : Anel + Qualquer outro slot Tático)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Anel Dourado do Zelote Sacro | 90 Peças de Prata | FÉ 10 | **Foco:** Fé, Mana & Salvaguardas<br>**Efeito:** +5 PM Máximo \| +1 em FÉ | **Conjunto:** Zelote Sacro (Requer 2 Peças : Anel + Torso/Cabeça/Arma)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Anel de Jade do Emboscador | 65 Peças de Prata | DES 10, SOR 8 | **Foco:** Sutil & Silêncio<br>**Efeito:** +3 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Anel + Qualquer outro slot Emboscador)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao mover-se ou emboscar inimigos. |
+| Anel de Bronze do Berserker Titânico | 100 Peças de Prata | FOR 12, VIG 10 | **Foco:** Força Bruta & Dreno de Postura<br>**Efeito:** +4 Pontos de Postura (PP) \| +1 em FOR | **Conjunto:** Berserker Titânico (Requer 3 Peças : Anel + Torso/Cabeça + Arma)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Anel de Safira do Artífice Rúnico | 95 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PM + PVig)<br>**Efeito:** +3 PM & +3 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Anel + Qualquer outro slot Artífice)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Anel de Sangria do Algoz | 85 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Venenos<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Anel + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Anel de Madeira do Asceta | 55 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Vigor<br>**Efeito:** +5 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Anel + Qualquer outro slot Asceta)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Anel da Proteção Elemental Primordial (Exceção Standalone) | 110 Peças de Prata | VIG 10 ou INT 10 | **Foco:** Resistência Mágica e Elemental<br>**Efeito:** +2 em Testes de Salvaguarda contra Feitiços/Magias | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Reduz em -3 pontos todo dano elemental (Fogo, Gelo, Trovão) sofrido diretamente. |
+| Anel de Pedra do Nômade | 25 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Anel + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 1. Anel do Baluarte de Aço
-- Slot: Anel 1
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Anel + Qualquer outro slot Baluarte)
-- Foco Primário : Postura & Retenção de Impacto
-- Atributo Base : +3 Pontos de Postura Máxima (PP) | +1 em VIG
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="anel-2"></a>
 
-#### 2. Anel de Seda do Tecido Eterizado
-- Slot: Anel 1
-- Preço Base : 75 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Anel + Qualquer outro slot Eterizado)
-- Foco Primário : Mana (PM) & Fluxo Arcano
-- Atributo Base : +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Anel de Prata do Esgrimista
-- Slot: Anel 1
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Anel + Qualquer outro slot Esgrimista)
-- Foco Primário : Vigor (PVig) & Agilidade
-- Atributo Base : +4 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-
-#### 4. Anel Ósseo do Algoz Sombrio
-- Slot: Anel 1
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Anel + Qualquer outro slot Algoz)
-- Foco Primário : Crítico & Ruptura
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Anel de Ferro da Infantaria
-- Slot: Anel 1
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Anel + Qualquer outro slot Infantaria)
-- Foco Primário : Pontos de Vida (PV) & Resiliência
-- Atributo Base : +6 Pontos de Vida (PV)
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Anel de Rubi do Conjurador Elemental
-- Slot: Anel 1
-- Preço Base : 130 Peças de Prata (1 Peça de Ouro e 30 Pratas)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Anel + Torso/Cabeça + Arma/Mão Secundária)
-- Foco Primário : Dano Arcano Elemental & Mana
-- Atributo Base : +4 PM Máximo | +1 em INT
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Anel de Engrenagem do Engenho Tático
-- Slot: Anel 1
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Anel + Qualquer outro slot Tático)
-- Foco Primário : Precisão & Vigor Tático
-- Atributo Base : +3 PVig Máximo | +1 em INT
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Anel Dourado do Zelote Sacro
-- Slot: Anel 1
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Anel + Torso/Cabeça/Arma)
-- Foco Primário : Fé, Mana & Salvaguardas
-- Atributo Base : +5 PM Máximo | +1 em FÉ
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Anel de Jade do Emboscador
-- Slot: Anel 1
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Anel + Qualquer outro slot Emboscador)
-- Foco Primário : Sutil & Silêncio
-- Atributo Base : +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao mover-se ou emboscar inimigos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Anel de Bronze do Berserker Titânico
-- Slot: Anel 1
-- Preço Base : 100 Peças de Prata
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Berserker Titânico (Requer 3 Peças : Anel + Torso/Cabeça + Arma)
-- Foco Primário : Força Bruta & Dreno de Postura
-- Atributo Base : +4 Pontos de Postura (PP) | +1 em FOR
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Anel de Safira do Artífice Rúnico
-- Slot: Anel 1
-- Preço Base : 95 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Anel + Qualquer outro slot Artífice)
-- Foco Primário : Economia Mista (PM + PVig)
-- Atributo Base : +3 PM & +3 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Anel de Sangria do Algoz
-- Slot: Anel 1
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Anel + Qualquer outro slot Algoz)
-- Foco Primário : Sangramento & Venenos
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Anel de Madeira do Asceta
-- Slot: Anel 1
-- Preço Base : 55 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Anel + Qualquer outro slot Asceta)
-- Foco Primário : Regeneração de Postura & Vigor
-- Atributo Base : +5 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Anel da Proteção Elemental Primordial (Exceção Standalone)
-- Slot: Anel 1
-- Preço Base : 110 Peças de Prata
-- Requisito Mínimo : VIG 12 ou INT 12
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Resistência Mágica e Elemental
-- Atributo Base : +2 em Testes de Salvaguarda contra Feitiços/Magias
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Reduz em -3 pontos todo dano elemental (Fogo, Gelo, Trovão) sofrido diretamente.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Anel de Pedra do Nômade
-- Slot: Anel 1
-- Preço Base : 25 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Anel + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-Podemos avançar para o SLOT 8: ANEL 2 (15 Itens Base) para mapear anéis focados em amplificação de utilidade, crítico avançado, redução de custos e mobilidade?
-
-<a id="fonte-7"></a>
-
-## Anéis de Combate
+## Anel 2
 
 Fonte: [Anéis de Combate.pdf](<../Rascunhos/Anéis de Combate.pdf>)
 
+Anéis com efeitos voltados ao combate.
 
-💍 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 8: ANEL 2 (15 ITENS BASE) O slot de Anel 2 complementa a composição de anéis do personagem, focando em amplificação de dano crítico, aceleração de regeneração de recursos, utilidades avançadas de combate e fechamento de Sinergias de Conjunto .
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Anel de Carga do Baluarte de Aço | 85 Peças de Prata | FOR 10, VIG 10 | **Foco:** Postura & Retenção de Carga<br>**Efeito:** +3 Pontos de Postura Máxima (PP) \| +1 em FOR | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Anel 2 + Qualquer outro slot Baluarte)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Anel Eterizado de Fluxo Arcano | 80 Peças de Prata | INT 10 | **Foco:** Regeneração de Mana & Economia<br>**Efeito:** +5 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Anel 2 + Qualquer outro slot Eterizado)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Anel do Esgrimista de Resposta | 75 Peças de Prata | DES 10 | **Foco:** Vigor & Parry Avançado<br>**Efeito:** +4 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Anel 2 + Qualquer outro slot Esgrimista)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Anel Sombrio da Jugular | 90 Peças de Prata | DES 10, SOR 10 | **Foco:** Dano Crítico & Ruptura<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Anel 2 + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Anel de Malha da Infantaria | 65 Peças de Prata | FOR 10, VIG 10 | **Foco:** Vida & Estabilidade em Linha<br>**Efeito:** +6 Pontos de Vida (PV) | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Anel 2 + Qualquer outro slot Infantaria)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas. |
+| Anel do Vórtice Elemental Amplificado | 135 Peças de Prata (1 Peça de Ouro e 35 Pratas) | INT 12 | **Foco:** Dano Arcano & Amplificação Elemental<br>**Efeito:** +4 PM Máximo \| +1 em INT | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Anel 2 + Torso/Cabeça + Arma/Mão Secundária)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Anel do Engenho Tático de Diagnóstico | 85 Peças de Prata | DES 10, INT 8 | **Foco:** Análise de Guarda & Vigor<br>**Efeito:** +3 PVig Máximo \| +1 em DES | **Conjunto:** Engenho Tático (Requer 2 Peças : Anel 2 + Qualquer outro slot Tático)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Anel do Zelote de Revelação Sacra | 95 Peças de Prata | FÉ 10 | **Foco:** Fé & Cura Intensificada<br>**Efeito:** +5 PM Máximo \| +1 em FÉ | **Conjunto:** Zelote Sacro (Requer 2 Peças : Anel 2 + Torso/Cabeça/Arma)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Anel da Sombra Emboscadora | 70 Peças de Prata | DES 10, SOR 8 | **Foco:** Furtividade & Passos sem Rastro<br>**Efeito:** +3 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Anel 2 + Qualquer outro slot Emboscador)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao mover-se ou emboscar inimigos. |
+| Anel de Frenesi do Berserker Titânico | 105 Peças de Prata | FOR 12, VIG 10 | **Foco:** Dreno de Postura & Impacto<br>**Efeito:** +4 Pontos de Postura (PP) \| +1 em VIG | **Conjunto:** Berserker Titânico (Requer 3 Peças : Anel 2 + Torso/Cabeça + Arma)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Anel do Artífice de Matriz Híbrida | 100 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PM + PVig)<br>**Efeito:** +3 PM & +3 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Anel 2 + Qualquer outro slot Artífice)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Anel de Sangue do Algoz Hemorrágico | 90 Peças de Prata | DES 10, SOR 10 | **Foco:** Laceração & Sangramento<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Anel 2 + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Anel da Mente Inabalável do Asceta | 60 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Foco Espiritual<br>**Efeito:** +5 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Anel 2 + Qualquer outro slot Asceta)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Anel da Fortuna e do Oportunismo (Gato de Prata) (Exceção Standalone) | 120 Peças de Prata | SOR 10 | **Foco:** Aumentar Taxa de Crítico & Recompensas<br>**Efeito:** +1 em Margem de Crítico Geral \| +1 em SOR | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Concede +10% de ganho de moedas ao derrotar inimigos e permite rerrolar 1 falha crítica por dia em rolagens de dados de d20. |
+| Anel de Viagem do Nômade | 25 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Anel 2 + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 1. Anel de Carga do Baluarte de Aço
-- Slot: Anel 2
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Anel 2 + Qualquer outro slot Baluarte)
-- Foco Primário : Postura & Retenção de Carga
-- Atributo Base : +3 Pontos de Postura Máxima (PP) | +1 em FOR
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="amuletos-e-colares"></a>
 
-#### 2. Anel Eterizado de Fluxo Arcano
-- Slot: Anel 2
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Anel 2 + Qualquer outro slot Eterizado)
-- Foco Primário : Regeneração de Mana & Economia
-- Atributo Base : +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Anel do Esgrimista de Resposta
-- Slot: Anel 2
-- Preço Base : 75 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Anel 2 + Qualquer outro slot Esgrimista)
-- Foco Primário : Vigor & Parry Avançado
-- Atributo Base : +4 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 4. Anel Sombrio da Jugular
-- Slot: Anel 2
-- Preço Base : 90 Peças de Prata
-
-
--  Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Anel 2 + Qualquer outro slot Algoz)
-- Foco Primário : Dano Crítico & Ruptura
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Anel de Malha da Infantaria
-- Slot: Anel 2
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Anel 2 + Qualquer outro slot Infantaria)
-- Foco Primário : Vida & Estabilidade em Linha
-- Atributo Base : +6 Pontos de Vida (PV)
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Anel do Vórtice Elemental Amplificado
-- Slot: Anel 2
-- Preço Base : 135 Peças de Prata (1 Peça de Ouro e 35 Pratas)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Anel 2 + Torso/Cabeça + Arma/Mão Secundária)
-- Foco Primário : Dano Arcano & Amplificação Elemental
-- Atributo Base : +4 PM Máximo | +1 em INT
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Anel do Engenho Tático de Diagnóstico
-- Slot: Anel 2
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Anel 2 + Qualquer outro slot Tático)
-- Foco Primário : Análise de Guarda & Vigor
-- Atributo Base : +3 PVig Máximo | +1 em DES
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Anel do Zelote de Revelação Sacra
-- Slot: Anel 2
-
--  Preço Base : 95 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Anel 2 + Torso/Cabeça/Arma)
-- Foco Primário : Fé & Cura Intensificada
-- Atributo Base : +5 PM Máximo | +1 em FÉ
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Anel da Sombra Emboscadora
-- Slot: Anel 2
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Anel 2 + Qualquer outro slot Emboscador)
-- Foco Primário : Furtividade & Passos sem Rastro
-- Atributo Base : +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao mover-se ou emboscar inimigos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Anel de Frenesi do Berserker Titânico
-- Slot: Anel 2
-- Preço Base : 105 Peças de Prata
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Berserker Titânico (Requer 3 Peças : Anel 2 + Torso/Cabeça + Arma)
-- Foco Primário : Dreno de Postura & Impacto
-- Atributo Base : +4 Pontos de Postura (PP) | +1 em VIG
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Anel do Artífice de Matriz Híbrida
-- Slot: Anel 2
-- Preço Base : 100 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Anel 2 + Qualquer outro slot Artífice)
-- Foco Primário : Economia Mista (PM + PVig)
-- Atributo Base : +3 PM & +3 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Anel de Sangue do Algoz Hemorrágico
-- Slot: Anel 2
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Anel 2 + Qualquer outro slot Algoz)
-- Foco Primário : Laceração & Sangramento
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Anel da Mente Inabalável do Asceta
-- Slot: Anel 2
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Anel 2 + Qualquer outro slot Asceta)
-- Foco Primário : Regeneração de Postura & Foco Espiritual
-- Atributo Base : +5 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Anel da Fortuna e do Oportunismo (Gato de Prata) (Exceção Standalone)
-- Slot: Anel 2
-- Preço Base : 120 Peças de Prata
-- Requisito Mínimo : SOR 13
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Aumentar Taxa de Crítico & Recompensas
-- Atributo Base : +1 em Margem de Crítico Geral | +1 em SOR
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Concede +10% de ganho de moedas ao derrotar inimigos e permite rerrolar 1 falha crítica por dia em rolagens de dados de d20.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Anel de Viagem do Nômade
-- Slot: Anel 2
-- Preço Base : 25 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Anel 2 + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-<a id="fonte-8"></a>
-
-## Amuletos Místicos
+## Amuletos e Colares
 
 Fonte: [Amuletos Místicos.pdf](<../Rascunhos/Amuletos Místicos.pdf>)
 
+Amuletos e colares com efeitos de recurso, salvaguarda e conjunto.
 
-📿 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 9: AMULETO / COLAR (15 ITENS BASE) O slot de Amuleto / Colar atua como o nexo místico e relicário do personagem. Ele oferece amplificações diretas em vitalidade, reservas de mana, salvaguardas e permite completar ou ativar as Sinergias de Conjunto dos arquétipos.
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Amuleto do Baluarte de Aço | 90 Peças de Prata | FOR 10, VIG 10 | **Foco:** Postura & Retenção de Impacto<br>**Efeito:** +4 Pontos de Postura Máxima (PP) \| +1 em Salvaguardas de Força | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Amuleto + Qualquer outro slot Baluarte)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Colar de Cristal do Tecido Eterizado | 85 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Escudo Mágico<br>**Efeito:** +6 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Amuleto + Qualquer outro slot Eterizado)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Amuleto do Esgrimista Fluido | 80 Peças de Prata | DES 10 | **Foco:** Vigor & Reação Defensiva<br>**Efeito:** +4 PVig Máximo | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Amuleto + Qualquer outro slot Esgrimista)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Colar de Garra do Algoz Sombrio | 95 Peças de Prata | DES 10, SOR 10 | **Foco:** Dano Crítico & Emboscada<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Amuleto + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Medalhão de Aço da Infantaria | 70 Peças de Prata | FOR 10, VIG 10 | **Foco:** Vida & Resiliência Físico-Corporal<br>**Efeito:** +7 Pontos de Vida (PV) | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Amuleto + Qualquer outro slot Infantaria)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas. |
+| Amuleto de Foco do Conjurador Elemental | 140 Peças de Prata (1 Peça de Ouro e 40 Pratas) | INT 12 | **Foco:** Amplificação Elemental & Mana<br>**Efeito:** +5 PM Máximo \| +1 em INT | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Amuleto + Torso/Cabeça + Arma/Mão Secundária)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Colar de Engrenagens do Engenho Tático | 85 Peças de Prata | DES 10, INT 8 | **Foco:** Vigor Tático & Precisão<br>**Efeito:** +3 PVig Máximo \| +1 em Salvaguardas de INT | **Conjunto:** Engenho Tático (Requer 2 Peças : Amuleto + Qualquer outro slot Tático)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Relíquia Pendente do Zelote Sacro | 100 Peças de Prata (1 Peça de Ouro) | FÉ 10 | **Foco:** Fé, Mana & Proteção Divina<br>**Efeito:** +6 PM Máximo \| +1 em FÉ | **Conjunto:** Zelote Sacro (Requer 2 Peças : Amuleto + Torso/Cabeça/Arma)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Amuleto de Presa do Emboscador Terreno | 75 Peças de Prata | DES 10, SOR 8 | **Foco:** Furtividade & Camuflagem<br>**Efeito:** +3 PVig Máximo | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Amuleto + Qualquer outro slot Emboscador)<br>**Bônus:** Concede Vantagem em testes de Furtividade para ocultar a presença nas sombras. |
+| Talismã do Berserker Titânico | 110 Peças de Prata | FOR 12, VIG 10 | **Foco:** Dreno de Postura & Fúria<br>**Efeito:** +5 Pontos de Postura (PP) \| +1 em FOR | **Conjunto:** Berserker Titânico (Requer 3 Peças : Amuleto + Torso/Cabeça + Arma)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Pendente Rúnico do Artífice | 100 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PM + PVig)<br>**Efeito:** +3 PM & +3 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Amuleto + Qualquer outro slot Artífice)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Amuleto de Sangue do Algoz Hemorrágico | 95 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Venenos<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Amuleto + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Rosário de Madeira do Asceta | 65 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Resiliência<br>**Efeito:** +6 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Amuleto + Qualquer outro slot Asceta)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Amuleto do Coração Espiritual de Proteção (Exceção Standalone) | 130 Peças de Prata | VIG 10 ou FÉ 10 | **Foco:** Vitalidade & Salvaguarda Anti-Morte<br>**Efeito:** +8 Pontos de Vida (PV) \| +1 em Salvaguardas de Sobrevivência | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Previne o primeiro estado de Inconsciência/Morte por dia, mantendo o personagem com 1 PV restante. |
+| Amuleto de Pedra Talhada do Nômade | 25 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível<br>**Efeito:** +2 PV, +2 PM & +2 PVig Máximos | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Amuleto + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |
 
-#### 1. Amuleto do Baluarte de Aço
-- Slot: Amuleto / Colar
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Amuleto + Qualquer outro slot Baluarte)
-- Foco Primário : Postura & Retenção de Impacto
-- Atributo Base : +4 Pontos de Postura Máxima (PP) | +1 em Salvaguardas de Força
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
+<a id="cintos-e-utilitarios"></a>
 
-#### 2. Colar de Cristal do Tecido Eterizado
-- Slot: Amuleto / Colar
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Amuleto + Qualquer outro slot Eterizado)
-- Foco Primário : Mana (PM) & Escudo Mágico
-- Atributo Base : +6 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Amuleto do Esgrimista Fluido
-- Slot: Amuleto / Colar
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Amuleto + Qualquer outro slot Esgrimista)
-- Foco Primário : Vigor & Reação Defensiva
-- Atributo Base : +4 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 4. Colar de Garra do Algoz Sombrio
-- Slot: Amuleto / Colar
-
-
--  Preço Base : 95 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Amuleto + Qualquer outro slot Algoz)
-- Foco Primário : Dano Crítico & Emboscada
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Medalhão de Aço da Infantaria
-- Slot: Amuleto / Colar
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Amuleto + Qualquer outro slot Infantaria)
-- Foco Primário : Vida & Resiliência Físico-Corporal
-- Atributo Base : +7 Pontos de Vida (PV)
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Amuleto de Foco do Conjurador Elemental
-- Slot: Amuleto / Colar
-- Preço Base : 140 Peças de Prata (1 Peça de Ouro e 40 Pratas)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Amuleto + Torso/Cabeça + Arma/Mão Secundária)
-- Foco Primário : Amplificação Elemental & Mana
-- Atributo Base : +5 PM Máximo | +1 em INT
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Colar de Engrenagens do Engenho Tático
-- Slot: Amuleto / Colar
-- Preço Base : 85 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Amuleto + Qualquer outro slot Tático)
-- Foco Primário : Vigor Tático & Precisão
-- Atributo Base : +3 PVig Máximo | +1 em Salvaguardas de INT
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Relíquia Pendente do Zelote Sacro
-- Slot: Amuleto / Colar
-- Preço Base : 100 Peças de Prata (1 Peça de Ouro)
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Amuleto + Torso/Cabeça/Arma)
-- Foco Primário : Fé, Mana & Proteção Divina
-- Atributo Base : +6 PM Máximo | +1 em FÉ
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Amuleto de Presa do Emboscador Terreno
-- Slot: Amuleto / Colar
-- Preço Base : 75 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Amuleto + Qualquer outro slot Emboscador)
-- Foco Primário : Furtividade & Camuflagem
-- Atributo Base : +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade para ocultar a presença nas sombras.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Talismã do Berserker Titânico
-- Slot: Amuleto / Colar
-- Preço Base : 110 Peças de Prata
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Berserker Titânico (Requer 3 Peças : Amuleto + Torso/Cabeça + Arma)
-- Foco Primário : Dreno de Postura & Fúria
-- Atributo Base : +5 Pontos de Postura (PP) | +1 em FOR
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Pendente Rúnico do Artífice
-- Slot: Amuleto / Colar
-- Preço Base : 100 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Amuleto + Qualquer outro slot Artífice)
-- Foco Primário : Economia Mista (PM + PVig)
-- Atributo Base : +3 PM & +3 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Amuleto de Sangue do Algoz Hemorrágico
-- Slot: Amuleto / Colar
-- Preço Base : 95 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Amuleto + Qualquer outro slot Algoz)
-- Foco Primário : Sangramento & Venenos
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Rosário de Madeira do Asceta
-- Slot: Amuleto / Colar
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Amuleto + Qualquer outro slot Asceta)
-- Foco Primário : Regeneração de Postura & Resiliência
-- Atributo Base : +6 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Amuleto do Coração Espiritual de Proteção (Exceção Standalone)
-- Slot: Amuleto / Colar
-- Preço Base : 130 Peças de Prata
-- Requisito Mínimo : VIG 13 ou FÉ 13
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Vitalidade & Salvaguarda Anti-Morte
-- Atributo Base : +8 Pontos de Vida (PV) | +1 em Salvaguardas de Sobrevivência
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Previne o primeiro estado de Inconsciência/Morte por dia, mantendo o personagem com 1 PV restante.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Amuleto de Pedra Talhada do Nômade
-- Slot: Amuleto / Colar
-- Preço Base : 25 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Amuleto + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +2 PV, +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-
-<a id="fonte-9"></a>
-
-## Cintos Táticos
+## Cintos e Utilitários
 
 Fonte: [Cintos Táticos.pdf](<../Rascunhos/Cintos Táticos.pdf>)
 
+Cintos e utilitários para recursos, carga e equipamentos de apoio.
 
-🧰 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 10: CINTO / UTILITÁRIO TÁTICO (15 ITENS BASE) O slot de Cinto / Utilitário Tático atua como a base de suporte do combatente , expandindo capacidade de carga, acesso rápido a consumíveis/poções, aljavas rúnicas, ferramentas de precisão e fechando os conjuntos dos 10 arquétipos do jogo.
-
-#### 1. Cinto de Placas do Baluarte
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Cinto + Qualquer outro slot Baluarte)
-- Foco Primário : Postura & Capacidade de Carga
-- Atributo Base : +3 Pontos de Postura Máxima (PP) | +2 Slots de Carga de Inventário
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 2. Bolsa de Componentes do Tecido Eterizado
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 55 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Cinto + Qualquer outro slot Eterizado)
-- Foco Primário : Mana (PM) & Armazenamento Arcana
-- Atributo Base : +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Cinto de Bainha Fluida do Esgrimista
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Cinto + Qualquer outro slot Esgrimista)
-- Foco Primário : Vigor & Saque Rápido
-- Atributo Base : +3 PVig Máximo | Permite Trocar de Arma como Ação Livre (1x por turno)
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-
-#### 4. Cinto de Bainhas Ocultas do Algoz Sombrio
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Cinto + Qualquer outro slot Algoz)
-- Foco Primário : Crítico & Ocultação de Lâminas
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Cinto de Couro e Argolas da Infantaria
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 40 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Cinto + Qualquer outro slot Infantaria)
-- Foco Primário : Pontos de Vida & Suporte de Campo
-- Atributo Base : +5 Pontos de Vida (PV) | +2 Slots de Carga
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Bolsa de Catalisadores Elementais
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 100 Peças de Prata (1 Peça de Ouro)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Cinto + Torso/Cabeça + Arma/Mão Secundária)
-- Foco Primário : Dano Arcano & Essências Elementais
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Cinto de Ferramentas do Engenho Tático
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Cinto + Qualquer outro slot Tático)
-- Foco Primário : Precisão & Ferramentas de Campo
-- Atributo Base : +2 PVig Máximo | +2 em Testes de Engenharia e Desarme de Mecanismos
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Faixa Sacra do Zelote
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Cinto + Torso/Cabeça/Arma)
-- Foco Primário : Fé & Óleos Sagrados
-- Atributo Base : +5 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Aljava Sombria do Emboscador Terreno
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Cinto + Qualquer outro slot Emboscador)
-- Foco Primário : Furtividade & Recarga Silenciosa
-- Atributo Base : +3 PVig Máximo | Armazena até 30 Flechas/Adagas com recarga rápida
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade ao recarregar ou manusear projéteis.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Cinto de Força do Berserker Titânico
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 80 Peças de Prata
-- Requisito Mínimo : FOR 15, VIG 13
-- Conjunto : Berserker Titânico (Requer 3 Peças : Cinto + Torso/Cabeça + Arma)
-- Foco Primário : Dreno de Postura & Vigor Bruto
-- Atributo Base : +4 Pontos de Postura (PP) | +1 em FOR
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Cinto de Matriz Rúnica do Artífice
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 75 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Cinto + Qualquer outro slot Artífice)
-- Foco Primário : Economia Mista (PM + PVig)
-- Atributo Base : +3 PM & +3 PVig Máximos
-
--  Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Bolsa de Venenos e Elixires do Algoz
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Cinto + Qualquer outro slot Algoz)
-- Foco Primário : Sangramento & Frascos de Toxinas
-- Atributo Base : +1 em Margem de Crítico | Permite aplicar veneno nas armas como Ação Bônus
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Faixa de Oração do Asceta
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 45 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Cinto + Qualquer outro slot Asceta)
-- Foco Primário : Regeneração de Postura & Firmeza
-- Atributo Base : +5 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Bolsa de Poções do Alquimista Tático (Exceção Standalone)
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 90 Peças de Prata
-- Requisito Mínimo : INT 11 ou SOR 12
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Consumíveis & Poções Rápidas
-- Atributo Base : Armazena até 4 Poções de Acesso Instantâneo
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Consumir qualquer poção/frasco de elixir durante o combate consome apenas uma Ação Bônus (em vez de Ação Principal).
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Cinto de Pano e Bolsas do Nômade
-- Slot: Cinto / Utilitário Tático
-- Preço Base : 15 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Cinto + Qualquer outro slot Nômade)
-
--  Foco Primário : Adaptabilidade Flexível & Inventário
-- Atributo Base : +2 PV, +2 PM & +2 PVig Máximos | +2 Slots de Carga
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-<a id="fonte-10"></a>
-
-## Arsenal RPG
-
-Fonte: [Arsenal RPG.pdf](<../Rascunhos/Arsenal RPG.pdf>)
-
-> As decisões consolidadas acima prevalecem sobre eventuais instruções divergentes no material de origem transcrito abaixo.
-
-
-- Sinergia de Conjunto (Set Bonus) : Requer a equipagem de 2 ou mais peças do mesmo conjunto (ex: Cabeça + Torso) para ativar o efeito especial. Conjuntos com bônus mais fortes exigem 3 ou 4 peças. Existem poucas exceções individuais. Isso evita builds quebradas no nível 1 com 10 itens desconexos.
-- Efeito Passivo (Campo Livre do Mestre) : Um espaço em branco no rótulo para o Mestre aplicar modificadores narrativos, maldições, bênçãos de campanha ou ajustes específicos de mesa. 🏷 Novo Modelo Padronizado de Equipamento Base ┌────────────────────────────────────────────────────────┐ │ NOME DO EQUIPAMENTO BASE [PREÇO BASE]│ │ Slot: [Cabeça | Torso | Braços | Pernas | Arma | etc.] │ ├────────────────────────────────────────────────────────┤ │ Requisito Mínimo: [Atributo Base X] │ │ Conjunto Pertencente: [Nome do Conjunto / Nível de Peças]│ │ Foco Primário: [CA | Mana | Vigor | Postura | Crítico] │ ├────────────────────────────────────────────────────────┤ │ Atributo Base: [CA Base / Dano Base / Recurso Base] │ ├────────────────────────────────────────────────────────┤ │ Sinergia de Conjunto (Requer X Peças Equipadas): │ │
-- [Efeito ativo apenas ao equipar o número de peças] │ ├────────────────────────────────────────────────────────┤ │ Efeito Passivo Livre: │ │ [Reservado ao Mestre: Efeitos narrativos ou customizados]│ └────────────────────────────────────────────────────────┘ 🛡 CATÁLOGO DE EQUIPAMENTOS BASE SLOT 1: CABEÇA (15 ITENS BASE REVISADOS)
-
-#### 1. Elmo de Placas do Baluarte
-- Slot: Cabeça
-- Preço Base : 45 Peças de Prata
-- Requisito Mínimo : FOR 13, VIG 12
-- Conjunto : Baluarte de Aço (Requer 2 Peças : Cabeça + Torso)
-- Foco Primário : CA & Postura
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos.
-
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 2. Capuz de Seda Arcana
-- Slot: Cabeça
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : INT 12
-- Conjunto : Tecido Eterizado (Requer 2 Peças : Cabeça + Torso ou Mãos)
-- Foco Primário : Mana (PM) & Feitiçaria
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 3. Bandana do Esgrimista
-- Slot: Cabeça
-- Preço Base : 35 Peças de Prata
-- Requisito Mínimo : DES 13
-- Conjunto : Esgrimista Fluido (Requer 2 Peças : Cabeça + Pernas ou Braços)
-- Foco Primário : Vigor (PVig) & Defesa Ativa
-- Atributo Base : +3 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede +1 de bônus em todos os testes ativos de Parry (Aparar) e Esquiva (PER) .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 4. Máscara da Sombra Visceral
-- Slot: Cabeça
-- Preço Base : 60 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Sombrio (Requer 2 Peças : Cabeça + Torso)
-- Foco Primário : Crítico & Ruptura
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 5. Cofia de Malha Reforçada
-- Slot: Cabeça
-- Preço Base : 30 Peças de Prata
-- Requisito Mínimo : FOR 12, VIG 12
-- Conjunto : Cota de Infantaria (Requer 2 Peças : Cabeça + Torso)
-- Foco Primário : CA & Retenção Física
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (2 Peças) : Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas na cabeça.
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 6. Diadema do Vórtice Elemental
-- Slot: Cabeça
-- Preço Base : 120 Peças de Prata (1 Peça de Ouro e 20 Pratas)
-- Requisito Mínimo : INT 14
-- Conjunto : Conjurador Elemental (Requer 3 Peças : Cabeça + Torso + Anel ou Amuleto)
-- Foco Primário : Dano Arcano & Elementos
-- Atributo Base : +3 PM Máximo
-- Sinergia de Conjunto (3 Peças) : Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 7. Visor Tático de Bronze
-- Slot: Cabeça
-- Preço Base : 40 Peças de Prata
-- Requisito Mínimo : DES 12, INT 11
-- Conjunto : Engenho Tático (Requer 2 Peças : Cabeça + Utilitário)
-- Foco Primário : Precisão & Sinergia Técnica
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 8. Corona da Fé Devota
-- Slot: Cabeça
-- Preço Base : 55 Peças de Prata
-- Requisito Mínimo : FÉ 13
-- Conjunto : Zelote Sacro (Requer 2 Peças : Cabeça + Torso ou Amuleto)
-- Foco Primário : Fé, Mana & Cura
-- Atributo Base : +4 PM Máximo
-- Sinergia de Conjunto (2 Peças) : Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 9. Capuz do Caçador Furtivo
-- Slot: Cabeça
-- Preço Base : 35 Peças de Prata
-- Requisito Mínimo : DES 12, SOR 11
-- Conjunto : Emboscador Terreno (Requer 2 Peças : Cabeça + Pernas)
-- Foco Primário : Sutil & Furtividade
-- Atributo Base : +2 PVig Máximo
-- Sinergia de Conjunto (2 Peças) : Concede Vantagem em testes de Furtividade para ocultar o rosto e a presença nas sombras.
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 10. Elmo do Frenesi Titânico
-- Slot: Cabeça
-- Preço Base : 110 Peças de Prata
-- Requisito Mínimo : FOR 14, SOR 11
-- Conjunto : Berserker Titânico (Requer 3 Peças : Cabeça + Torso + Armas de 2 Mãos)
-- Foco Primário : Marcial & Dreno de Postura
-- Atributo Base : +1 de CA Base
-- Sinergia de Conjunto (3 Peças) : Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 11. Tiara da Sinergia Híbrida
-- Slot: Cabeça
-- Preço Base : 70 Peças de Prata
-- Requisito Mínimo : INT 13, DES 12
-- Conjunto : Artífice Rúnico (Requer 2 Peças : Cabeça + Braços ou Utilitário)
-- Foco Primário : Economia Mista (PVig + PM)
-- Atributo Base : +2 PM & +2 PVig Máximos
-- Sinergia de Conjunto (2 Peças) : Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 12. Máscara do Algoz de Sangue
-- Slot: Cabeça
-- Preço Base : 65 Peças de Prata
-- Requisito Mínimo : DES 13, SOR 12
-- Conjunto : Algoz Hemorrágico (Requer 2 Peças : Cabeça + Braços)
-- Foco Primário : Sangramento & Venenos
-- Atributo Base : +1 em Margem de Crítico
-- Sinergia de Conjunto (2 Peças) : Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra .
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 13. Yelmo Resiliente do Asceta
-- Slot: Cabeça
-- Preço Base : 50 Peças de Prata
-- Requisito Mínimo : VIG 14, FÉ 11
-- Conjunto : Asceta Resiliente (Requer 2 Peças : Cabeça + Torso)
-- Foco Primário : Regeneração de Postura
-- Atributo Base : +4 Pontos de Postura (PP)
-- Sinergia de Conjunto (2 Peças) : Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade.
-
--  Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 14. Chapéu de Abas de Explorador (Exceção Standalone)
-- Slot: Cabeça
-- Preço Base : 25 Peças de Prata
-- Requisito Mínimo : SOR 13
-- Conjunto : Nenhum (Item Individual Exceção - 1/1)
-- Foco Primário : Sorte & Oportunismo
-- Atributo Base : +1 em Salvaguardas de Sorte
-- Sinergia de Conjunto (1 Peça — Ativa Solo) : Concede +1 em testes de Percepção/Investigação e aumenta ligeiramente a chance de obter moedas extras em saques.
-- Efeito Passivo Livre : (Definido pelo Mestre)
-
-#### 15. Yelmo Rúnico do Nômade
-- Slot: Cabeça
-- Preço Base : 15 Peças de Prata
-- Requisito Mínimo : Nenhum (Atributos 10)
-- Conjunto : Nômade Adaptável (Requer 2 Peças : Cabeça + Qualquer outro slot Nômade)
-- Foco Primário : Adaptabilidade Flexível
-- Atributo Base : +2 PV & +2 PM & +2 PVig
-- Sinergia de Conjunto (2 Peças) : Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário .
-- Efeito Passivo Livre : (Definido pelo Mestre)
+| Equipamento | Preço | Requisitos | Foco e efeito | Conjunto |
+|---|---:|---|---|---|
+| Cinto de Placas do Baluarte | 60 Peças de Prata | FOR 10, VIG 10 | **Foco:** Postura & Capacidade de Carga<br>**Efeito:** +3 Pontos de Postura Máxima (PP) \| +2 Slots de Carga de Inventário | **Conjunto:** Baluarte de Aço (Requer 2 Peças : Cinto + Qualquer outro slot Baluarte)<br>**Bônus:** Concede +4 Pontos de Postura Máxima (PP) e reduz em 1 ponto qualquer dano de postura sofrido por impactos diretos. |
+| Bolsa de Componentes do Tecido Eterizado | 55 Peças de Prata | INT 10 | **Foco:** Mana (PM) & Armazenamento Arcana<br>**Efeito:** +5 PM Máximo | **Conjunto:** Tecido Eterizado (Requer 2 Peças : Cinto + Qualquer outro slot Eterizado)<br>**Bônus:** Reduz em 1 PM o custo de conjuração de qualquer carta da disciplina Arcana de longo alcance. |
+| Cinto de Bainha Fluida do Esgrimista | 50 Peças de Prata | DES 10 | **Foco:** Vigor & Saque Rápido<br>**Efeito:** +3 PVig Máximo \| Permite Trocar de Arma como Ação Livre (1x por turno) | **Conjunto:** Esgrimista Fluido (Requer 2 Peças : Cinto + Qualquer outro slot Esgrimista)<br>**Bônus:** Concede +1 de bônus nos testes de aparar e esquivar. |
+| Cinto de Bainhas Ocultas do Algoz Sombrio | 65 Peças de Prata | DES 10, SOR 10 | **Foco:** Crítico & Ocultação de Lâminas<br>**Efeito:** +1 em Margem de Crítico | **Conjunto:** Algoz Sombrio (Requer 2 Peças : Cinto + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta em +15% o dano crítico desferido contra alvos que estejam sob o estado de Ruptura de Postura . |
+| Cinto de Couro e Argolas da Infantaria | 40 Peças de Prata | FOR 10, VIG 10 | **Foco:** Pontos de Vida & Suporte de Campo<br>**Efeito:** +5 Pontos de Vida (PV) \| +2 Slots de Carga | **Conjunto:** Cota de Infantaria (Requer 2 Peças : Cinto + Qualquer outro slot Infantaria)<br>**Bônus:** Concede +5 Pontos de Vida (PV) e previne o status Tonto ao receber pancadas diretas. |
+| Bolsa de Catalisadores Elementais | 100 Peças de Prata (1 Peça de Ouro) | INT 12 | **Foco:** Dano Arcano & Essências Elementais<br>**Efeito:** +4 PM Máximo | **Conjunto:** Conjurador Elemental (Requer 3 Peças : Cinto + Torso/Cabeça + Arma/Mão Secundária)<br>**Bônus:** Adiciona +3 de dano mágico elemental extra em todos os feitiços de Fogo, Gelo ou Trovão. |
+| Cinto de Ferramentas do Engenho Tático | 60 Peças de Prata | DES 10, INT 8 | **Foco:** Precisão & Ferramentas de Campo<br>**Efeito:** +2 PVig Máximo \| +2 em Testes de Engenharia e Desarme de Mecanismos | **Conjunto:** Engenho Tático (Requer 2 Peças : Cinto + Qualquer outro slot Tático)<br>**Bônus:** Revela a barra exata de Postura (PP) dos inimigos ao entrar em combate e concede +1 em testes de Ataque Técnico . |
+| Faixa Sacra do Zelote | 65 Peças de Prata | FÉ 10 | **Foco:** Fé & Óleos Sagrados<br>**Efeito:** +5 PM Máximo | **Conjunto:** Zelote Sacro (Requer 2 Peças : Cinto + Torso/Cabeça/Arma)<br>**Bônus:** Aumenta a eficácia de milagres de cura em +1d4 de PV recuperado e concede +1 em salvaguardas de Fé. |
+| Aljava Sombria do Emboscador Terreno | 50 Peças de Prata | DES 10, SOR 8 | **Foco:** Furtividade & Recarga Silenciosa<br>**Efeito:** +3 PVig Máximo \| Armazena até 30 Flechas/Adagas com recarga rápida | **Conjunto:** Emboscador Terreno (Requer 2 Peças : Cinto + Qualquer outro slot Emboscador)<br>**Bônus:** Concede Vantagem em testes de Furtividade ao recarregar ou manusear projéteis. |
+| Cinto de Força do Berserker Titânico | 80 Peças de Prata | FOR 12, VIG 10 | **Foco:** Dreno de Postura & Vigor Bruto<br>**Efeito:** +4 Pontos de Postura (PP) \| +1 em FOR | **Conjunto:** Berserker Titânico (Requer 3 Peças : Cinto + Torso/Cabeça + Arma)<br>**Bônus:** Adiciona -2 PP extra de dreno de postura em todas as cartas da disciplina Marcial equipadas. |
+| Cinto de Matriz Rúnica do Artífice | 75 Peças de Prata | INT 10, DES 10 | **Foco:** Economia Mista (PM + PVig)<br>**Efeito:** +3 PM & +3 PVig Máximos | **Conjunto:** Artífice Rúnico (Requer 2 Peças : Cinto + Qualquer outro slot Artífice)<br>**Bônus:** Reduz em 1 ponto o custo total de recurso (PVig ou PM) ao ativar qualquer carta da disciplina Híbrida . |
+| Bolsa de Venenos e Elixires do Algoz | 70 Peças de Prata | DES 10, SOR 10 | **Foco:** Sangramento & Frascos de Toxinas<br>**Efeito:** +1 em Margem de Crítico \| Permite aplicar veneno nas armas como Ação Bônus | **Conjunto:** Algoz Hemorrágico (Requer 2 Peças : Cinto + Qualquer outro slot Algoz)<br>**Bônus:** Aumenta a duração de efeitos de Sangramento e Envenenamento aplicados no alvo em +1 turno extra . |
+| Faixa de Oração do Asceta | 45 Peças de Prata | VIG 12, FÉ 8 | **Foco:** Regeneração de Postura & Firmeza<br>**Efeito:** +5 Pontos de Postura (PP) | **Conjunto:** Asceta Resiliente (Requer 2 Peças : Cinto + Qualquer outro slot Asceta)<br>**Bônus:** Acelera a taxa de recuperação natural de Postura em +2 PP por turno enquanto o Vigor estiver abaixo da metade. |
+| Bolsa de Poções do Alquimista Tático (Exceção Standalone) | 90 Peças de Prata | INT 8 ou SOR 10 | **Foco:** Consumíveis & Poções Rápidas<br>**Efeito:** Armazena até 4 Poções de Acesso Instantâneo | **Conjunto:** Nenhum (Item Individual Exceção - 1/1)<br>**Bônus:** Consumir qualquer poção/frasco de elixir durante o combate consome apenas uma Ação Bônus (em vez de Ação Principal). |
+| Cinto de Pano e Bolsas do Nômade | 15 Peças de Prata | Nenhum (Atributos 10) | **Foco:** Adaptabilidade Flexível & Inventário<br>**Efeito:** +2 PV, +2 PM & +2 PVig Máximos \| +2 Slots de Carga | **Conjunto:** Nômade Adaptável (Requer 2 Peças : Cinto + Qualquer outro slot Nômade)<br>**Bônus:** Permite escolher 1 entre os 6 Atributos Base ao início de cada dia para receber um bônus de +1 temporário . |

@@ -3,27 +3,31 @@
 > Referência de raridade, aprimoramento de cartas e equipamentos, efeitos limitados e poções.
 
 **Projeto:** DreadBorn  
-**Estado:** versão de playtest 0.1.
 
 ## Navegação
 
+- [Como usar este guia](#como-usar-este-guia)
 - [Princípios de progressão](#principios-de-progressao)
 - [Tabela de raridade e níveis](#tabela-de-raridade-e-niveis)
 - [Aplicação a cartas](#aplicacao-a-cartas)
 - [Aplicação a equipamentos](#aplicacao-a-equipamentos)
 - [Recuperação por equipamento](#recuperacao-por-equipamento)
 - [Poções e consumíveis](#pocoes-e-consumiveis)
-- [Pendências para o playtest](#pendencias-para-o-playtest)
+- [Dúvidas frequentes](../Duvidas/09-Progressao-e-Consumiveis.md)
+
+## Como usar este guia
+
+Consulte este livro quando uma Arte ou equipamento for aprimorado. Raridade e nível são coisas diferentes: a raridade orienta os efeitos possíveis, enquanto o nível mostra o quanto o item avançou. A própria ficha deve indicar quais valores melhoram.
 
 ## Princípios de progressão
 
-Raridade e nível são dimensões diferentes: a raridade representa a qualidade e o orçamento de poder do item; o nível representa quanto ele foi aprimorado. Uma carta ou equipamento pode ter qualquer combinação válida de raridade e nível. A raridade não muda automaticamente quando o nível aumenta.
+Raridade representa a qualidade e o espaço para efeitos especiais; nível representa quanto o item foi aprimorado. Uma carta ou equipamento pode combinar diferentes raridades e níveis. Melhorar o nível não aumenta a raridade automaticamente.
 
 Cartas e equipamentos usam progressões separadas. A raridade tem os mesmos nomes e valores de referência, mas **não** aplica o mesmo bônus numérico aos dois tipos de item: cartas usam o índice próprio abaixo; em equipamentos, a raridade define o espaço para efeitos e o nível aprimora apenas um foco declarado.
 
 ## Tabela de raridade e níveis
 
-| Raridade | `[R]` | Diretriz de potência para equipamentos |
+| Raridade | Valor | Diretriz de potência para equipamentos |
 |---|---:|---|
 | Comum | 0 | Perfil-base; não exige passivo especial. |
 | Incomum | 1 | Pode receber um passivo menor, situacional ou utilitário. |
@@ -32,30 +36,32 @@ Cartas e equipamentos usam progressões separadas. A raridade tem os mesmos nome
 | Lendário | 4 | Pode receber um efeito de assinatura, excepcional e claramente limitado. |
 | Divino | 5 | Efeito extraordinário, único e definido com o Mestre para a campanha. |
 
-Estas são diretrizes de orçamento, não bônus automáticos. Um item de raridade maior não recebe `+[R]` em dano, CA ou recursos máximos. Quando a raridade de um item é elevada, registre uma mudança percebida no item: substituir ou aprimorar seu passivo, ou adicionar um efeito se o orçamento permitir. Efeitos de raridades anteriores não se acumulam automaticamente; o Mestre registra a progressão concedida. Um item que já tenha bons atributos, sinergias ou vários benefícios deve receber passivos mais modestos ou nenhum passivo adicional, podendo expressar o novo grau por uma melhoria do efeito que já possui.
+Estes valores orientam os efeitos possíveis; não são bônus automáticos. Aumentar a raridade não soma esse valor ao dano, à defesa ou aos recursos máximos. Registre a melhoria concedida no item. Efeitos antigos não se acumulam automaticamente; um item que já tenha vários benefícios pode receber uma melhoria mais modesta ou nenhuma nova habilidade.
 
 ### Progressão de nível
 
-O nível `[N]` vai de N1 a N6. A tabela mostra o acréscimo por nível usado pelas fórmulas separadas de cartas e equipamentos.
+O nível vai de N1 a N6. Use o valor desta tabela nos aprimoramentos; não é necessário calcular uma fórmula.
 
-| Nível `[N]` | `piso(N/2)` | Aumento por aprimoramento |
+| Nível | Bônus do nível |
 |---|---:|---:|
-| N1 | 0 | 0 |
-| N2 | 1 | 1 |
-| N3 | 1 | 1 |
-| N4 | 2 | 2 |
-| N5 | 2 | 2 |
-| N6 | 3 | 3 |
+| N1 | 0 |
+| N2 | 1 |
+| N3 | 1 |
+| N4 | 2 |
+| N5 | 2 |
+| N6 | 3 |
 
 N6 é o limite; **N6+** significa que o item chegou ao máximo, não que existam níveis adicionais.
 
-### Índice de aprimoramento de cartas
+### Bônus de aprimoramento de cartas
 
-Para cartas, `[R]` é o valor numérico da raridade. Calcule **`I_carta = [R] + piso(N/2)`** e aplique-o somente aos campos de escalonamento declarados no Compêndio de Cartas.
+Para uma carta, some o valor de sua raridade ao bônus do nível indicado na tabela. Esse total é o bônus de aprimoramento da carta, representado por **I** nas fichas. Aplique-o somente aos campos de escalonamento descritos no Compêndio.
+
+**Exemplo:** uma carta Rara tem valor de raridade 2. No nível N3, o bônus do nível é 1; portanto, o bônus total de aprimoramento é 3.
 
 ## Aplicação a cartas
 
-Siga o escalonamento definido no [Compêndio de Cartas](07-Compendio-de-Cartas-e-Disciplinas.md): cada carta indica quais valores recebem `+I`; cartas ofensivas também podem escalar Custo de Capacidade, custo de ativação e requisito principal conforme a regra padrão do compêndio. Cartas utilitárias não aumentam custos sem justificativa pelo benefício. Efeitos sobre terceiros e números que apenas descrevem áreas ou condições não escalam automaticamente; uma exceção expressa na ficha prevalece.
+Siga apenas o escalonamento indicado na ficha da Arte. Valores sem indicação permanecem iguais; custos, requisitos, efeitos sobre terceiros e números que apenas descrevem áreas ou condições não aumentam automaticamente. Se a carta tiver uma exceção escrita, siga o que ela diz.
 
 A polarização é aplicada ao Custo de Capacidade depois do escalonamento: compatível reduz o total à metade, arredondada para cima; incompatível dobra o total. A polarização não altera o custo de ativação. Consulte o [Compêndio de Cartas](07-Compendio-de-Cartas-e-Disciplinas.md) para o layout e as regras completas.
 
@@ -63,7 +69,7 @@ A polarização é aplicada ao Custo de Capacidade depois do escalonamento: comp
 
 Os perfis do [Catálogo de Equipamentos](04-Catalogo-de-Equipamentos.md) são bases de item, não versões automaticamente melhoradas por raridade. Cada item encontrado ou concedido deve registrar raridade e nível. Na ausência dessas informações, trate-o como **Comum N1**.
 
-Para equipamentos, a raridade define o orçamento e o teto qualitativo do passivo; **não entra como soma numérica**. O nível aprimora um único **Foco de Aprimoramento**. Calcule **`I_equipamento = piso(N/2)`** e some esse valor somente ao foco indicado. Os marcos N2, N4 e N6 aumentam o foco em 1; N3 e N5 consolidam o grau sem outro aumento numérico. Assim, raridade maior pode mudar o tipo ou a relevância do efeito, enquanto os marcos de nível fazem esse efeito crescer gradualmente.
+Para equipamentos, a raridade orienta os efeitos possíveis, mas não é somada aos valores do item. O nível melhora um único **Foco de Aprimoramento**: some a esse foco o bônus do nível indicado na tabela. Assim, o foco aumenta em N2, N4 e N6; N3 e N5 não acrescentam outro ponto.
 
 Não aumente ao mesmo tempo dano, atributo, CA, recurso máximo, quantidade recuperada e frequência. Valores sem escalonamento ficam iguais. Gatilhos, frequência e limites de uso não melhoram automaticamente; para alterá-los, a ficha precisa dizer como. O nível N6 é o limite para equipamentos também.
 
@@ -72,7 +78,7 @@ Sugestão de ficha:
 ```text
 Raridade: Incomum ([R]=1) | Nível: N1
 Passivo: Uma vez por combate, ao acertar um ataque físico básico, recupere 1 PVig.
-Foco de Aprimoramento: PVig recuperado (+I_equipamento).
+Foco de Aprimoramento: PVig recuperado.
 ```
 
 Neste exemplo, o passivo é opcional para a raridade Incomum; em Incomum N1 recupera 1 PVig, em N2–N3 recupera 2, em N4–N5 recupera 3 e em N6 recupera 4. A frequência permanece uma vez por combate em todos os níveis. O exemplo não atribui esse passivo a todos os itens incomuns.
@@ -98,23 +104,16 @@ Não se presume regeneração contínua de PVig ou PM por possuir um equipamento
 
 ## Poções e consumíveis
 
-As quantidades abaixo são uma **proposta inicial de playtest** para dar referências simples e ajustar após algumas sessões:
+Use estas referências para recuperar recursos:
 
-| Consumível | Efeito proposto | Uso |
+| Consumível | Efeito | Uso |
 |---|---|---|
-| Poção de Cura | Recupera `2d4 + 2` PV. | Uma Ação. |
+| Poção de Cura | Role dois dados de quatro lados e some 2; recupere essa quantidade de PV. | Uma Ação. |
 | Tônico de Vigor | Recupera 3 PVig. | Uma Ação. |
 | Elixir de Mana | Recupera 2 PM. | Uma Ação. |
 
 Uma recuperação não pode ultrapassar o máximo do personagem. Um personagem pode usar mais de um consumível no mesmo turno se tiver ações disponíveis para cada uso; cada consumível exige sua própria ação, exceto quando um efeito permitir usá-lo como Ação Bônus. A Bolsa de Poções do Alquimista Tático permite esse uso rápido, mas não cria ações adicionais. Consumíveis são gastos ao usar e podem ser carregados em quantidade limitada pelo inventário, bolsa ou regras da campanha.
 
-Preços, disponibilidade, fabricação e duração de efeitos precisam ser definidos. As regras de descanso estão no [Livro do Jogador](01-Livro-do-Jogador.md); interações entre descanso e efeitos de recuperação devem ser observadas no playtest. Poções não recarregam usos de equipamentos; cada fonte segue seu próprio limite.
+O Mestre define o preço e a disponibilidade dos consumíveis na campanha. Poções não recarregam usos de equipamentos; cada fonte segue seu próprio limite.
 
-## Pendências para o playtest
-
-- Ajustar as quantidades das poções à vida, aos recursos máximos e à duração média dos encontros.
-- Definir preços e disponibilidade quando a conversão de moedas estiver consolidada.
-- Definir materiais, custos e tempo necessários para aprimorar ou mudar a raridade de cartas e equipamentos.
-- Durante o one-shot de playtest, observar se ataques múltiplos, Ações Extras, recuperação limitada e progressão de equipamento mantêm escolhas táticas sem criar ciclos ou remover o custo das decisões.
-
-“Místico” pode ser usado como descrição narrativa de um item, mas não é uma categoria adicional de raridade nesta tabela.
+“Místico” pode ser usado como descrição narrativa de um item, mas não é uma categoria adicional de raridade nesta tabela. Os efeitos e a disponibilidade dos consumíveis dependem da campanha; alinhe-os com o Mestre.
