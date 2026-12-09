@@ -17,11 +17,11 @@ Após a Fratura, cinco reinos fortificados ainda resistem em Dornália. Ao redor
 
 ### Quinto reino: Yharnam
 
-Yharnam é o reino mais poderoso de Dornália. Sua capital homônima domina o comércio de remédios, o conhecimento médico e as rotas de peregrinação. O poder não depende apenas de exércitos: a Igreja da Cura administra hospitais, controla o acesso a tratamentos e orienta a vida pública por meio da religião.
+Yharnam é o reino mais poderoso de Dornália, mas não governa os outros quatro bastiões. Sua vantagem é fazer com que todos precisem de algo que só ela distribui em grande escala: o Licor de Vigília, tratamentos médicos, crédito, escoltas e acesso a estradas relativamente seguras. A Igreja da Cura administra hospitais e postos de tratamento; a Coroa controla as guarnições, os contratos e os armazéns.
 
-A Falsa Fé tem origem e centro de comando em Yharnam. A doutrina oficial ensina que a Fratura foi punição divina e que a névoa purifica os indignos; forças ocultas dentro da Igreja manipulam essa crença para controlar as massas e esconder a verdadeira causa do cataclismo. A Igreja da Cura é sua instituição mais influente: oferece cura e esperança, mas também concentra autoridade, informação e dependência. Sant-Lumina conserva seus monólitos e forças locais, porém já não é o centro da Falsa Fé.
+A doutrina oficial, chamada Falsa Fé por seus críticos, ensina que a Fratura foi uma punição divina e que a névoa purifica os indignos. A Igreja oferece alívio real a doentes e feridos, mas restringe as doses mais eficazes e apaga dos arquivos qualquer indício que ligue seus tratamentos à origem do cataclismo. A influência religiosa nasceu junto à Igreja da Cura em Yharnam; Sant-Lumina preserva seus próprios monólitos, ritos e autoridades.
 
-Yharnam projeta sua influência sobre a maioria das cidades menores. Algumas são administradas por representantes do reino; outras dependem de seus hospitais, rotas, empréstimos ou autoridades religiosas. Esse domínio indireto mantém a aparência de autonomia local enquanto favorece os interesses de Yharnam.
+Yharnam mantém presença direta nas cinco localidades menores de seu território e influência sobre seis outras: administrações locais ainda existem, mas dependem de clínicas, empréstimos, rotas de abastecimento ou guarnições de Yharnam. O reino raramente precisa anexar uma cidade se pode cobrar sua dívida, controlar a ponte, fornecer o remédio ou decidir quem recebe escolta.
 
 ### Os cinco reinos-bastiões
 
@@ -33,7 +33,7 @@ Cada um desses reinos sobreviveu à Fratura por meio de uma defesa, um recurso o
 | Kael-Ghar | Reino vulcânico de mineração, fundição e produção de armas. |
 | Bastião de Sant-Lumina | Fortaleza protegida por monólitos e por uma ordem militar local. |
 | Porto da Névoa Escarlate | Refúgio costeiro que depende do Sal Negro e enfrenta ameaças marítimas. |
-| Yharnam | Reino mais poderoso e bastião fortificado; capital religiosa e médica, sede da Igreja da Cura e da Falsa Fé. |
+| Yharnam | Reino médico e militar; controla o Licor de Vigília, a Igreja da Cura e uma rede de crédito, postos e estradas. |
 
 ### Kael-Morathan
 
@@ -41,7 +41,7 @@ Kael-Morathan é uma zona de ruína cósmica, não um reino.
 
 ### Cidades menores e entrepostos
 
-São 20 localidades além das capitais dos cinco reinos. Yharnam controla 11 delas: as cinco novas cidades do reino e seis centros estratégicos que dependem de sua influência religiosa, médica ou financeira.
+São 20 localidades além das capitais dos cinco reinos. Yharnam administra cinco de suas próprias localidades e exerce controle indireto sobre seis centros estratégicos de outros bastiões.
 
 | Origem histórica | Cidade ou entreposto | Controle atual |
 |---|---|---|
@@ -66,33 +66,139 @@ São 20 localidades além das capitais dos cinco reinos. Yharnam controla 11 del
 | Yharnam | Mirante das Cisternas | Yharnam |
 | Yharnam | Baixa da Cal | Yharnam |
 
+### Comércio, tratados e dependências
+
+Peças de Ferro, Prata e Ouro são reconhecidas nos bastiões, mas nenhum governo consegue impor suas taxas e regras a todo o continente. Comida, sal, remédios e minério valem pelo que conseguem comprar em cada trecho da estrada; preços e taxas locais refletem a segurança da rota. Os contratos são selados com testemunhas, marcas rúnicas ou reféns comerciais. Uma caravana pode levar semanas para atravessar o território entre dois bastiões, e um acordo de escolta vale tanto quanto o pagamento.
+
+| Bastião | O que negocia ou oferece | O que busca e o que teme |
+|---|---|---|
+| Caelum-Vael | Proteção do Coração rúnico, peças de cristal e saber antigo. | Precisa de remédios e reagentes; o tributo de sangue que mantém a barreira alimenta revoltas. |
+| Kael-Ghar | Ferro Rúnico, armas, ferramentas e trabalho de forja. | Precisa de comida, remédios e rotas para exportar; minas e oficinas ameaçam soterrar ou envenenar seus próprios trabalhadores. |
+| Bastião de Sant-Lumina | Abrigo de montanha, vigilância e passagem protegida por monólitos. | Negocia tratamento e suprimentos com Yharnam, mas resiste à sua ingerência religiosa e à inspeção de seus arquivos. |
+| Porto da Névoa Escarlate | Sal Negro, pesca, navegação e acesso a rotas costeiras. | Depende de metal, grãos e escolta terrestre; tenta impedir que Yharnam transforme a distribuição do sal em monopólio. |
+| Yharnam | Licor de Vigília, hospitais, crédito, agentes de rota e guarnições. | Precisa do minério de Kael-Ghar, do sal do Porto, dos reagentes de Caelum-Vael e da legitimidade religiosa que disputa com Sant-Lumina. |
+
+Yharnam domina as cidades menores com postos de passagem, dívidas de abastecimento e contratos de tratamento. A administração local continua visível, mas uma dívida não paga pode custar o acesso ao hospital, ao poço, à ponte ou à escolta. Os demais bastiões fazem acordos por necessidade, criam rotas paralelas e usam seus recursos exclusivos como contrapeso. Todos comerciam; nenhum confia plenamente nos outros.
+
 ## História e segredos do cenário
 
 > **Atenção, Mestre:** esta seção revela informações que talvez os personagens ainda não conheçam.
 
-### Era da Prata
+### Cronologia das eras
 
-Antes da Fratura, os Ancestrais da Runa viviam sob a tutela dos Deuses do Tear. Magia e tecnologia rúnica prosperavam; as cidades eram grandiosas e as doenças eram desconhecidas.
+Os calendários anteriores à Fratura foram perdidos. As datas variam entre os bastiões; a sequência dos acontecimentos é mais confiável do que qualquer contagem de anos.
 
-### A Fratura do Vazio
+#### Era da Prata — o mundo antes da ferida
 
-A Rainha Maelis e os Altos-Feiticeiros abriram um portal em busca de poder e imortalidade. Do outro lado estava Azath-Noth, o Olho do Abismo. A presença da entidade desfez as leis naturais: o céu sangrou, a gravidade se distorceu e os mares se tornaram tóxicos. Os Deuses do Tear enlouqueceram e deram origem às ameaças cósmicas que ainda assolam Dornália.
+Os Ancestrais da Runa construíram cidades ligadas por pontes, canais e linhas rúnicas. O Tear não era uma fonte inesgotável de magia, mas a trama que mantinha matéria, memória e vida em relação estável. Os Deuses do Tear eram entendidos como guardiões dessa ordem; alguns registros sugerem que eram presenças reais, outros, forças naturais às quais os povos deram nomes.
 
-A Igreja da Cura, sediada em Yharnam, ensina que a Fratura foi uma punição divina e que a névoa purifica os indignos. Essa versão esconde a verdadeira causa do cataclismo e serve para manter a população sob controle.
+A abundância, porém, não era igual para todos. As grandes casas guardavam o conhecimento das runas, e os povos fora das cidades centrais pagavam tributos para manter estradas, defesas e experimentos. As doenças eram raras, não inexistentes; o que se chamava de imortalidade era, em grande parte, uma promessa política sustentada por medicina avançada.
 
-### A Era das Estelas
+#### Era das Coroas — a última era antes da Fratura
 
-Dornália está devastada. Poucos reinos e comunidades fortificadas resistem entre as ruínas. Os personagens são Tecelões de Runa — também chamados Deserdados — capazes de usar Estelas de Runa sem enlouquecer imediatamente. Eles partem em busca de respostas, sobrevivência ou poder.
+Quando os antigos pactos começaram a falhar e as doenças voltaram a aparecer, os reinos passaram a disputar as Estelas e os conhecimentos capazes de alterar a trama do mundo. A Rainha Maelis reuniu os Altos-Feiticeiros para encontrar uma fonte de poder que pudesse preservar sua dinastia e acabar com a decadência. Em segredo, agentes de Yharnam forneceram mapas, traduções e um método para atravessar o Véu do Tear.
+
+A conspiração nasceu no **Sínodo da Primeira Cura**, uma sociedade de médicos, estudiosos e autoridades de Yharnam. Seu objetivo declarado era encontrar uma cura para a deterioração que atingia a população; seus membros também queriam uma fonte de poder que desse ao reino vantagem sobre as outras coroas. A figura que conduziu a operação foi **Ysara Venn**, então Primeira Médica de Yharnam. Ela convenceu Maelis de que o ritual abriria uma passagem controlada e escondeu que o método havia sido testado em seres vivos.
+
+Maelis não foi inocente: conhecia os riscos e autorizou o ritual em busca de poder e vida prolongada. Mas foi Ysara e o Sínodo que escolheram o local, falsificaram os cálculos e transformaram a experiência em uma brecha. Na noite que os registros chamam de **Rasgo do Primeiro Fio**, os Altos-Feiticeiros atravessaram o Véu e alcançaram a presença que viria a ser conhecida como Azath-Noth, o Olho do Abismo.
+
+#### A Fratura do Vazio — o acontecimento que encerrou a Era das Coroas
+
+O Véu não era uma parede entre dois lugares: mantinha separada a realidade de Dornália da vastidão que existe além da trama do Tear. Quando foi perfurado, a presença do outro lado não precisou conquistar o continente. A própria realidade começou a falhar ao redor da ferida. Distâncias se dobraram, a gravidade perdeu direção, o céu e os mares mudaram de natureza e linhas rúnicas passaram a conduzir uma força que não podiam conter.
+
+Os Deuses do Tear enlouqueceram, foram feridos ou se afastaram da trama; ninguém sabe qual dessas versões é verdadeira para todos eles. Cidades inteiras desapareceram. A névoa e os miasmas espalharam fragmentos da Fratura por água, solo, plantas e criaturas. O Sínodo retirou seus agentes e documentos enquanto Maelis e os sobreviventes do ritual foram apresentados como únicos culpados.
+
+#### Era das Cinzas — as gerações depois da Fratura
+
+Nos primeiros anos, não existiam países seguros: havia grupos que se deslocavam, muralhas improvisadas e territórios que mudavam de um dia para o outro. Sobreviventes descobriram que a corrupção se concentrava em zonas onde o Tear estava mais ferido. Também aprenderam, à custa de perdas, a extrair Ferro Rúnico de veios expostos e a usar Sal Negro para marcar perímetros que algumas criaturas corrompidas tinham dificuldade de atravessar.
+
+As comunidades que sobreviveram reuniram-se em torno de defesas e recursos diferentes. Assim se firmaram os cinco bastiões. O Coração rúnico de Caelum-Vael exige sacrifício; os fornos de Kael-Ghar aproveitam o calor do vulcão; os monólitos de Sant-Lumina afastam algumas ameaças; o Porto fortificou suas salinas; Yharnam construiu postos, hospitais e uma rede de abastecimento. As cidades menores nasceram como postos de passagem, refúgios, minas e campos de cultivo. As atuais fronteiras e dependências foram moldadas nessas negociações, não por uma paz duradoura.
+
+#### Era das Estelas — o presente
+
+Estelas de Runa são fragmentos estáveis da trama que restaram nas ruínas. Elas permitem canalizar Artes do Tear, mas não são inofensivas: quem as usa sem preparo pode sofrer dano, perder o controle ou ser atraído pela corrupção. Os Tecelões de Runa — também chamados Deserdados — possuem uma rara ressonância que lhes permite conduzir uma Estela sem absorver toda a força de uma vez. O Arnês Rúnico regula essa ligação e oferece um caminho de retorno à própria identidade; disciplina e treino continuam necessários. Essa capacidade os torna valiosos para explorar zonas contaminadas, mas **não os torna imunes** ao Vazio.
+
+A Era das Estelas começou quando os primeiros sobreviventes aprenderam a transportar e usar Estelas sem morrer imediatamente. Os cinco bastiões ainda resistem, mas as rotas estão piorando, as provisões são escassas e os acordos se desfazem sob pressão. A campanha pode começar em qualquer abrigo ou comunidade: rumores sobre Yharnam e uma travessia entre cidades são possibilidades, não uma obrigação de visitar sua capital.
+
+### A Guerra das Três Âncoras
+
+Na Era das Cinzas, a Fratura se alargou por um breve período. Azath-Noth não atravessou por completo, mas projetou uma presença parcial em Dornália e enviou criaturas para abrir caminho. A guerra que se seguiu ficou conhecida como **Guerra das Três Âncoras**. Pela primeira vez, forças dos cinco bastiões lutaram lado a lado: não por confiança, mas porque a queda de um deles abriria uma passagem para todos.
+
+Os defensores expulsaram a presença parcial no **Campo da Última Costura**, mas não conseguiram ferir a entidade do outro lado. Para estreitar a Fratura, três antigos mecanismos foram ligados como âncoras:
+
+1. **Poço do Primeiro Fio**, sob Yharnam, conduz a tensão da trama para longe da brecha. A água alterada do Poço é a origem do Licor de Vigília.
+2. **Coração de Caelum**, em Caelum-Vael, mantém uma barreira e ajuda a estabilizar a âncora. O tributo de sangue alimenta o Coração, embora os governantes escondam que ele também participa do selo continental.
+3. **Nó do Zênite**, dentro da fortaleza aérea chamada **Vigília Suspensa**, mantém a terceira âncora alinhada acima das terras feridas.
+
+Enquanto as três permanecerem ligadas, Azath-Noth não pode atravessar em sua totalidade. Pode, porém, tocar a ferida, enviar criaturas e tentar contaminar ou desalinhar uma âncora. A queda de uma não libertaria imediatamente a entidade, mas permitiria uma nova manifestação parcial; se as três falharem, o Véu poderá se abrir por completo.
+
+As âncoras foram gravadas com fragmentos de Ferro Rúnico e com as lembranças de quem as ativou. Essas memórias não são combustível comum: preservam o padrão exato que mantém cada âncora alinhada. Apagar, alterar ou retirar lembranças importantes enfraquece essa orientação. A mentira oficial de Yharnam sobre a Fratura, portanto, não é apenas controle político: ela também oculta a participação do Sínodo e ameaça o conhecimento necessário para preservar o selo.
+
+### Fortalezas do céu e naves que descem
+
+As **Coroas Altas** eram fortalezas-observatório construídas no fim da Era da Prata e ampliadas na Era das Coroas. Elas voavam por meio de redes rúnicas de sustentação, não por motores comuns. Eram raras, difíceis de manter e dependiam de equipes especializadas. Depois da Fratura, algumas caíram, outras desapareceram na névoa e poucas permaneceram no ar.
+
+| Fortaleza | O que se sabe | Estado atual |
+|---|---|---|
+| **Vigília Suspensa** | Fortaleza defensiva convertida no último posto de observação da guerra; guarda o Nó do Zênite. | Ainda flutua acima das terras fraturadas. Seus sinais são intermitentes e não se sabe quem comanda a guarnição. |
+| **Jardins de Alva** | Estufas e arquivos botânicos suspensos, usados para preservar espécies e registros de antes da Fratura. | Deriva entre nuvens e pode desaparecer por meses. Relatos dizem que algumas plantas continuam crescendo sem solo. |
+| **Baluarte das Nove Velas** | Fortaleza de transporte e defesa, perdida durante a retirada da Guerra das Três Âncoras. | Caiu sobre uma região montanhosa; destroços e câmaras seladas atraem saqueadores, expedições de Yharnam e criaturas. |
+
+As pequenas embarcações que descem das Coroas Altas são chamadas **Rasantes**. Algumas são pilotadas; outras parecem seguir rotas antigas sem responder a sinais. Elas buscam dois tipos de vestígio: matéria que ainda carrega o padrão das âncoras — Estelas, Ferro Rúnico e peças de máquinas antigas — e **memórias de limiar**, lembranças de pessoas que viram a Fratura, a guerra ou uma criatura atravessar. Um Rasante pode recolher destroços, negociar com uma comunidade ou levar à força alguém que acredita guardar uma lembrança rara.
+
+Os motivos não são claros. Uma tripulação pode tentar reparar o selo; outra pode querer mapear seus pontos fracos para vendê-los a Yharnam; uma nave sem tripulação pode estar cumprindo uma ordem antiga que já não distingue aliado de inimigo. Os relatos de pessoas que voltaram sem lembranças alimentam o medo de que algumas naves estejam coletando testemunhos para a própria entidade.
+
+### Lugares das eras e da guerra
+
+Os lugares abaixo não fazem parte das 20 cidades e entrepostos atuais. São ruínas, povoados sazonais e marcos históricos que podem ser visitados ou investigados.
+
+| Localidade | Era e importância | O que restou |
+|---|---|---|
+| **Observatório do Primeiro Fio** | Era das Coroas; local onde Ysara Venn convenceu Maelis a realizar o ritual que rompeu o Véu. | Foi soterrado e selado sob instalações da Igreja da Cura. Mapas antigos ligam suas fundações ao Poço de Yharnam. |
+| **Vau das Sete Lanternas** | Era das Cinzas; passagem de refugiados e mensageiros entre os primeiros redutos. | Um acampamento sazonal ocupa a margem quando a água baixa; lanternas acesas sem combustível são atribuídas a um Eco de Raiz. |
+| **Campo da Última Costura** | Era das Cinzas; campo onde a presença parcial foi expulsa e as âncoras entraram em funcionamento. | Solo vitrificado, lâminas de Ferro Rúnico e fissuras que respondem a nomes pronunciados em voz alta. |
+| **Bosque dos Nomes Guardados** | Local de pactos comunitários, onde sobreviventes registraram os mortos e as memórias usadas para orientar as âncoras. | Alguns Ecos de Raiz protegem os marcos; outros repetem lembranças incompletas e podem atrair criaturas. |
+| **Escarpa das Nove Velas** | Era das Cinzas; rota de queda do Baluarte das Nove Velas. | Acampamentos de saqueadores disputam peças da fortaleza. Há galerias que ainda mantêm gravidade irregular. |
+| **Ninho de Cinza Alta** | Antigo posto de observação sob a rota da Vigília Suspensa. | Um pequeno povoado sobrevive em cavernas, trocando sinais com as naves e escondendo pessoas procuradas por Yharnam. |
+
+### Nomes lembrados e destinos incertos
+
+Os relatos variam entre os bastiões. Os nomes abaixo aparecem em inscrições, canções de marcha e registros censurados; suas versões oficiais não são sempre confiáveis.
+
+| Pessoa | Papel na história | O que se sabe no presente |
+|---|---|---|
+| **Ysara Venn** | Primeira Médica de Yharnam e arquiteta da conspiração que levou Maelis ao ritual. | Foi apagada dos registros públicos. O Sínodo diz que morreu antes da Fratura; um caderno lacrado no Observatório sugere que ela fugiu com mapas das âncoras. |
+| **Rainha Maelis** | Autorizou o ritual e reuniu os Altos-Feiticeiros, sabendo que havia riscos. | Yharnam a declara morta e única culpada. Nenhum corpo foi encontrado; relatos sobre uma figura coroada nas ruínas são tratados como superstição. |
+| **Rovan Sile** | Tecelão que coordenou a aliança dos cinco bastiões durante a guerra e alinhou as três âncoras. | Desapareceu no instante em que o Nó do Zênite foi ativado. Seu nome foi removido de algumas crônicas, mas permanece gravado em Ferro Rúnico no Campo da Última Costura. |
+| **Davra Korr** | Mestra ferreira de Kael-Ghar; desenvolveu as primeiras lâminas capazes de cortar a ligação entre uma criatura e sua âncora. | Morreu defendendo a evacuação do Baluarte das Nove Velas. Seu martelo está guardado por uma guilda de forjadores, que nega conhecer as inscrições no cabo. |
+| **Ilyen Marr** | Navegadora do Porto; guiou a frota de superfície até as fortalezas suspensas e transportou Sal Negro para a guerra. | Voltou sem parte de suas lembranças e morreu anos depois. Seus mapas costeiros ainda orientam caravanas e podem indicar onde caiu uma nave. |
+| **Teren Vael** | Guardião dos monólitos de Sant-Lumina; reuniu comunidades para proteger o Bosque dos Nomes Guardados. | Desapareceu no bosque após a guerra. Seus sucessores sustentam que os Ecos de Raiz ainda respondem ao seu chamado. |
+
+### A corrupção, as criaturas e os Ecos de Raiz
+
+A corrupção não é uma doença única nem uma espécie. Ela surge quando a Fratura reescreve a relação de um ser com o próprio corpo e com a trama do Tear. Um animal pode adoecer e morrer; outro pode continuar vivo, mas deformado por uma presença que não lhe pertence. Plantas, águas e lugares também podem ser alterados. Algumas criaturas são apenas predadores adaptados à ruína; outras guardam uma **âncora**, um fragmento que as mantém ligadas à ferida do Tear e permite que se recomponham.
+
+Quando uma âncora é quebrada, a criatura pode morrer de verdade. O Ferro Rúnico interfere na ligação entre essa âncora e a trama, tornando-se especialmente eficaz contra seres sustentados pela corrupção. Nem toda ameaça exige Ferro Rúnico: uma criatura viva, sem âncora ou regeneração sobrenatural, ainda pode ser morta por armas comuns. O Sal Negro não é veneno universal nem substitui uma arma; espalhado em linhas, misturado a barreiras ou usado em certos ritos, ele abafa a influência da Fratura, dificulta a aproximação de algumas criaturas e reduz a propagação em áreas pequenas. É corrosivo e perigoso também para quem o manipula.
+
+Há lugares onde a memória dos mortos e a vida da região parecem permanecer entrelaçadas. Os habitantes chamam esses vestígios de **Ecos de Raiz**: presenças que se manifestam em bosques antigos, nascentes ou ruínas habitadas por muitas gerações. Alguns oferecem orientação ou protegem um território; outros são lembranças confusas, hostis ou já contaminadas. Não são deuses, nem todos os povos acreditam que sejam espíritos. Pactos, oferendas e promessas feitos a esses lugares são tradições locais, não uma garantia de poder. A Fratura pode distorcer um Eco, transformar proteção em obsessão ou prender uma comunidade ao passado.
+
+### O poder de Yharnam e o preço da cura
+
+Sob Yharnam existe o **Poço do Primeiro Fio**, uma fonte que já era usada pelos antigos para estudar a trama. A Fratura alterou suas águas. O Sínodo aprendeu a filtrar parte dessa influência e a produzir o **Licor de Vigília**, um tratamento que reduz febres, retarda certas infecções e ajuda a estabilizar feridos. Não recompõe membros nem cura a corrupção por completo. Lotes adulterados ou doses repetidas podem causar dependência, lapsos de memória e uma sensibilidade crescente às zonas da Fratura.
+
+A Igreja da Cura controla os laboratórios, os registros e a distribuição do Licor. Sua ajuda salva vidas, o que torna a dependência dos outros bastiões real — e a recusa da Igreja politicamente custosa. Yharnam mantém o monopólio escondendo a verdadeira origem do tratamento, impondo dívidas e condicionando as doses a juramentos, taxas ou concessões de rota. Parte dos médicos acredita sinceramente que limitar o Licor evita uma calamidade; outra parte sabe que a dependência é útil para a Coroa.
+
+O segredo mais profundo é que a fonte e o tratamento não são uma cura independente da Fratura: são uma forma controlada de usar a mesma ferida que corrompe o mundo. O Sínodo da Primeira Cura, rebatizado e integrado à Igreja, preservou a conspiração e apagou Ysara Venn dos registros públicos. Alguns membros querem manter o monopólio; outros procuram reparar o Tear; outros consideram a corrupção um preço aceitável pela sobrevivência. Yharnam pode ser inimigo, aliado temporário ou ambos — seus agentes dispõem de soldados, informações, acesso aos remédios e de Tecelões que foram treinados para canalizar Estelas a serviço do reino.
 
 ### Os cinco bastiões
 
 | Reino | Como resiste | Conflito ou custo |
 |---|---|---|
 | Caelum-Vael | O Coração do Tear projeta uma barreira contra a névoa e as abominações. | A barreira precisa ser alimentada semanalmente com sangue de nobres e prisioneiros. |
-| Kael-Ghar | O calor e os vapores de um vulcão ativo afastam o miasma e os vetores de praga. | As minas de ferro rúnico dependem de trabalho brutal e expõem a população a gases tóxicos. |
-| Bastião de Sant-Lumina | Monólitos de luz protegem a fortaleza de criaturas mutantes e infecções. | A ordem militar e a influência da Igreja reprimem mutações, magia não autorizada e questionamentos religiosos. |
-| Porto da Névoa Escarlate | O Sal Negro protege o refúgio costeiro de abominações terrestres. | Pirataria, contrabando e criaturas do fundo do mar ameaçam a cidade. |
-| Yharnam | Muralhas, postos de controle, patrulhas e hospitais mantêm a capital funcionando. | A Igreja controla remédios e tratamentos, enquanto a Inquisição protege a versão oficial da história. |
+| Kael-Ghar | O calor e os vapores de um vulcão ativo afastam parte do miasma; suas forjas trabalham o Ferro Rúnico. | As minas dependem de trabalho brutal e expõem a população a gases tóxicos. |
+| Bastião de Sant-Lumina | Monólitos de luz enfraquecem algumas manifestações e ajudam a manter rotas de vigília. | A ordem militar reprime mutações e magia não autorizada; a influência de Yharnam disputa sua autoridade religiosa. |
+| Porto da Névoa Escarlate | Sal Negro, faróis e embarcações protegem rotas costeiras e dificultam a aproximação de algumas criaturas. | Pirataria, contrabando e ameaças marítimas tornam o sal e o transporte alvos de disputa. |
+| Yharnam | Muralhas, guarnições, hospitais e o Licor de Vigília mantêm a capital e sua rede de aliados. | A Igreja controla o tratamento, enquanto a Inquisição protege a versão oficial e esconde a origem do Licor. |
 
 ### Facções
 
@@ -103,6 +209,7 @@ Dornália está devastada. Poucos reinos e comunidades fortificadas resistem ent
 | Liga dos Mercadores de Ferro | Controlar a forja, o comércio de armas e os materiais de melhoria. |
 | Irmandade da Estela Negra | Buscar os segredos do Vazio e despertar os Horrores Cósmicos. |
 | Ordem dos Tecelões de Runa | Reunir exploradores e Deserdados para buscar Estelas nas ruínas. |
+| Sínodo da Primeira Cura | Sociedade secreta de Yharnam que provocou a abertura do Véu e esconde a origem do Licor de Vigília; seus membros atuais discordam sobre o que fazer com a fonte. |
 
 As “cartas” são apenas um formato de consulta das regras. Dentro da história, os personagens canalizam Artes do Tear por meio do Arnês Rúnico e das Estelas de Runa.
 

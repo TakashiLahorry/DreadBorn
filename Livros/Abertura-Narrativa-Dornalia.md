@@ -10,11 +10,13 @@ O mestre pode ler esta abertura ao grupo antes da primeira cena. Ela apresenta o
 
 Dornália já foi um mundo inteiro.
 
-Contam que, na Era da Prata, torres de cristal tocavam as nuvens e as runas mantinham o Tear da realidade em equilíbrio. Então, no alto do mundo, alguém quis alcançar o que existia além do céu. Ninguém concorda sobre o que aconteceu em seguida. A versão ensinada nos templos fala de uma punição divina. As ruínas não contam história alguma. Apenas permanecem.
+Contam que, na Era da Prata, torres de cristal tocavam as nuvens e as runas mantinham o Tear da realidade em equilíbrio. Depois vieram as disputas da Era das Coroas: reinos procurando remédios, poder e maneiras de preservar o que restava de seus antigos pactos. Então o Véu do Tear se abriu. Ninguém concorda sobre quem o rompeu ou o que havia do outro lado. A versão ensinada nos templos fala de uma punição divina. As ruínas não contam história alguma. Apenas permanecem.
 
-O céu se abriu. A gravidade perdeu o rumo, mares se tornaram veneno e cidades desapareceram sob a Fratura do Vazio. Os deuses enlouqueceram — ou foram silenciados. Onde antes havia caminhos, restaram cinza, névoa tóxica e criaturas que não deveriam existir.
+O céu se abriu. A gravidade perdeu o rumo, mares se tornaram veneno e cidades desapareceram sob a Fratura do Vazio. Os deuses enlouqueceram — ou foram silenciados. Durante a Era das Cinzas, os sobreviventes ergueram muralhas e aprenderam a temer a névoa, a ruína e as criaturas que mudavam junto com o mundo. Agora, na Era das Estelas, fragmentos do Tear voltaram a responder a algumas pessoas.
 
-Ainda assim, Dornália não caiu por completo. Cinco bastiões resistem, cada qual sustentado por uma promessa e por um preço. O coração rúnico de Caelum-Vael exige sangue. As forjas de Kael-Ghar queimam sem descanso. Os monólitos de Sant-Lumina protegem e vigiam. No Porto da Névoa Escarlate, o mar guarda seus próprios monstros. E, em Yharnam, a Igreja da Cura oferece remédios, abrigo e respostas — desde que ninguém faça perguntas demais.
+Ainda assim, Dornália não caiu por completo. Cinco bastiões resistem, cada qual sustentado por uma promessa e por um preço. O coração rúnico de Caelum-Vael exige sangue. As forjas de Kael-Ghar queimam sem descanso. Os monólitos de Sant-Lumina protegem e vigiam. No Porto da Névoa Escarlate, o Sal Negro e os faróis ajudam a manter certas ameaças longe. E, em Yharnam, a Igreja da Cura oferece tratamento, abrigo e respostas — mas remédios, dívidas e proteção também podem ser instrumentos de poder.
+
+Contam também que, depois da Fratura, os bastiões lutaram juntos numa guerra que poucos sabem descrever. Uma coisa tentou atravessar o Véu; três âncoras a mantiveram do outro lado. No alto, fortalezas antigas ainda cruzam o céu. Às vezes, pequenas naves descem delas, recolhem fragmentos ou procuram pessoas que se lembram de coisas que todos os outros esqueceram.
 
 Entre esses refúgios estendem-se estradas partidas e terras onde a esperança precisa ser carregada à mão. Nas ruínas, fragmentos do Tear ainda pulsam: as Estelas de Runa. Poucos conseguem tocá-las sem perder a razão. Vocês estão entre esses poucos. Tecelões de Runa, deserdados, sobreviventes — qualquer nome serve, se ainda puderem escolher o próprio caminho.
 

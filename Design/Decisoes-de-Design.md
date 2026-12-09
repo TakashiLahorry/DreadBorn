@@ -7,12 +7,14 @@
 - Atributos: FOR, DES, VIG, INT, FÉ, SOR. PER não é atributo; é uma abreviação interna para Parry, Esquiva e Rolamento.
 - Atributos usam escala 3–20. A criação usa seis rolagens de 3d6; arquétipos indicam prioridades.
 - Modificador: `piso((atributo - 10) / 2)`, de -4 a +5. Teste de perícia: `1d20 + modificador + nível da perícia` contra a CD.
-- Ataques físicos usam FOR corpo a corpo e DES à distância, inclusive arremessos. Ataques mágicos básicos usam INT ou FÉ. Ataques não usam nível de perícia; dano não recebe bônus de atributo ou perícia.
+- Ataques físicos usam FOR corpo a corpo e DES à distância, inclusive arremessos. Cada personagem escolhe INT ou FÉ como atributo-chave de conjuração; ataques mágicos básicos e CD usam esse atributo. Ataques não usam nível de perícia; dano não recebe bônus de atributo ou perícia.
 - Perícias vão de 0 a 10. Na criação, o grupo distribui 24 pontos e não pode elevar uma perícia acima de 4.
+- Valores iniciais: PV `30 + (2 × valor de VIG)`; PP `10 + modificador de VIG`; PVig `8 + modificador de VIG`; PM `6 + (2 × modificador do atributo-chave de conjuração)`, mínimo 4; CA sem armadura `10 + modificador de DES`, mínimo 8; CD de Conjuração `12 + modificador do atributo-chave de conjuração`.
 
 ## Combate e habilidades
 
 - Cada personagem tem uma Ação e uma Ação Bônus no próprio turno, além de uma Reação por rodada. A Reação se renova no início do próximo turno do personagem.
+- Uma defesa ou habilidade com gatilho de Reação pode ser usada antes de aplicar os efeitos do ataque; a Reação é consumida mesmo se o teste falhar. Parry bem-sucedido anula o dano do ataque aos PV e PP e efeitos que dependam diretamente do acerto; não drena PP do agressor por padrão. Ripostas e bloqueios só drenam PP quando uma regra específica conceder esse efeito. Ter uma Reação disponível não concede uma manobra que o personagem não tenha.
 - A Ação Bônus não concede um ataque básico extra; uma habilidade ou Arte precisa dizer expressamente que permite um ataque adicional.
 - Ação Extra só é concedida por efeito expresso, no máximo uma vez por turno; ela não renova a Ação Bônus nem a Reação.
 - Habilidades passivas acontecem quando sua condição é cumprida; não exigem ação nem teste para ativar. Habilidades ativas indicam sua ação e custos. Testes são usados quando o efeito pede uma rolagem ou quando o resultado é incerto.
@@ -41,7 +43,8 @@
 - Polarização compatível reduz o Custo de Capacidade à metade, arredondada para cima; incompatível dobra esse custo. O custo de ativação não muda.
 - O personagem começa com um espaço passivo para uma Arte Passiva. Esse espaço não interfere nas habilidades do arquétipo.
 - No início de cada turno, o personagem recupera 2 PVig, até o máximo. PM não se recupera automaticamente durante o combate.
-- Ataque físico básico não custa PVig. Ataque mágico básico custa 1 PM, tem alcance de 9 m e causa 1d6. Dano de carta substitui o dado-base da arma; não se somam os dois.
+- Ataque mágico básico usa o atributo-chave de conjuração escolhido pelo personagem, custa 1 PM, tem alcance de 9 m e causa 1d6. Dano de carta substitui o dado-base da arma; não se somam os dois.
+- Ataque físico básico não custa PVig; se acertar, causa 1 PP, salvo se a arma indicar outro Impacto de Postura. Ataques desarmados causam 1 PP. Ataques mágicos básicos e Artes só causam perda de PP quando seu efeito indicar. Ataques não recebem bônus de atributo ou perícia no dano.
 - Descanso curto de 10 minutos em local seguro recupera PVig e PP. Descanso longo de 8 horas recupera PV, PVig, PM e PP.
 - Conversão monetária: 10 Peças de Ferro = 1 Peça de Prata; 10 Peças de Prata = 1 Peça de Ouro.
 
@@ -64,6 +67,11 @@ Este material é interno. Os livros publicados explicam as regras e o cenário s
 - **Dornália** é o nome canônico do continente. Os cinco reinos são Caelum-Vael, Kael-Ghar, Bastião de Sant-Lumina, Porto da Névoa Escarlate e Yharnam.
 - Os cinco reinos são bastiões fortificados que resistiram à Fratura. Yharnam é o reino mais poderoso.
 - Existem 20 cidades menores e entrepostos. Yharnam controla 11, diretamente ou por influência religiosa, médica, financeira e política.
+- Cronologia: Era da Prata, Era das Coroas, Fratura do Vazio, Era das Cinzas e atual Era das Estelas. A conspiração do Sínodo da Primeira Cura, liderado por Ysara Venn, manipulou a Rainha Maelis para abrir o Véu; Maelis autorizou o ritual e não é inocente.
+- Yharnam mantém poder através do monopólio do Licor de Vigília, produzido a partir do Poço do Primeiro Fio, além de crédito, hospitais, rotas e guarnições. A origem do Licor está ligada à Fratura.
+- Ferro Rúnico pode romper a âncora que sustenta certas criaturas corrompidas; Sal Negro contém ou afasta algumas manifestações, mas não é uma arma universal. Ecos de Raiz são memórias locais interpretadas como presenças espirituais; sua natureza não é consenso.
+- Na Era das Cinzas, a Guerra das Três Âncoras conteve uma manifestação parcial de Azath-Noth. Poço do Primeiro Fio, Coração de Caelum e Nó do Zênite na Vigília Suspensa mantêm a entidade além do Véu; falha de uma permite nova manifestação, falha das três pode abrir passagem completa. As âncoras retêm memórias dos que as ativaram.
+- As Coroas Altas são fortalezas-observatório rúnicas. Vigília Suspensa ainda guarda o Nó do Zênite; os Rasantes recolhem fragmentos e memórias de limiar, mas seus operadores e objetivos variam. Locais históricos — Campo da Última Costura, Observatório do Primeiro Fio, Vau das Sete Lanternas, Bosque dos Nomes Guardados, Escarpa das Nove Velas e Ninho de Cinza Alta — não alteram a contagem das 20 localidades atuais.
 - Kael-Morathan é uma zona de ruína cósmica, não um reino.
 
 ### Catálogo de Equipamentos

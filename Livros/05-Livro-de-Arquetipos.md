@@ -61,7 +61,7 @@ O pilar inabalável da linha de frente. Especialista em armaduras pesadas, escud
 5. Maestria do Arquétipo (5 Estágios) :
 - Estágio I (Iniciado) : Postura de Ferro — +2 PP máximo base.
 - Estágio II (Experiente) : Expansão Marcial — Desbloqueia +1 Slot Marcial no Arnês Rúnico.
-- Estágio III (Especialista) : Contra-Golpe de Impacto — Ao realizar um Parry bem-sucedido, drena -3 PP adicionais do agressor.
+- Estágio III (Especialista) : Contra-Golpe de Impacto — Ao realizar um Parry bem-sucedido, drena 3 PP do agressor.
 - Estágio IV (Veterano) : Casca Blindada — Ignora a primeira Ruptura de Postura sofrida em cada combate.
 - Estágio V (Magistral) : Muralha de Dornália — Uma vez por combate, projeta uma aura de 3m por 2 rodadas. Aliados na área reduzem em 2 o dano recebido.
 

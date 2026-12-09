@@ -85,10 +85,8 @@ Abra o HTML no navegador e use **Imprimir → Salvar como PDF**. Troque o arquiv
 
 ### Material de apoio
 
-- [Conheça DreadBorn](Outros/Conheca-DreadBorn.md) — apresentação do cenário e do sistema para novos jogadores e quem já joga D&D.
 - [Abertura Narrativa de Dornália](Livros/Abertura-Narrativa-Dornalia.md) — texto opcional para o mestre ler ao grupo no início de uma campanha.
-- [Prompt para o Mapa de Dornália](Outros/Mapa-de-Dornalia-Prompt.md) — briefing de geração em alta resolução, com elementos canônicos e nota sobre geografia ainda não definida.
-- [Prompts de arte das cidades](Prompts/Cidades/README.md) — descrições, dados sugeridos e prompts visuais para as cinco capitais.
+- [Registros de sessões](Sessoes/README.md) — resumos do que aconteceu na mesa e notas para continuidade da campanha.
 
 Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os livros em Markdown para a compilação organizada de DB26.
 
@@ -99,7 +97,7 @@ Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os li
 | [`Livros/`](Livros/) | Livros de regras e cenário em Markdown; fonte principal para consulta da edição compilada. |
 | [`Design/`](Design/) | Referência técnica interna para manter regras consistentes; não é material do Livro do Jogador. |
 | [`Duvidas/`](Duvidas/) | Respostas rápidas organizadas por livro. |
-| [`Outros/`](Outros/) | Materiais de apresentação e apoio para o cenário. |
+| [`Sessoes/`](Sessoes/) | Registros de jogo e notas de continuidade para apoiar as próximas sessões. |
 | [`Rascunhos/`](Rascunhos/) | PDFs originais usados como materiais de referência. |
 | [`Images/`](Images/) | Logotipos e emblemas do projeto. |
 | [`Cartas/`](Cartas/) | Arquivo RAR de backup das artes anteriores. As cartas vigentes estão centralizadas no [Compêndio de Cartas e Disciplinas](Livros/07-Compendio-de-Cartas-e-Disciplinas.md). |

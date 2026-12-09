@@ -18,6 +18,10 @@ Não. A raridade orienta os efeitos especiais que o item pode ter; ela não conc
 
 Só quando a ação ou Arte disser que usa as duas. Em um ataque básico, escolha uma arma.
 
+### Como calculo o Impacto de Postura de uma arma?
+
+Um ataque físico básico causa 1 PP se a arma não indicar outro valor. Se o item indicar Impacto de Postura, use esse valor no lugar do padrão; armaduras e escudos só afetam a postura quando o efeito os disser explicitamente.
+
 ### Onde encontro arcos e bestas?
 
 Na seção **Armas Primárias**, espaço 5. Arcos e bestas estão agrupados em **Armas de projétil**.

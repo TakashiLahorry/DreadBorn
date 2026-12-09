@@ -10,11 +10,13 @@
 - [Criação de personagem](#criacao-de-personagem)
 - [Antecedentes e kits iniciais](10-Livro-de-Antecedentes.md)
 - [Recursos da ficha](#recursos-da-ficha)
+- [Valores essenciais](#calculo-dos-valores-essenciais)
 - [Atributos e perícias](#atributos-e-pericias)
 - [Perícias por atributo](#pericias-por-atributo)
 - [Testes, ataques e dano](#testes-ataques-e-dano)
 - [Aprimoramento](#aprimoramento-de-atributos-e-pericias)
-- [Combate e recursos](#ataques-basicos-e-recuperacao-de-recursos)
+- [Como Jogar: Combate](#como-jogar-combate)
+- [Ataques básicos e recuperação de recursos](#ataques-basicos-e-recuperacao-de-recursos)
 - [Quando seus PV chegam a zero](#quando-seus-pv-chegam-a-zero)
 - [Descanso e moedas](#descanso-e-moedas)
 - [Dúvidas frequentes](../Duvidas/01-Livro-do-Jogador.md)
@@ -43,7 +45,7 @@ Crie o personagem nesta ordem. Se esta for sua primeira partida, faça isso junt
 4. **Distribua as perícias:** escolha entre sortear os pontos na tabela ou distribuí-los livremente. Acrescente o +1 do antecedente antes de distribuir os 24 pontos. Nenhuma perícia pode passar de 4 na criação.
 5. **Receba 40 Pontos de Treinamento (PT):** use-os para melhorar perícias e aprender Artes do Tear. Na criação, você pode aprender até duas Artes Comuns, por 20 PT cada; o Mestre pode considerar sua origem e seu treinamento como fonte e preparo para essas escolhas. Artes de raridade maior exigem descoberta na narrativa. PT não gastos ficam guardados.
 6. **Escolha suas Artes do Tear e equipamento:** respeite requisitos, capacidade e recursos. O kit do antecedente já faz parte do seu equipamento inicial.
-7. **Registre os recursos e detalhes narrativos:** PV, PP, PVig, PM, inventário, motivação e vínculos.
+7. **Calcule e registre seus valores essenciais:** PV, CA, CD de Conjuração, PP, PVig e PM. Anote também inventário, motivação e vínculos.
 
 ### Métodos de criação
 
@@ -76,6 +78,23 @@ Os 24 pontos de criação e o bônus do antecedente vão para perícias. Os 40 P
 - **PVig (Pontos de Vigor):** energia usada por Artes e manobras defensivas. Você recupera 2 no início do seu turno, até o máximo.
 - **PM (Pontos de Mana):** energia usada por ataques mágicos e algumas Artes. Não se recupera automaticamente durante o combate.
 - **PP (Pontos de Postura):** seu equilíbrio e sua guarda. Se chegar a 0, você fica em Ruptura de Postura por 1 turno; ataques diretos acertam você automaticamente como críticos.
+
+### Cálculo dos valores essenciais
+
+Use o modificador indicado na tabela de atributos. Escolha **INT ou FÉ** como atributo-chave de conjuração durante a criação do personagem; use essa escolha para calcular a CD e o máximo de PM. Recalcule os valores quando um atributo relevante mudar e, depois, aplique os bônus permanentes de arquétipo, equipamento e habilidades.
+
+| Valor | Cálculo inicial |
+|---|---|
+| **PV máximos** | `30 + (2 × valor de VIG)` |
+| **PP máximos** | `10 + modificador de VIG` |
+| **PVig máximos** | `8 + modificador de VIG` |
+| **PM máximos** | `6 + (2 × modificador do atributo-chave de conjuração)`, mínimo 4 |
+| **CA sem armadura** | `10 + modificador de DES`, mínimo 8 |
+| **CD de Conjuração** | `12 + modificador do atributo-chave de conjuração` |
+
+A armadura define a CA base conforme seu efeito no Catálogo de Equipamentos; sem armadura, use a fórmula da tabela. Aplique bônus de escudos, equipamentos e habilidades conforme suas descrições.
+
+**Exemplo:** com VIG 13, o modificador é +1: o personagem começa com 56 PV, 11 PP e 9 PVig máximos. Se escolher INT 16 como atributo-chave de conjuração, começa com 12 PM máximos e CD 15. Com DES 14 e sem armadura, sua CA é 12.
 
 ### Atributos e perícias
 
@@ -166,7 +185,9 @@ Quando tentar algo arriscado, siga estes passos:
 
 **Exemplo:** você tem DES 14, que dá +2, e Furtividade 3. Rola 11; o total é 16 (11 + 2 + 3). Contra dificuldade 15, consegue passar sem ser notado.
 
-Para atacar, role o mesmo dado de 20 lados e some o bônus do atributo indicado; perícia não entra no ataque. Ataques físicos usam FOR corpo a corpo ou DES à distância. Ataques mágicos básicos usam INT ou FÉ. Se o total igualar ou superar a defesa do alvo, indicada como CA na ficha, você acerta.
+Para atacar, role o mesmo dado de 20 lados e some o bônus do atributo indicado; perícia não entra no ataque. Ataques físicos usam FOR corpo a corpo ou DES à distância. Ataques mágicos básicos usam o atributo-chave de conjuração escolhido pelo personagem (INT ou FÉ). Se o total igualar ou superar a defesa do alvo, indicada como CA na ficha, você acerta.
+
+A **CD de Conjuração** é a dificuldade que um alvo precisa superar quando uma Arte ou efeito mágico pedir um teste para resistir. A própria regra informa qual teste o alvo faz.
 
 Ao acertar, use o dano indicado pela arma ou pela Arte. Não some o atributo nem a perícia ao dano.
 
@@ -210,6 +231,35 @@ Para aprender uma Arte do Tear, encontre uma fonte adequada, cumpra seus requisi
 
 Uma Arte já aprendida só pode subir uma categoria de raridade por vez. Cada avanço exige nova fonte, requisitos e treinamento do Mestre, além do custo integral da nova raridade. Por exemplo, passar de Comum para Incomum custa 40 PT; depois, passar de Incomum para Rara custa mais 60 PT. O Mestre concede PT por conquistas, exploração e marcos narrativos; pontos não gastos podem ser guardados.
 
+## Como Jogar: Combate
+
+Em seu turno, você pode usar uma **Ação** e uma **Ação Bônus**. Além disso, tem **uma Reação por rodada**, que se renova no início do seu próximo turno. Uma Reação pode ser usada fora do seu turno quando o gatilho de uma habilidade ou manobra acontecer.
+
+Quando uma criatura declarar um ataque contra você, antes de aplicar seus efeitos, você pode gastar sua Reação para usar uma defesa ou habilidade cujo efeito permita isso. Siga o teste, o custo e o resultado descritos pela regra usada; ter uma Reação disponível, por si só, não concede uma manobra que seu personagem não tenha. A Reação é consumida mesmo se o teste de defesa falhar.
+
+**Parry (aparar):** resolva o teste indicado pela manobra. Se tiver sucesso, o ataque não causa dano aos seus **PV nem aos seus PP**, e efeitos que dependam diretamente de o ataque acertar também não se aplicam. Se falhar, o ataque e seus efeitos são resolvidos normalmente. Um Parry bem-sucedido não drena PP do agressor por si só; uma riposta ou bloqueio que cause perda de PP precisa estar indicada no efeito da arma, escudo ou habilidade. Esquivas, rolamentos e outras defesas seguem o resultado descrito em seus próprios efeitos.
+
+**Impacto de Postura:** um ataque físico básico que acerta causa **1 PP** de perda de postura, além do dano da arma aos PV. Se a arma indicar um valor de Impacto de Postura, use esse valor em vez de 1 PP. Um ataque desarmado também causa 1 PP. Ataques mágicos básicos e Artes só causam perda de PP quando seu efeito indicar; armaduras não drenam PP do adversário por si só.
+
+### Ataques básicos e recuperação de recursos
+
+Cada Arte informa qual ação exige; usá-la consome a ação indicada. A Ação Bônus não permite fazer um ataque básico adicional. Ela serve para Artes, habilidades ou itens que indiquem expressamente esse tipo de ação. Uma habilidade passiva não gasta ação nem precisa de uma rolagem para ser ativada: seu efeito acontece quando a condição descrita ocorre. Role apenas quando a habilidade pedir um teste ou quando o resultado da ação for incerto.
+
+Bestas e armas de fogo precisam ser recarregadas após cada disparo; recarregar usa sua Ação Bônus. A Besta de Repetição Tríplice comporta três virotes antes da recarga. Consulte o [Catálogo de Equipamentos](04-Catalogo-de-Equipamentos.md) para os detalhes das armas.
+
+Uma **Ação Extra** só é concedida por um efeito que diga isso expressamente. Ela não recupera sua Ação Bônus nem sua Reação; você só pode receber uma Ação Extra por turno.
+
+Ataques físicos básicos não gastam PVig; o ataque mágico básico gasta 1 PM. Artes e manobras só gastam o recurso explicitado em seus efeitos.
+
+No início do turno de cada personagem, recupere **2 PVig**, até o limite máximo. Essa recuperação é fixa, não exige rolagem e independe do arquétipo. Efeitos de cartas, habilidades, equipamentos ou consumíveis que restauram PVig continuam funcionando além dessa recuperação, sem ultrapassar o máximo. Cada efeito de equipamento informa seu próprio gatilho e limite de uso; não há um limite global de ativações por personagem. PM não se recupera automaticamente durante o combate; sua recuperação exige um efeito, habilidade, item ou consumível.
+
+Qualquer personagem pode escolher um ataque básico em vez de ativar uma carta:
+
+- **Ataque físico:** use sua Ação, sem gastar PVig. Role um dado de 20 lados e some o bônus de FOR para atacar corpo a corpo ou DES para atacar à distância, inclusive ao arremessar uma arma. Se acertar, use o dano da arma e aplique seu Impacto de Postura; se a arma não indicar um valor, cause 1 PP. Sem arma, o ataque desarmado causa um dado de quatro lados de dano e 1 PP.
+- **Ataque mágico:** use sua Ação e gaste 1 PM. Role um dado de 20 lados e some o bônus do atributo-chave de conjuração (INT ou FÉ, escolhido na criação). Você pode atingir um alvo a até 9 metros; se acertar, causa um dado de seis lados de dano.
+
+Quando uma Arte indicar dano, use esse dano em vez do dano da arma; não some os dois. Não acrescente bônus de atributo ou perícia ao dano. Se a Arte indicar alcance ou tipo de dano, siga o que ela diz. A arma da outra mão só participa se a Arte disser que você usa as duas.
+
 ### Quando seus PV chegam a zero
 
 Quando seus PV chegam a **0**, você cai inconsciente. No início de cada turno, role um dado de 20 lados, sem bônus: **10 ou mais** conta como sucesso; **9 ou menos**, como falha. Um resultado 1 conta como duas falhas. Um resultado 20 recupera **2 PV** e você desperta, mas não pode realizar ações, reações ou ativar Artes até receber cura adicional.
@@ -226,22 +276,3 @@ Quando seus PV chegam a **0**, você cai inconsciente. No início de cada turno,
 **Descanso longo:** após 8 horas de repouso, recupere PV, PVig, PM e PP até o máximo.
 
 **Conversão monetária:** 10 Peças de Ferro equivalem a 1 Peça de Prata; 10 Peças de Prata equivalem a 1 Peça de Ouro. Preços podem ser expressos em qualquer uma dessas unidades.
-
-### Ataques básicos e recuperação de recursos
-
-Em combate, cada personagem pode usar **uma Ação e uma Ação Bônus no próprio turno**, além de **uma Reação por rodada** quando surgir uma oportunidade. A Reação se renova no início do seu próximo turno. Cada Arte informa qual ação exige; usá-la consome a ação indicada.
-
-A Ação Bônus não permite fazer um ataque básico adicional. Ela serve para Artes, habilidades ou itens que indiquem expressamente esse tipo de ação. Uma habilidade passiva não gasta ação nem precisa de uma rolagem para ser ativada: seu efeito acontece quando a condição descrita ocorre. Role apenas quando a habilidade pedir um teste ou quando o resultado da ação for incerto.
-
-Bestas e armas de fogo precisam ser recarregadas após cada disparo; recarregar usa sua Ação Bônus. A Besta de Repetição Tríplice comporta três virotes antes da recarga. Consulte o [Catálogo de Equipamentos](04-Catalogo-de-Equipamentos.md) para os detalhes das armas.
-
-Uma **Ação Extra** só é concedida por um efeito que diga isso expressamente. Ela não recupera sua Ação Bônus nem sua Reação; você só pode receber uma Ação Extra por turno.
-
-No início do turno de cada personagem, recupere **2 PVig**, até o limite máximo. Essa recuperação é fixa, não exige rolagem e independe do arquétipo. Efeitos de cartas, habilidades, equipamentos ou consumíveis que restauram PVig continuam funcionando além dessa recuperação, sem ultrapassar o máximo. Cada efeito de equipamento informa seu próprio gatilho e limite de uso; não há um limite global de ativações por personagem. PM não se recupera automaticamente durante o combate; sua recuperação exige um efeito, habilidade, item ou consumível.
-
-Qualquer personagem pode escolher um ataque básico em vez de ativar uma carta:
-
-- **Ataque físico:** use sua Ação, sem gastar PVig. Role um dado de 20 lados e some o bônus de FOR para atacar corpo a corpo ou DES para atacar à distância, inclusive ao arremessar uma arma. Se acertar, use o dano da arma. Sem arma, o ataque desarmado causa um dado de quatro lados de dano.
-- **Ataque mágico:** use sua Ação e gaste 1 PM. Escolha INT ou FÉ, role um dado de 20 lados e some o bônus escolhido. Você pode atingir um alvo a até 9 metros; se acertar, causa um dado de seis lados de dano.
-
-Quando uma Arte indicar dano, use esse dano em vez do dano da arma; não some os dois. Não acrescente bônus de atributo ou perícia ao dano. Se a Arte indicar alcance ou tipo de dano, siga o que ela diz. A arma da outra mão só participa se a Arte disser que você usa as duas.
