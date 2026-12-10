@@ -18,13 +18,14 @@
 - A Ação Bônus não concede um ataque básico extra; uma habilidade ou Arte precisa dizer expressamente que permite um ataque adicional.
 - Ação Extra só é concedida por efeito expresso, no máximo uma vez por turno; ela não renova a Ação Bônus nem a Reação.
 - Habilidades passivas acontecem quando sua condição é cumprida; não exigem ação nem teste para ativar. Habilidades ativas indicam sua ação e custos. Testes são usados quando o efeito pede uma rolagem ou quando o resultado é incerto.
-- Habilidades inatas e Traços do Arquétipo coexistem com Artes Passivas equipadas no Arnês. O personagem começa com um espaço passivo, que pode ser ampliado pela Árvore de Habilidades; escolher Artes para esse espaço não desativa habilidades do arquétipo.
+- Cada arquétipo concede uma habilidade inata, sem um Traço adicional. A raça concede uma característica própria; ambas coexistem com Artes Passivas equipadas no Arnês. O personagem começa com um espaço passivo, que pode ser ampliado pela Árvore de Habilidades.
 
 ## Antecedentes e kits iniciais
 
 - São permitidas 25 localidades de origem: as capitais dos cinco reinos e as 20 cidades/entrepostos menores. Kael-Morathan não é origem inicial.
 - Cada localidade oferece dois antecedentes. Cada um concede +1 em uma perícia e um item Comum N1 mais moedas; o valor do item e das moedas totaliza 200 Peças de Prata.
 - O bônus de perícia é aplicado antes da distribuição dos 24 pontos de criação, respeitando o máximo 4. Antecedentes não substituem o arquétipo.
+- A criação escolhe raça, arquétipo e antecedente separadamente. Raças não concedem bônus de atributo ou aumentos de recursos e slots.
 
 ## Progressão
 
@@ -81,7 +82,7 @@ Este material é interno. Os livros publicados explicam as regras e o cenário s
 - Runas aprimoram equipamentos até N4; Platina é necessária para N5 e N6. Custos e receitas de forja continuam por definir.
 - A raridade de equipamento orienta o orçamento de efeitos; não concede bônus numérico automático.
 - O catálogo reúne 150 itens-base, 15 arcos e bestas adicionais e duas armas de fogo adicionais; pistola tática e mosquete já fazem parte dos itens-base.
-- Arcos não exigem recarga. Bestas e armas de fogo são recarregadas com uma Ação Bônus após cada disparo; a Besta de Repetição Tríplice comporta três virotes. Recarga Fluida do Magistrado Balístico permite recarregar uma arma de fogo ou besta ao realizar um Rolamento, sem gastar a Ação Bônus, uma vez por rodada.
+- Arcos não exigem recarga. Bestas e armas de fogo são recarregadas com uma Ação Bônus após cada disparo; a Besta de Repetição Tríplice comporta três virotes.
 
 ### Livro de Arquétipos
 
@@ -104,7 +105,12 @@ Este material é interno. Os livros publicados explicam as regras e o cenário s
 | Arauto do Vazio | Híbrido |
 | Baluarte de Sangue | Marcial |
 
-- Habilidades inatas e Traços do Arquétipo não ocupam slots do Arnês. Cartas Passivas equipadas coexistem com as habilidades do arquétipo; o personagem começa com um espaço passivo, com expansões disponíveis na Árvore de Habilidades.
+- Habilidades inatas e características raciais não ocupam slots do Arnês. Cartas Passivas equipadas coexistem com essas características; o personagem começa com um espaço passivo, com expansões disponíveis na Árvore de Habilidades.
+
+### Livro das Raças
+
+- Existem dez raças jogáveis. A raça não restringe o arquétipo ou o antecedente e não concede bônus permanente de atributo ou perícia, recursos máximos, slots ou ataques adicionais.
+- Cada raça concede uma característica racial. Bônus raciais de teste não se acumulam; aplique somente o maior bônus racial ao mesmo teste.
 - A estrutura final da ficha será decidida separadamente.
 
 ### Compêndio de Cartas e Disciplinas

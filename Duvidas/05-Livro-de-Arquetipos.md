@@ -4,7 +4,7 @@
 
 ### O que meu arquétipo define?
 
-Ele oferece um estilo inicial, uma habilidade inata, afinidades e uma prioridade sugerida para distribuir os atributos. Consulte a entrada do arquétipo para os detalhes.
+Ele oferece um estilo inicial, uma habilidade inata, afinidades e uma prioridade sugerida para distribuir os atributos. Não há um Traço adicional. Escolha sua raça separadamente no [Livro das Raças](../Livros/11-Livro-das-Racas.md).
 
 ### Posso desenvolver habilidades de outros estilos?
 

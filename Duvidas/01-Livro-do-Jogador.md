@@ -37,3 +37,7 @@ Os 24 pontos são distribuídos nas perícias durante a criação. Os 40 Pontos 
 ### O que significa (2x) ao lado de uma perícia?
 
 Essa perícia custa o dobro de PT para melhorar. As que não têm essa marca usam o custo normal da tabela.
+
+### A raça determina meu arquétipo ou minha cidade de origem?
+
+Não. Escolha raça, arquétipo e antecedente separadamente. Consulte o [Livro das Raças](../Livros/11-Livro-das-Racas.md) e o [Livro de Antecedentes](../Livros/10-Livro-de-Antecedentes.md).

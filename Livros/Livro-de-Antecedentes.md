@@ -16,6 +16,8 @@
 
 Seu antecedente registra a cidade onde cresceu ou trabalhou. Ele concede **+1 em uma perícia** e um item inicial acompanhado de moedas. O antecedente não substitui seu arquétipo: escolha os dois separadamente.
 
+Sua raça é uma escolha separada e não determina sua cidade de origem. Qualquer raça pode escolher qualquer antecedente disponível.
+
 Cada kit tem valor total de **200 Peças de Prata**, contando o item e as moedas restantes. Os itens são Comuns N1; confira seus efeitos no [Catálogo de Equipamentos](04-Catalogo-de-Equipamentos.md). Os valores entre parênteses mostram o preço do item, e o restante é recebido em Peças de Prata.
 
 Escolha um antecedente. Aplique seu +1 à perícia indicada antes de distribuir os 24 pontos de criação; nenhuma perícia pode passar de 4 durante a criação. O bônus não custa PT.

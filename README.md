@@ -49,14 +49,14 @@ DreadBorn foi concebido com ênfase em escolhas táticas e construção modular.
 |---|---|
 | Defesa | Em vez de depender somente da defesa passiva, o combate incentiva decisões ativas de Parry, Esquiva e Rolamento, com custo de recursos e timing. |
 | Estado do combate | Postura é acompanhada como recurso tático. Sua Ruptura pode criar uma abertura perigosa, tornando defesa e pressão parte do mesmo ciclo. |
-| Construção de personagem | O arquétipo dá um ponto de partida; atributos, árvore circular, cartas e equipamento permitem especializar e combinar estilos. |
+| Construção de personagem | Raça, arquétipo e antecedente definem pontos de partida diferentes; atributos, árvore circular, cartas e equipamento permitem especializar e combinar estilos. |
 | Habilidades | As Artes do Tear são técnicas canalizadas pelo Arnês Rúnico; Estelas de Runa podem servir como fonte de aprendizado. Disciplinas e polarização conectam a identidade do personagem à gestão de capacidade. |
 | Progressão | O avanço é distribuído entre atributos, nós de habilidade, maestria, cartas e equipamento, em vez de depender de uma única trilha de classe. |
 | Tom e risco | O cenário é de fantasia sombria e a morte definitiva incentiva decisões sobre risco, preparação e retirada. |
 
 ## Livros do sistema
 
-Para começar, jogadores podem ler primeiro o [Livro do Jogador](Livros/01-Livro-do-Jogador.md). O Mestre pode usar este livro junto do [Guia do Mestre](Livros/02-Guia-do-Mestre.md). Os outros livros servem como consulta de cenário, arquétipos, equipamentos, Artes, criaturas e progressão.
+Para começar, jogadores podem ler primeiro o [Livro do Jogador](Livros/01-Livro-do-Jogador.md). O Mestre pode usar este livro junto do [Guia do Mestre](Livros/02-Guia-do-Mestre.md). Os outros livros servem como consulta de cenário, raças, arquétipos, equipamentos, Artes, criaturas e progressão.
 
 1. [Livro do Jogador](Livros/01-Livro-do-Jogador.md) — regras centrais, combate, recursos, economia e progressão.
 2. [Guia do Mestre](Livros/02-Guia-do-Mestre.md) — condução de sessões, encontros, inimigos e arbitragem.
@@ -68,6 +68,7 @@ Para começar, jogadores podem ler primeiro o [Livro do Jogador](Livros/01-Livro
 8. [Bestiário](Livros/08-Bestiario.md) — criaturas, inimigos e ameaças do cenário.
 9. [Guia de Progressão e Consumíveis](Livros/09-Progressao-e-Consumiveis.md) — referências de raridade e aprimoramento para cartas e equipamentos, efeitos limitados e poções para playtest.
 10. [Livro de Antecedentes](Livros/10-Livro-de-Antecedentes.md) — cidades de origem, perícia inicial e kits de equipamento e moedas.
+11. [Livro das Raças](Livros/11-Livro-das-Racas.md) — dez povos jogáveis e suas características raciais.
 
 ## Dúvidas frequentes
 
@@ -101,6 +102,7 @@ Os [rascunhos em PDF](Rascunhos/) preservam o material de origem. Consulte os li
 | [`Rascunhos/`](Rascunhos/) | PDFs originais usados como materiais de referência. |
 | [`Images/`](Images/) | Logotipos e emblemas do projeto. |
 | [`Cartas/`](Cartas/) | Arquivo RAR de backup das artes anteriores. As cartas vigentes estão centralizadas no [Compêndio de Cartas e Disciplinas](Livros/07-Compendio-de-Cartas-e-Disciplinas.md). |
+| [`Musicas-Suno/`](Musicas-Suno/) | Prompts originais de trilhas instrumentais de Dornália, prontos para adaptar no Suno. |
 
 ## Licença e direitos
 

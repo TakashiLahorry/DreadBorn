@@ -7,7 +7,9 @@
 ## Navegação
 
 - [Panorama de Dornália](#panorama-de-dornalia)
+- [Raças de Dornália](#racas-de-dornalia)
 - [História e segredos do cenário](#historia-e-segredos-do-cenario)
+- [Facções](#faccoes)
 - [Cidades de Dornália](#cidades-de-dornalia)
 - [Dúvidas frequentes](../Duvidas/03-Universo-de-Dornalia.md)
 
@@ -38,6 +40,12 @@ Cada um desses reinos sobreviveu à Fratura por meio de uma defesa, um recurso o
 ### Kael-Morathan
 
 Kael-Morathan é uma zona de ruína cósmica, não um reino.
+
+### Raças de Dornália
+
+Dornália abriga dez raças jogáveis, descritas em detalhe no [Livro das Raças](11-Livro-das-Racas.md): Humanos, Kharvados, Pelágicos, Lúminos, Velários, Umbrais, Ferraios, Verdanos, Prismáticos e Mnemônicos. Todas podem viver em qualquer bastião ou cidade; uma raça não determina a origem, a lealdade ou a ocupação do personagem.
+
+As diferenças entre as raças não indicam resistência à corrupção nem capacidade automática de canalizar Estelas. A ressonância dos Tecelões de Runa continua rara e independente da raça.
 
 ### Cidades menores e entrepostos
 
@@ -196,20 +204,29 @@ O segredo mais profundo é que a fonte e o tratamento não são uma cura indepen
 |---|---|---|
 | Caelum-Vael | O Coração do Tear projeta uma barreira contra a névoa e as abominações. | A barreira precisa ser alimentada semanalmente com sangue de nobres e prisioneiros. |
 | Kael-Ghar | O calor e os vapores de um vulcão ativo afastam parte do miasma; suas forjas trabalham o Ferro Rúnico. | As minas dependem de trabalho brutal e expõem a população a gases tóxicos. |
-| Bastião de Sant-Lumina | Monólitos de luz enfraquecem algumas manifestações e ajudam a manter rotas de vigília. | A ordem militar reprime mutações e magia não autorizada; a influência de Yharnam disputa sua autoridade religiosa. |
+| Bastião de Sant-Lumina | Monólitos de luz enfraquecem algumas manifestações e ajudam a manter rotas de vigília. | A Ordem dos Guardiões dos Monólitos reprime mutações e magia não autorizada; a influência de Yharnam disputa sua autoridade religiosa. |
 | Porto da Névoa Escarlate | Sal Negro, faróis e embarcações protegem rotas costeiras e dificultam a aproximação de algumas criaturas. | Pirataria, contrabando e ameaças marítimas tornam o sal e o transporte alvos de disputa. |
 | Yharnam | Muralhas, guarnições, hospitais e o Licor de Vigília mantêm a capital e sua rede de aliados. | A Igreja controla o tratamento, enquanto a Inquisição protege a versão oficial e esconde a origem do Licor. |
 
 ### Facções
 
-| Facção | Objetivo e atuação |
-|---|---|
-| Inquisição do Dogma Sacro | Preservar a versão oficial da Fratura e perseguir quem a questiona. |
-| Cinco Casas da Coroa Caída | Disputar território, recursos e poder entre as famílias nobres. |
-| Liga dos Mercadores de Ferro | Controlar a forja, o comércio de armas e os materiais de melhoria. |
-| Irmandade da Estela Negra | Buscar os segredos do Vazio e despertar os Horrores Cósmicos. |
-| Ordem dos Tecelões de Runa | Reunir exploradores e Deserdados para buscar Estelas nas ruínas. |
-| Sínodo da Primeira Cura | Sociedade secreta de Yharnam que provocou a abertura do Véu e esconde a origem do Licor de Vigília; seus membros atuais discordam sobre o que fazer com a fonte. |
+As facções têm vínculos políticos, mas nem todas são subordinadas a um reino. A **Coroa de Yharnam** controla as guarnições, os contratos e os armazéns; a **Igreja da Cura** administra hospitais, laboratórios e a distribuição do Licor de Vigília. As duas instituições cooperam, mas a Igreja mantém controle operacional sobre os tratamentos.
+
+| Facção | Sede ou vínculo | Objetivo e atuação |
+|---|---|---|
+| Inquisição do Dogma Sacro | Instituição da Igreja da Cura, sediada em Yharnam e com presença em localidades sob sua influência, incluindo Luminária-do-Vale. | Preservar a versão oficial da Fratura, censurar registros e perseguir quem desafia a doutrina. A Coroa fornece apoio militar quando necessário. |
+| Cinco Casas da Coroa Caída | Aliança de famílias nobres de Caelum-Vael, com influência em Pontavento e na corte. | Disputar território, recursos e poder; apoiam a Coroa quando lhes convém e rivalizam entre si pelo controle do Coração do Tear. |
+| Liga dos Mercadores de Ferro | Liga independente com base em Kael-Ghar e agentes comerciais nos demais bastiões. | Controlar o comércio de Ferro Rúnico, armas, forjas e materiais de melhoria. Negocia com os reinos, mas não responde a uma única Coroa. |
+| Irmandade da Estela Negra | Rede clandestina transnacional, sem sede confirmada. | Buscar os segredos do Vazio e despertar Horrores Cósmicos. Suas células mantêm contato limitado entre si. |
+| Ordem dos Tecelões de Runa | Ordem independente, ativa nas rotas e ruínas de Dornália. | Organizar expedições de busca por Estelas e proteger seus membros. Nem todo Tecelão de Runa ou Deserdado pertence à Ordem; alguns trabalham para reinos ou por conta própria. |
+| Sínodo da Primeira Cura | Células secretas integradas à Igreja da Cura em Yharnam. | Preservar a conspiração que levou à Fratura e ocultar a origem do Licor de Vigília. Seus membros divergem entre manter o monopólio, reparar o Tear ou aceitar a corrupção como preço da sobrevivência. |
+| Ordem dos Guardiões dos Monólitos | Ordem militar subordinada às autoridades de Sant-Lumina. | Defender os monólitos, vigiar as rotas e conter mutações ou magia não autorizada. É distinta da Inquisição do Dogma Sacro, ainda que ambas reivindiquem autoridade religiosa. |
+
+O Sínodo não é uma instituição pública separada: após a Fratura, foi rebatizado e integrado à Igreja da Cura. A Inquisição é uma ordem da Igreja de Yharnam; a Ordem dos Guardiões dos Monólitos responde a Sant-Lumina. A presença de ordens religiosas em territórios diferentes não significa que tenham o mesmo comando.
+
+Raça, arquétipo e antecedente não determinam filiação a uma facção. Por exemplo, escolher o arquétipo Inquisidor Sacro não torna o personagem automaticamente membro da Inquisição do Dogma Sacro.
+
+Os piratas e contrabandistas de Roca Quebrada, as tripulações dos Rasantes e as guildas locais de forjadores também influenciam a política regional. Por enquanto, são grupos descentralizados ou locais, não facções continentais com uma liderança única.
 
 As “cartas” são apenas um formato de consulta das regras. Dentro da história, os personagens canalizam Artes do Tear por meio do Arnês Rúnico e das Estelas de Runa.
 
